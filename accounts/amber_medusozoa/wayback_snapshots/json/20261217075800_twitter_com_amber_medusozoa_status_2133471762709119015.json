@@ -1,0 +1,381 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "conversation_id": "2133329025674461320",
+    "created_at": "2026-12-17T07:58:00.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T08:58:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133471762709119015"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/deutandika/sta…",
+          "end": 23,
+          "expanded_url": "https://x.com/deutandika/status/2133404124746338306",
+          "start": 0,
+          "url": "https://t.co/ZYi3ztBdY2"
+        },
+        {
+          "display_url": "x.com/deutandika/sta…",
+          "end": 47,
+          "expanded_url": "https://twitter.com/deutandika/status/2133404124746338306",
+          "start": 24,
+          "url": "https://t.co/bGe0QNIkK0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133471762709119015",
+    "in_reply_to_user_id": "2035882965671215104",
+    "lang": "zxx",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133404124746338306",
+        "type": "quoted"
+      },
+      {
+        "id": "2133380039408529637",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "https://t.co/ZYi3ztBdY2 https://t.co/bGe0QNIkK0"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "conversation_id": "2133329025674461320",
+        "created_at": "2026-12-17T07:58:00.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T08:58:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133471762709119015"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/deutandika/sta…",
+              "end": 23,
+              "expanded_url": "https://x.com/deutandika/status/2133404124746338306",
+              "start": 0,
+              "url": "https://t.co/ZYi3ztBdY2"
+            },
+            {
+              "display_url": "x.com/deutandika/sta…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/deutandika/status/2133404124746338306",
+              "start": 24,
+              "url": "https://t.co/bGe0QNIkK0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133471762709119015",
+        "in_reply_to_user_id": "2035882965671215104",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133404124746338306",
+            "type": "quoted"
+          },
+          {
+            "id": "2133380039408529637",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/ZYi3ztBdY2 https://t.co/bGe0QNIkK0"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "conversation_id": "2133329025674461320",
+        "created_at": "2026-12-17T01:53:32.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T02:53:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133380039408529637"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Search Anna's Archive, the definitive open-access library for millions of preserved books, peer-reviewed papers, textbooks, and datasets. Persistent accounts, verified metadata, and consistent search results.",
+              "display_url": "annas-archive.mx",
+              "end": 30,
+              "expanded_url": "https://annas-archive.mx",
+              "start": 7,
+              "status": 200,
+              "title": "annas archive – 14M+ Books, Papers & The Ultimate Open-Access Library",
+              "unwound_url": "https://annas-archive.mx",
+              "url": "https://t.co/NAIFsd2gCN"
+            },
+            {
+              "description": "Anna’s Archive (Anna’s Library) is a free open library and archive catalog. Download millions of ebooks, PDF textbooks, and academic papers without mandatory registration.",
+              "display_url": "annas-archive.is",
+              "end": 54,
+              "expanded_url": "https://annas-archive.is",
+              "start": 31,
+              "status": 200,
+              "title": "Anna's Archive | Free Ebooks & Textbooks Library",
+              "unwound_url": "https://annas-archive.is",
+              "url": "https://t.co/PQMl3hRk9g"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133380039408529637",
+        "in_reply_to_user_id": "2035882965671215104",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 16,
+          "impression_count": 3825,
+          "like_count": 66,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133329025674461320",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "更正：请勿使用https://t.co/NAIFsd2gCN和https://t.co/PQMl3hRk9g这两个高仿站"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1072710520770244609",
+        "conversation_id": "2133329025674461320",
+        "created_at": "2026-12-17T03:29:14.000Z",
+        "display_text_range": [
+          17,
+          199
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T04:29:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133404124746338306"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2035882965671215104",
+              "start": 0,
+              "username": "amber_medusozoa"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Reading the statuses: UP = the page loaded and the expected content matched. PROTECTED = the service is alive behind a bot challenge (Cloudflare, DDoS-Guard, DiamWall); origin reachable, content not verified. COLLECTING = new domain with too little data; excluded from group health. DEGRADED = one recent check failed, or a group has only some members down. DOWN = repeated failures or timeouts. UNKNOWN = no recent",
+              "display_url": "open-slum.org",
+              "end": 71,
+              "expanded_url": "https://open-slum.org/",
+              "start": 48,
+              "status": 200,
+              "title": "Shadow Library Uptime Monitor (SLUM)",
+              "unwound_url": "https://open-slum.org/",
+              "url": "https://t.co/glL1dnOFa5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133404124746338306",
+        "in_reply_to_user_id": "2035882965671215104",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 19,
+          "impression_count": 1862,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133329025674461320",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@amber_medusozoa It's better to share this link https://t.co/glL1dnOFa5\n\nAs they provide updated server status and links for shadow libraries. You can also check Wikipedia article for up-to-date url."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf @amber_toffee / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "amber_toffee"
+              },
+              {
+                "end": 42,
+                "start": 29,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 ᴛʀᴛ /🚪$50",
+        "most_recent_tweet_id": "2133471762709119015",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130003710143078400/ORh1OCdE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15191,
+          "following_count": 1661,
+          "like_count": 18095,
+          "listed_count": 30,
+          "media_count": 674,
+          "tweet_count": 10951
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-12-12T04:31:32.000Z",
+        "description": "🌌 Born too early to explore the galaxy | 🚀 Sedang berkembang",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/deutandev",
+                "end": 23,
+                "expanded_url": "https://github.com/deutandev",
+                "start": 0,
+                "url": "https://t.co/WTJW0ZJqzq"
+              }
+            ]
+          }
+        },
+        "id": "1072710520770244609",
+        "is_identity_verified": false,
+        "location": "Milky Way",
+        "most_recent_tweet_id": "2133419692371202071",
+        "name": "patin",
+        "pinned_tweet_id": "1868314953687678978",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1072710520770244609/1716736877",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108550363414659072/X1wwjZa4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 131,
+          "following_count": 467,
+          "like_count": 234314,
+          "listed_count": 1,
+          "media_count": 152,
+          "tweet_count": 1543
+        },
+        "url": "https://t.co/WTJW0ZJqzq",
+        "username": "Deutandika",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

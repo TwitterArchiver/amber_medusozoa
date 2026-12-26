@@ -1,0 +1,391 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+          "id": "1557697121477832705",
+          "name": "Publisher & News Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Books and literature",
+          "id": "847519659179954178",
+          "name": "Books"
+        }
+      },
+      {
+        "domain": {
+          "description": "A product taxonomy for labeling categories of products. ",
+          "id": "173",
+          "name": "Product Taxonomy"
+        },
+        "entity": {
+          "description": "Books and literature",
+          "id": "847519659179954178",
+          "name": "Books"
+        }
+      }
+    ],
+    "conversation_id": "2119316115377533281",
+    "created_at": "2026-11-08T06:28:31.000Z",
+    "display_text_range": [
+      0,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T07:28:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119316115377533281"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/loxiny15/statu…",
+          "end": 40,
+          "expanded_url": "https://twitter.com/loxiny15/status/2117935896691667326",
+          "start": 17,
+          "url": "https://t.co/StCfQuowJv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119316115377533281",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117935896691667326",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "自嬤是一种以哀悼的形式开展的疗愈 https://t.co/StCfQuowJv"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+              "id": "1557697121477832705",
+              "name": "Publisher & News Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          },
+          {
+            "domain": {
+              "description": "A product taxonomy for labeling categories of products. ",
+              "id": "173",
+              "name": "Product Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          }
+        ],
+        "conversation_id": "2119316115377533281",
+        "created_at": "2026-11-08T06:28:31.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T07:28:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119316115377533281"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/loxiny15/statu…",
+              "end": 40,
+              "expanded_url": "https://twitter.com/loxiny15/status/2117935896691667326",
+              "start": 17,
+              "url": "https://t.co/StCfQuowJv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119316115377533281",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117935896691667326",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "自嬤是一种以哀悼的形式开展的疗愈 https://t.co/StCfQuowJv"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1610252362668732421",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+              "id": "1557697121477832705",
+              "name": "Publisher & News Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          },
+          {
+            "domain": {
+              "description": "A product taxonomy for labeling categories of products. ",
+              "id": "173",
+              "name": "Product Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          }
+        ],
+        "conversation_id": "2117935896691667326",
+        "created_at": "2026-11-04T11:04:01.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T12:04:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117935896691667326"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117935896691667326",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 35,
+          "impression_count": 54332,
+          "like_count": 292,
+          "quote_count": 19,
+          "reply_count": 39,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "我觉得东亚小孩创伤文学本质是一种自嬷文学，或者说苦难崇拜文学，表面上是说普遍东亚人的童年相较于那些欧美发达国家人民的童年有多么不幸，实际上大多数都是用东亚人这个大概念给自己打掩护，炫耀自己能挺过这一些创伤很牛逼，最经典的就是去国外看心理医生讲自己的创伤给心理医生讲哭了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf / 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 39,
+                "start": 26,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 57,
+                "start": 44,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪¥240",
+        "most_recent_tweet_id": "2119316115377533281",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2064041843520651681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12792,
+          "following_count": 1536,
+          "like_count": 14696,
+          "listed_count": 24,
+          "media_count": 589,
+          "tweet_count": 8625
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-03T12:31:04.000Z",
+        "description": "",
+        "id": "1610252362668732421",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119071341987180595",
+        "name": "审恶积累",
+        "pinned_tweet_id": "2066104374548721723",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1610252362668732421/1781112518",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1903366511051599872/uetAl6b0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 257,
+          "following_count": 167,
+          "like_count": 1799,
+          "listed_count": 1,
+          "media_count": 50,
+          "tweet_count": 433
+        },
+        "url": "",
+        "username": "loxiny15",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,496 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "American actress and model",
+          "id": "1070715919301636098",
+          "name": "Lucy Liu"
+        }
+      },
+      {
+        "domain": {
+          "description": "An actor or actress in the world, like Kate Winslet or Leonardo DiCaprio",
+          "id": "56",
+          "name": "Actor"
+        },
+        "entity": {
+          "description": "American actress and model",
+          "id": "1070715919301636098",
+          "name": "Lucy Liu"
+        }
+      },
+      {
+        "domain": {
+          "description": "News Categories like Entertainment or Technology",
+          "id": "69",
+          "name": "News Vertical"
+        },
+        "entity": {
+          "id": "1292841451814965248",
+          "name": "China national news"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "American actress and model",
+          "id": "1070715919301636098",
+          "name": "Lucy Liu"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1286381671713894402",
+          "name": "Asia Pacific"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1286382205934043137",
+          "name": "Europe"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1292841451814965248",
+          "name": "China national news"
+        }
+      }
+    ],
+    "conversation_id": "2135551356790583297",
+    "created_at": "2026-12-23T01:41:34.000Z",
+    "display_text_range": [
+      0,
+      187
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-23T02:41:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2135551356790583297"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/SubstantialFog…",
+          "end": 211,
+          "expanded_url": "https://twitter.com/SubstantialFog/status/2135238202101543198",
+          "start": 188,
+          "url": "https://t.co/zTAfC1UUpL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135551356790583297",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135238202101543198",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "bad news: you will be considered beautiful because you don’t have slanted eyes and look european. you would then be deployed as a prime example of “true asian aesthetics” against lucy liu https://t.co/zTAfC1UUpL"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2135238186305744896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaHj0UWacAAOgcM.jpg",
+        "width": 2600
+      },
+      {
+        "height": 3828,
+        "media_key": "3_2135238194316861440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaHj0yMaYAA_YTi.jpg",
+        "width": 2961
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "American actress and model",
+              "id": "1070715919301636098",
+              "name": "Lucy Liu"
+            }
+          },
+          {
+            "domain": {
+              "description": "An actor or actress in the world, like Kate Winslet or Leonardo DiCaprio",
+              "id": "56",
+              "name": "Actor"
+            },
+            "entity": {
+              "description": "American actress and model",
+              "id": "1070715919301636098",
+              "name": "Lucy Liu"
+            }
+          },
+          {
+            "domain": {
+              "description": "News Categories like Entertainment or Technology",
+              "id": "69",
+              "name": "News Vertical"
+            },
+            "entity": {
+              "id": "1292841451814965248",
+              "name": "China national news"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "American actress and model",
+              "id": "1070715919301636098",
+              "name": "Lucy Liu"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1286381671713894402",
+              "name": "Asia Pacific"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1286382205934043137",
+              "name": "Europe"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1292841451814965248",
+              "name": "China national news"
+            }
+          }
+        ],
+        "conversation_id": "2135551356790583297",
+        "created_at": "2026-12-23T01:41:34.000Z",
+        "display_text_range": [
+          0,
+          187
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-23T02:41:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2135551356790583297"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/SubstantialFog…",
+              "end": 211,
+              "expanded_url": "https://twitter.com/SubstantialFog/status/2135238202101543198",
+              "start": 188,
+              "url": "https://t.co/zTAfC1UUpL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135551356790583297",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135238202101543198",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "bad news: you will be considered beautiful because you don’t have slanted eyes and look european. you would then be deployed as a prime example of “true asian aesthetics” against lucy liu https://t.co/zTAfC1UUpL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2135238186305744896",
+            "3_2135238194316861440"
+          ]
+        },
+        "author_id": "2076700843454382080",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "American actress and model",
+              "id": "1070715919301636098",
+              "name": "Lucy Liu"
+            }
+          },
+          {
+            "domain": {
+              "description": "An actor or actress in the world, like Kate Winslet or Leonardo DiCaprio",
+              "id": "56",
+              "name": "Actor"
+            },
+            "entity": {
+              "description": "American actress and model",
+              "id": "1070715919301636098",
+              "name": "Lucy Liu"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "American actress and model",
+              "id": "1070715919301636098",
+              "name": "Lucy Liu"
+            }
+          }
+        ],
+        "conversation_id": "2135238202101543198",
+        "created_at": "2026-12-22T04:57:12.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T05:57:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135238202101543198"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pefvOGBBsz",
+              "end": 143,
+              "expanded_url": "https://x.com/SubstantialFog/status/2135238202101543198/photo/1",
+              "media_key": "3_2135238186305744896",
+              "start": 120,
+              "url": "https://t.co/pefvOGBBsz"
+            },
+            {
+              "display_url": "pic.x.com/pefvOGBBsz",
+              "end": 143,
+              "expanded_url": "https://x.com/SubstantialFog/status/2135238202101543198/photo/2",
+              "media_key": "3_2135238194316861440",
+              "start": 120,
+              "url": "https://t.co/pefvOGBBsz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135238202101543198",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2135238186305744896"
+          },
+          {
+            "media_key": "3_2135238194316861440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 137,
+          "impression_count": 29757,
+          "like_count": 590,
+          "quote_count": 7,
+          "reply_count": 125,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "reading the Lucy Liu discourse and realizing I would be considered hideous in east Asia..\ncan anyone from china confirm https://t.co/pefvOGBBsz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf @amber_toffee / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "amber_toffee"
+              },
+              {
+                "end": 42,
+                "start": 29,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 ᴛʀᴛ /🚪$50",
+        "most_recent_tweet_id": "2135551356790583297",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130003710143078400/ORh1OCdE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16400,
+          "following_count": 1684,
+          "like_count": 18470,
+          "listed_count": 32,
+          "media_count": 685,
+          "tweet_count": 11152
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-13T16:12:22.000Z",
+        "description": "somewhere between vanity and absurdity",
+        "id": "2076700843454382080",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2135546153680937346",
+        "name": "Opal",
+        "pinned_tweet_id": "2106385585866707142",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2076700843454382080/1795162040",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124685544559181824/S-0nByjo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6319,
+          "following_count": 1330,
+          "like_count": 19080,
+          "listed_count": 9,
+          "media_count": 295,
+          "tweet_count": 4429
+        },
+        "url": "",
+        "username": "SubstantialFog",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

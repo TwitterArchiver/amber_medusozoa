@@ -1,0 +1,528 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1303989823011606528",
+          "name": "Tech events"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1436053202835689485",
+          "name": "Events"
+        }
+      }
+    ],
+    "conversation_id": "2115532686412361732",
+    "created_at": "2026-10-28T19:54:31.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T20:54:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115532686412361732"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/neilcybart/sta…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/neilcybart/status/2115503830268055874",
+          "start": 11,
+          "url": "https://t.co/IRD87xFyqE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115532686412361732",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115503830268055874",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我受不了了这太灾难了 https://t.co/IRD87xFyqE"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12475,
+        "height": 1920,
+        "media_key": "13_2115503789759406080",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115503789759406080/img/k8wDr-iNJeP-vGWD.jpg",
+        "public_metrics": {
+          "view_count": 46012
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115503789759406080/vid/avc1/480x852/mLjayQLLlKWKHbbu.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115503789759406080/vid/avc1/1080x1920/LgkuHi1uE_-lIXY_.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115503789759406080/vid/avc1/720x1280/TYPG7XTelS0QfgIP.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115503789759406080/pl/OaYrQIadKElfUAVL.m3u8?v=86d"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115503789759406080/vid/avc1/320x568/92la075X_vYH2TWB.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2115532686412361732",
+        "created_at": "2026-10-28T19:54:31.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T20:54:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115532686412361732"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/neilcybart/sta…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/neilcybart/status/2115503830268055874",
+              "start": 11,
+              "url": "https://t.co/IRD87xFyqE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115532686412361732",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115503830268055874",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我受不了了这太灾难了 https://t.co/IRD87xFyqE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115503789759406080"
+          ]
+        },
+        "author_id": "164726768",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2115503830268055874",
+        "created_at": "2026-10-28T17:59:51.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T18:59:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115503830268055874"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OT8NIiVM4S",
+              "end": 87,
+              "expanded_url": "https://x.com/neilcybart/status/2115503830268055874/video/1",
+              "media_key": "13_2115503789759406080",
+              "start": 64,
+              "url": "https://t.co/OT8NIiVM4S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115503830268055874",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2115503789759406080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 65,
+          "impression_count": 94797,
+          "like_count": 278,
+          "quote_count": 65,
+          "reply_count": 64,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "A closer look at how window controls in macOS respond to touch. https://t.co/OT8NIiVM4S"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf / 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 39,
+                "start": 26,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 57,
+                "start": 44,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪¥240",
+        "most_recent_tweet_id": "2115532686412361732",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2097770631366328653",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12526,
+          "following_count": 1483,
+          "like_count": 13677,
+          "listed_count": 23,
+          "media_count": 569,
+          "tweet_count": 8092
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-07-09T16:04:21.000Z",
+        "description": "Apple/tech analysis. Founder/author https://t.co/lPSav2ULYE (@AboveAvalon) & https://t.co/aUaEhWriFN (@InsideOrchard). Producer/host AVALON (@AvalonPod).",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 73,
+                "start": 61,
+                "username": "AboveAvalon"
+              },
+              {
+                "end": 116,
+                "start": 102,
+                "username": "InsideOrchard"
+              },
+              {
+                "end": 151,
+                "start": 141,
+                "username": "AvalonPod"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "AboveAvalon.com",
+                "end": 59,
+                "expanded_url": "http://AboveAvalon.com",
+                "start": 36,
+                "url": "https://t.co/lPSav2ULYE"
+              },
+              {
+                "display_url": "InsideOrchard.com",
+                "end": 100,
+                "expanded_url": "http://InsideOrchard.com",
+                "start": 77,
+                "url": "https://t.co/aUaEhWriFN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "aboveavalon.com",
+                "end": 23,
+                "expanded_url": "http://aboveavalon.com",
+                "start": 0,
+                "url": "https://t.co/cuBeuSyELW"
+              }
+            ]
+          }
+        },
+        "id": "164726768",
+        "is_identity_verified": false,
+        "location": "USA",
+        "most_recent_tweet_id": "2115531805906640936",
+        "name": "Neil Cybart",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/164726768/1419217547",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/550804324977086464/rvNSCyf0_normal.jpeg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22595,
+          "following_count": 43,
+          "like_count": 555,
+          "listed_count": 1169,
+          "media_count": 6240,
+          "tweet_count": 80275
+        },
+        "url": "https://t.co/cuBeuSyELW",
+        "username": "neilcybart",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

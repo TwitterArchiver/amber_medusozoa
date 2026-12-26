@@ -1,0 +1,498 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291447199595782144",
+          "name": "United States politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      },
+      {
+        "domain": {
+          "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+          "id": "159",
+          "name": "States"
+        },
+        "entity": {
+          "description": "Alabama",
+          "id": "1004433527683731457",
+          "name": "Alabama"
+        }
+      }
+    ],
+    "conversation_id": "2117889873181110533",
+    "created_at": "2026-11-04T08:01:08.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T09:01:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117889873181110533"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "425268743",
+          "start": 3,
+          "username": "yhn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117889873181110533",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 61
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117826124998701347",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yhn: 🗳️🚨YHN has called the 2026 election for Alabama House District 25 for Allison Montgomery, unseating State Rep. Phillip Rigsby. #al…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1688,
+        "media_key": "3_2117825115408756736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWQGuMRW8AA_afX.jpg",
+        "width": 1350
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "Alabama",
+              "id": "1004433527683731457",
+              "name": "Alabama"
+            }
+          }
+        ],
+        "conversation_id": "2117889873181110533",
+        "created_at": "2026-11-04T08:01:08.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T09:01:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117889873181110533"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "425268743",
+              "start": 3,
+              "username": "yhn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117889873181110533",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 61
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117826124998701347",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yhn: 🗳️🚨YHN has called the 2026 election for Alabama House District 25 for Allison Montgomery, unseating State Rep. Phillip Rigsby. #al…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117825115408756736"
+          ]
+        },
+        "author_id": "425268743",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1258134035886247937",
+              "name": "Alabama"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "Alabama",
+              "id": "1004433527683731457",
+              "name": "Alabama"
+            }
+          },
+          {
+            "domain": {
+              "description": "For local-level news entities",
+              "id": "171",
+              "name": "Local News"
+            },
+            "entity": {
+              "id": "1258134035886247937",
+              "name": "Alabama"
+            }
+          }
+        ],
+        "conversation_id": "2117826124998701347",
+        "created_at": "2026-11-04T03:47:50.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T04:43:51.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117825124044808497",
+          "2117826124998701347"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 138,
+              "start": 127,
+              "tag": "alpolitics"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IXwdBPfGGQ",
+              "end": 162,
+              "expanded_url": "https://x.com/yhn/status/2117826124998701347/photo/1",
+              "media_key": "3_2117825115408756736",
+              "start": 139,
+              "url": "https://t.co/IXwdBPfGGQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117826124998701347",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2117825115408756736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 29,
+          "impression_count": 29074,
+          "like_count": 458,
+          "quote_count": 38,
+          "reply_count": 12,
+          "retweet_count": 61
+        },
+        "reply_settings": "everyone",
+        "text": "🗳️🚨YHN has called the 2026 election for Alabama House District 25 for Allison Montgomery, unseating State Rep. Phillip Rigsby. #alpolitics https://t.co/IXwdBPfGGQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf / 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 39,
+                "start": 26,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 57,
+                "start": 44,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪¥240",
+        "most_recent_tweet_id": "2117889873181110533",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2064041843520651681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12676,
+          "following_count": 1511,
+          "like_count": 14248,
+          "listed_count": 24,
+          "media_count": 586,
+          "tweet_count": 8371
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-11-30T19:51:48.000Z",
+        "description": "We know Alabama.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "YellowhammerNews.com",
+                "end": 23,
+                "expanded_url": "http://YellowhammerNews.com",
+                "start": 0,
+                "url": "https://t.co/P0lVY3VCNq"
+              }
+            ]
+          }
+        },
+        "id": "425268743",
+        "is_identity_verified": false,
+        "location": "Alabama the Beautiful",
+        "most_recent_tweet_id": "2117862023581110454",
+        "name": "Yellowhammer News",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/425268743/1708052524",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1700595040286810112/fSVPeDDD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33480,
+          "following_count": 361,
+          "like_count": 1826,
+          "listed_count": 344,
+          "media_count": 13795,
+          "tweet_count": 73832
+        },
+        "url": "https://t.co/P0lVY3VCNq",
+        "username": "yhn",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

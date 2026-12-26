@@ -1,0 +1,537 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Movies",
+          "id": "1072936713134071808",
+          "name": "Movies"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Movie Festivals",
+          "id": "1100439075897565184",
+          "name": "Film festivals"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1276514328007467008",
+          "name": "Movies & TV"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1286400772033245184",
+          "name": "Movies & TV events"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1436053202835689485",
+          "name": "Events"
+        }
+      }
+    ],
+    "conversation_id": "2116000615742460170",
+    "created_at": "2026-10-30T02:53:54.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T03:53:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116000615742460170"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1229569883014336512",
+          "start": 3,
+          "username": "Frank__Yan"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116000615742460170",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115937050923024476",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Frank__Yan: More film festivals in China got canceled: both Beijing Queer Film Festival and Wuhan bǎilin Film Festival are forced to sh…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1600,
+        "media_key": "3_2115936191291809792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV1QwVlXYAAaK1w.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1602,
+        "media_key": "3_2115936191287619584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV1QwVkXcAA6Gg-.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Movies",
+              "id": "1072936713134071808",
+              "name": "Movies"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Movie Festivals",
+              "id": "1100439075897565184",
+              "name": "Film festivals"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1276514328007467008",
+              "name": "Movies & TV"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1286400772033245184",
+              "name": "Movies & TV events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2116000615742460170",
+        "created_at": "2026-10-30T02:53:54.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T03:53:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116000615742460170"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1229569883014336512",
+              "start": 3,
+              "username": "Frank__Yan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116000615742460170",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115937050923024476",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Frank__Yan: More film festivals in China got canceled: both Beijing Queer Film Festival and Wuhan bǎilin Film Festival are forced to sh…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115936191291809792",
+            "3_2115936191287619584"
+          ]
+        },
+        "author_id": "1229569883014336512",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Movies",
+              "id": "1072936713134071808",
+              "name": "Movies"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Movie Festivals",
+              "id": "1100439075897565184",
+              "name": "Film festivals"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1276514328007467008",
+              "name": "Movies & TV"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1286400772033245184",
+              "name": "Movies & TV events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2115937050923024476",
+        "created_at": "2026-10-29T22:41:19.000Z",
+        "display_text_range": [
+          0,
+          180
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T23:37:56.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115936198292086847",
+          "2115937050923024476"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OVza9K5dIP",
+              "end": 204,
+              "expanded_url": "https://x.com/Frank__Yan/status/2115937050923024476/photo/1",
+              "media_key": "3_2115936191291809792",
+              "start": 181,
+              "url": "https://t.co/OVza9K5dIP"
+            },
+            {
+              "display_url": "pic.x.com/OVza9K5dIP",
+              "end": 204,
+              "expanded_url": "https://x.com/Frank__Yan/status/2115937050923024476/photo/1",
+              "media_key": "3_2115936191287619584",
+              "start": 181,
+              "url": "https://t.co/OVza9K5dIP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115937050923024476",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2115936191291809792"
+          },
+          {
+            "media_key": "3_2115936191287619584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 822,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "More film festivals in China got canceled: both Beijing Queer Film Festival and Wuhan bǎilin Film Festival are forced to shutdown days before their openings without any explanation https://t.co/OVza9K5dIP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf / 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 39,
+                "start": 26,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 57,
+                "start": 44,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪¥240",
+        "most_recent_tweet_id": "2116000615742460170",
+        "name": "amber水母🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12582,
+          "following_count": 1490,
+          "like_count": 13833,
+          "listed_count": 23,
+          "media_count": 573,
+          "tweet_count": 8157
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-02-18T01:26:47.000Z",
+        "description": "Programmer @Cine_Cina; Distributor @CrescendoHouse; Writer/Album Producer @SoundtrackMag; Freelance writer on film, TV, and music",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 11,
+                "username": "Cine_Cina"
+              },
+              {
+                "end": 50,
+                "start": 35,
+                "username": "CrescendoHouse"
+              },
+              {
+                "end": 88,
+                "start": 74,
+                "username": "SoundtrackMag"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "clippings.me/frankyan",
+                "end": 23,
+                "expanded_url": "https://www.clippings.me/frankyan",
+                "start": 0,
+                "url": "https://t.co/p3VqBIv6Qt"
+              }
+            ]
+          }
+        },
+        "id": "1229569883014336512",
+        "is_identity_verified": false,
+        "location": "New York",
+        "most_recent_tweet_id": "2115938765105471676",
+        "name": "Frank Yan",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1229569883014336512/1582466671",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1229578230044254210/hHMNyuDD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2160,
+          "following_count": 751,
+          "like_count": 167224,
+          "listed_count": 20,
+          "media_count": 2085,
+          "tweet_count": 9911
+        },
+        "url": "https://t.co/p3VqBIv6Qt",
+        "username": "Frank__Yan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

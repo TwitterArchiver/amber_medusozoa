@@ -1,0 +1,492 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      }
+    ],
+    "conversation_id": "2124582942152253534",
+    "created_at": "2026-11-22T19:17:00.000Z",
+    "display_text_range": [
+      0,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T20:17:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124582942152253534"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/and116633/stat…",
+          "end": 43,
+          "expanded_url": "https://twitter.com/and116633/status/2124382980173070656",
+          "start": 20,
+          "url": "https://t.co/Zi5cmYCrhF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124582942152253534",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124382980173070656",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我真的觉得他在这里表现得挺幽默挺可爱的 https://t.co/Zi5cmYCrhF"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 20433,
+        "height": 720,
+        "media_key": "13_2124382672453849088",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124382672453849088/img/WcS8diWVph3e7tMn.jpg",
+        "public_metrics": {
+          "view_count": 459389
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124382672453849088/vid/avc1/360x270/nPfieNePEUrF22Jj.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124382672453849088/vid/avc1/480x360/LQoMf1mR3XvYSJHr.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124382672453849088/vid/avc1/960x720/pnQK43JEYiF-2QhH.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2124382672453849088/pl/e-EOUOg_kDWGQPkv.m3u8?v=710"
+          }
+        ],
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2124582942152253534",
+        "created_at": "2026-11-22T19:17:00.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T20:17:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124582942152253534"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/and116633/stat…",
+              "end": 43,
+              "expanded_url": "https://twitter.com/and116633/status/2124382980173070656",
+              "start": 20,
+              "url": "https://t.co/Zi5cmYCrhF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124582942152253534",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124382980173070656",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我真的觉得他在这里表现得挺幽默挺可爱的 https://t.co/Zi5cmYCrhF"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124382672453849088"
+          ]
+        },
+        "author_id": "1831446772339896321",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2124382980173070656",
+        "created_at": "2026-11-22T06:02:26.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T07:02:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124382980173070656"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/m2tUw64cXO",
+              "end": 156,
+              "expanded_url": "https://x.com/And116633/status/2124382980173070656/video/1",
+              "media_key": "13_2124382672453849088",
+              "start": 133,
+              "url": "https://t.co/m2tUw64cXO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124382980173070656",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2124382672453849088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 467,
+          "impression_count": 778728,
+          "like_count": 1878,
+          "quote_count": 16,
+          "reply_count": 58,
+          "retweet_count": 129
+        },
+        "reply_settings": "everyone",
+        "text": "在两国首脑会面互赠礼物的场合，习近平向李在明赠送了一部小米手机。\n\n习近平： 小米！\n李在明： 通信保密做得好吗？\n习近平： 您不妨仔细检查一下有没有“后门”！\n习近平： 哈哈哈哈！\n李在明： 哈哈哈哈！\n……\n如此尴尬又略显夸张的笑声，背后究竟隐藏着什么深意呢？ https://t.co/m2tUw64cXO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✿ #ts #mtf 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee\n✒︎ https://t.co/W74fuif0mm",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 37,
+                "start": 24,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 55,
+                "start": 42,
+                "username": "amber_toffee"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "open.substack.com/pub/amberjelly…",
+                "end": 82,
+                "expanded_url": "http://open.substack.com/pub/amberjellyfish",
+                "start": 59,
+                "url": "https://t.co/W74fuif0mm"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 TRT /🚪$50",
+        "most_recent_tweet_id": "2124582942152253534",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13985,
+          "following_count": 1575,
+          "like_count": 16011,
+          "listed_count": 27,
+          "media_count": 625,
+          "tweet_count": 9303
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-04T21:38:43.000Z",
+        "description": "🎯穿透政治黑箱，為被遺忘與封鎖的集體記憶留存檔案。\n🧵 堅守獨立思考，與每一個清醒的靈魂，靜候文明與法治的曙光。",
+        "id": "1831446772339896321",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124411327632597388",
+        "name": "Sarah's X",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1831446772339896321/1783070771",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082372830486990848/eTANbo8g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5251,
+          "following_count": 2068,
+          "like_count": 15319,
+          "listed_count": 12,
+          "media_count": 1006,
+          "tweet_count": 4469
+        },
+        "url": "",
+        "username": "And116633",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

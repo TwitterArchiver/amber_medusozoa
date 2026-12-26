@@ -1,0 +1,373 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "News",
+          "id": "1046545033657081857",
+          "name": "News"
+        }
+      }
+    ],
+    "conversation_id": "2133408168734822843",
+    "created_at": "2026-12-17T03:45:18.000Z",
+    "display_text_range": [
+      0,
+      113
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T04:45:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2133408168734822843"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/familyhyaenida…",
+          "end": 137,
+          "expanded_url": "https://twitter.com/familyhyaenidae/status/2133257642898227294",
+          "start": 114,
+          "url": "https://t.co/U3dC6dpbld"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133408168734822843",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133257642898227294",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "i mean they both base their writings politics upon very specific sexual desires, of course they’d like each other https://t.co/U3dC6dpbld"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1251,
+        "media_key": "3_2133257637114331136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZrahLqWwAAwghi.jpg",
+        "width": 1179
+      },
+      {
+        "height": 1265,
+        "media_key": "3_2133257637114372096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZrahLqXYAA9uP_.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "News",
+              "id": "1046545033657081857",
+              "name": "News"
+            }
+          }
+        ],
+        "conversation_id": "2133408168734822843",
+        "created_at": "2026-12-17T03:45:18.000Z",
+        "display_text_range": [
+          0,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T04:45:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133408168734822843"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/familyhyaenida…",
+              "end": 137,
+              "expanded_url": "https://twitter.com/familyhyaenidae/status/2133257642898227294",
+              "start": 114,
+              "url": "https://t.co/U3dC6dpbld"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133408168734822843",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133257642898227294",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "i mean they both base their writings politics upon very specific sexual desires, of course they’d like each other https://t.co/U3dC6dpbld"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133257637114331136",
+            "3_2133257637114372096"
+          ]
+        },
+        "author_id": "1847394161453912064",
+        "conversation_id": "2133257642898227294",
+        "created_at": "2026-12-16T17:47:10.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T18:47:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133257642898227294"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2R8F86Uh3Y",
+              "end": 69,
+              "expanded_url": "https://x.com/familyhyaenidae/status/2133257642898227294/photo/1",
+              "media_key": "3_2133257637114331136",
+              "start": 46,
+              "url": "https://t.co/2R8F86Uh3Y"
+            },
+            {
+              "display_url": "pic.x.com/2R8F86Uh3Y",
+              "end": 69,
+              "expanded_url": "https://x.com/familyhyaenidae/status/2133257642898227294/photo/2",
+              "media_key": "3_2133257637114372096",
+              "start": 46,
+              "url": "https://t.co/2R8F86Uh3Y"
+            },
+            {
+              "display_url": "x.com/familyhyaenida…",
+              "end": 93,
+              "expanded_url": "https://twitter.com/familyhyaenidae/status/2131869033590902886",
+              "start": 70,
+              "url": "https://t.co/yF4Ig96WEx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133257642898227294",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2133257637114331136"
+          },
+          {
+            "media_key": "3_2133257637114372096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 184,
+          "impression_count": 32904,
+          "like_count": 386,
+          "quote_count": 12,
+          "reply_count": 17,
+          "retweet_count": 11
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131869033590902886",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "NOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO https://t.co/2R8F86Uh3Y https://t.co/yF4Ig96WEx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf @amber_toffee / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "amber_toffee"
+              },
+              {
+                "end": 42,
+                "start": 29,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 ᴛʀᴛ /🚪$50",
+        "most_recent_tweet_id": "2133408168734822843",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130003710143078400/ORh1OCdE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15156,
+          "following_count": 1662,
+          "like_count": 18075,
+          "listed_count": 30,
+          "media_count": 673,
+          "tweet_count": 10935
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-18T21:48:28.000Z",
+        "description": "high-maintenance machine\nwoman of transsexual experience",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "crouton.net",
+                "end": 23,
+                "expanded_url": "http://crouton.net",
+                "start": 0,
+                "url": "https://t.co/NRnxiKrmil"
+              }
+            ]
+          }
+        },
+        "id": "1847394161453912064",
+        "is_identity_verified": false,
+        "location": "nyc",
+        "most_recent_tweet_id": "2133405861167165728",
+        "name": "xandrea long chu",
+        "pinned_tweet_id": "2089456015754375413",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1847394161453912064/1795452112",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110169904171171840/2MtviwMD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2565,
+          "following_count": 788,
+          "like_count": 45817,
+          "listed_count": 1,
+          "media_count": 1086,
+          "tweet_count": 10960
+        },
+        "url": "https://t.co/NRnxiKrmil",
+        "username": "familyhyaenidae",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

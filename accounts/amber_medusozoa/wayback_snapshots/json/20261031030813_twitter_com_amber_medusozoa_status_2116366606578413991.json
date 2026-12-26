@@ -1,0 +1,497 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291447199595782144",
+          "name": "United States politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      },
+      {
+        "domain": {
+          "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+          "id": "159",
+          "name": "States"
+        },
+        "entity": {
+          "description": "Wyoming",
+          "id": "1016388184941330432",
+          "name": "Wyoming"
+        }
+      },
+      {
+        "domain": {
+          "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+          "id": "159",
+          "name": "States"
+        },
+        "entity": {
+          "description": "Texas",
+          "id": "855432197297192961",
+          "name": "Texas"
+        }
+      }
+    ],
+    "conversation_id": "2116366606578413991",
+    "created_at": "2026-10-31T03:08:13.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T04:08:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116366606578413991"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1536774918460801024",
+          "start": 3,
+          "username": "Jienafo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116366606578413991",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 18
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116246818317119865",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Jienafo: 破案了，前些天出现的虚假的德州跨性别学生联盟（TTSU）发传单的事情，其实是共和党妇女基金联盟假扮的。这个共和党组织和约翰·布劳恩州参议员合作，后者同时负责共和党参议员候选人Paxton的PAC财务工作，一共向多达300万个德州邮箱和手机发送了大量短信…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "Wyoming",
+              "id": "1016388184941330432",
+              "name": "Wyoming"
+            }
+          },
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "Texas",
+              "id": "855432197297192961",
+              "name": "Texas"
+            }
+          }
+        ],
+        "conversation_id": "2116366606578413991",
+        "created_at": "2026-10-31T03:08:13.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T04:08:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116366606578413991"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1536774918460801024",
+              "start": 3,
+              "username": "Jienafo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116366606578413991",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 18
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116246818317119865",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Jienafo: 破案了，前些天出现的虚假的德州跨性别学生联盟（TTSU）发传单的事情，其实是共和党妇女基金联盟假扮的。这个共和党组织和约翰·布劳恩州参议员合作，后者同时负责共和党参议员候选人Paxton的PAC财务工作，一共向多达300万个德州邮箱和手机发送了大量短信…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1536774918460801024",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "Wyoming",
+              "id": "1016388184941330432",
+              "name": "Wyoming"
+            }
+          },
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "Texas",
+              "id": "855432197297192961",
+              "name": "Texas"
+            }
+          }
+        ],
+        "conversation_id": "2116246818317119865",
+        "created_at": "2026-10-30T19:12:14.000Z",
+        "display_text_range": [
+          0,
+          148
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T20:12:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116246818317119865"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ReichWingWatch…",
+              "end": 172,
+              "expanded_url": "https://twitter.com/ReichWingWatch/status/2116157301946007804",
+              "start": 149,
+              "url": "https://t.co/ZOwnuWF0RM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116246818317119865",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "破案了，前些天出现的虚假的德州跨性别学生联盟（TTSU）发传单的事情，其实是共和党妇女基金联盟假扮的。这个共和党组织和约翰·布劳恩州参议员合作，后者同时负责共和党参议员候选人Paxton的PAC财务工作，一共向多达300万个德州邮箱和手机发送了大量短信和宣传册，伪装成跨性别权益倡导组织德州跨性别教育网络（TENT）的品牌标识，并使用了几乎相同的地址。 所以TENT提起诉讼，进而曝光了这些共和党流氓团体名誉侵权的做法。法官简·索伊弗下令公开相关信息，驳回了被告言论自由保密的诉讼请求。德州的共和党手段下作，不严惩不足以谢天下。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 3490,
+          "like_count": 75,
+          "quote_count": 3,
+          "reply_count": 3,
+          "retweet_count": 18
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116157301946007804",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "破案了，前些天出现的虚假的德州跨性别学生联盟（TTSU）发传单的事情，其实是共和党妇女基金联盟假扮的。这个共和党组织和约翰·布劳恩州参议员合作，后者同时负责共和党参议员候选人Paxton的PAC财务工作，一共向多达300万个德州邮箱和手机发送了大量短信和宣传册，伪装成跨性别权益倡导组织德州跨性别 https://t.co/ZOwnuWF0RM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf / 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 39,
+                "start": 26,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 57,
+                "start": 44,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪¥240",
+        "most_recent_tweet_id": "2116366606578413991",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2064041843520651681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12589,
+          "following_count": 1491,
+          "like_count": 13926,
+          "listed_count": 23,
+          "media_count": 573,
+          "tweet_count": 8199
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-14T18:18:06.000Z",
+        "description": "#今月事件。没有监督，权力必然会腐败；有监督，才能确保权力的透明、公正和负责。民主监督的力量来自每一位公民的知情权、表达权和参与权。让我们记住，沉默是纵容，评论才是民主真正的生命力。欢迎美东时间每周二、五的晚八点齐聚微光空间聊天，讨论政治、种族、信仰等社会议题，追求人本主义、普世价值与文明共识@GlimmerSpace",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 0,
+                "tag": "今月事件"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 160,
+                "start": 147,
+                "username": "GlimmerSpace"
+              }
+            ]
+          }
+        },
+        "id": "1536774918460801024",
+        "is_identity_verified": false,
+        "location": "USA",
+        "most_recent_tweet_id": "2116319579073093934",
+        "name": "JieNAFO",
+        "pinned_tweet_id": "2049921018248953979",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1536774918460801024/1787155111",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099513620379889664/s-1kWURw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7568,
+          "following_count": 1983,
+          "like_count": 13475,
+          "listed_count": 39,
+          "media_count": 4077,
+          "tweet_count": 28199
+        },
+        "url": "",
+        "username": "Jienafo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

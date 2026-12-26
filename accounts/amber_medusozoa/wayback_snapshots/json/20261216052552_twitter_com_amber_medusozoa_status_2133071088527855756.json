@@ -1,0 +1,400 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "conversation_id": "2133071088527855756",
+    "created_at": "2026-12-16T05:25:52.000Z",
+    "display_text_range": [
+      0,
+      144
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T06:25:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133071088527855756"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "22452361",
+          "start": 3,
+          "username": "davidehrlich"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133071088527855756",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 616
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132974649457926631",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @davidehrlich: Avengers Doomsday: a hideous disaster that wastes almost every single one of the ~616 great actors in its cast (Tatum &amp; P…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 618,
+        "media_key": "3_2132974644973981696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZnZI3yW0AAkSVQ.jpg",
+        "width": 1100
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "conversation_id": "2133071088527855756",
+        "created_at": "2026-12-16T05:25:52.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T06:25:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133071088527855756"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "22452361",
+              "start": 3,
+              "username": "davidehrlich"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133071088527855756",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 616
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132974649457926631",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @davidehrlich: Avengers Doomsday: a hideous disaster that wastes almost every single one of the ~616 great actors in its cast (Tatum &amp; P…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132974644973981696"
+          ]
+        },
+        "author_id": "22452361",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1474018893823807491",
+              "name": "The Avengers"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "1002576732971384832",
+              "name": "Marvel Universe"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1474018893823807491",
+              "name": "The Avengers"
+            }
+          }
+        ],
+        "conversation_id": "2132974649457926631",
+        "created_at": "2026-12-15T23:02:39.000Z",
+        "display_text_range": [
+          0,
+          284
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T00:02:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132974649457926631"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "The MCU hits rock bottom with an incoherent blockbuster that begins the difficult process of trying to correct for the mega-franchise's streaming era.",
+              "display_url": "indiewire.com/criticism/movi…",
+              "end": 284,
+              "expanded_url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/",
+              "images": [
+                {
+                  "height": 307,
+                  "url": "https://pbs.twimg.com/news_img/2132974652901433344/otPQsdgk?format=png&name=orig",
+                  "width": 649
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2132974652901433344/otPQsdgk?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 261,
+              "status": 200,
+              "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
+              "unwound_url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/",
+              "url": "https://t.co/leLh4983hT"
+            },
+            {
+              "display_url": "pic.x.com/pT64hZPZlh",
+              "end": 308,
+              "expanded_url": "https://x.com/davidehrlich/status/2132974649457926631/photo/1",
+              "media_key": "3_2132974644973981696",
+              "start": 285,
+              "url": "https://t.co/pT64hZPZlh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132974649457926631",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2132974644973981696"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2079,
+          "impression_count": 1108518,
+          "like_count": 11207,
+          "quote_count": 253,
+          "reply_count": 69,
+          "retweet_count": 616
+        },
+        "reply_settings": "everyone",
+        "text": "Avengers Doomsday: a hideous disaster that wastes almost every single one of the ~616 great actors in its cast (Tatum &amp; Pugh transcend, Downey less so). good news is this was prob a necessary step towards the MCU un-fucking itself. pic related.\n\nmy review: https://t.co/leLh4983hT https://t.co/pT64hZPZlh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf @amber_toffee / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "amber_toffee"
+              },
+              {
+                "end": 42,
+                "start": 29,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 ᴛʀᴛ /🚪$50",
+        "most_recent_tweet_id": "2133071088527855756",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130003710143078400/ORh1OCdE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15133,
+          "following_count": 1661,
+          "like_count": 17984,
+          "listed_count": 30,
+          "media_count": 671,
+          "tweet_count": 10882
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-03-02T04:49:35.000Z",
+        "description": "chief film critic @IndieWire. acquired taste. writing a book about A24 (Norton/Liveright). he/him.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 28,
+                "start": 18,
+                "username": "IndieWire"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "videocountdowns.com",
+                "end": 23,
+                "expanded_url": "https://www.videocountdowns.com/",
+                "start": 0,
+                "url": "https://t.co/Qf5wXkBP41"
+              }
+            ]
+          }
+        },
+        "id": "22452361",
+        "is_identity_verified": false,
+        "location": "brooklyn",
+        "most_recent_tweet_id": "2133012671997858210",
+        "name": "david ehrlich",
+        "pinned_tweet_id": "2013612531386818924",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/22452361/1355205322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1015061849321164801/S527QFnk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 589862,
+          "following_count": 446,
+          "like_count": 60725,
+          "listed_count": 1581,
+          "media_count": 1799,
+          "tweet_count": 10635
+        },
+        "url": "https://t.co/Qf5wXkBP41",
+        "username": "davidehrlich",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

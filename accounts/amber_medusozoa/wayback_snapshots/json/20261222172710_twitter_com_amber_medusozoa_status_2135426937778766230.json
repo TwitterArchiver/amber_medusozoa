@@ -1,0 +1,393 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026364236",
+          "name": "Dell"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Society",
+          "id": "847896364256067584",
+          "name": "Society"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Marriage",
+          "id": "847896538105782272",
+          "name": "Marriage"
+        }
+      }
+    ],
+    "conversation_id": "2135426937778766230",
+    "created_at": "2026-12-22T17:27:10.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T18:27:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135426937778766230"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "739607592",
+          "start": 3,
+          "username": "MinModulation"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135426937778766230",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 29
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135389389266075894",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MinModulation: Serrano speaks of this in Whipping Girl too. In fact, even if you look at the actual staff in these human or even explic…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364236",
+              "name": "Dell"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Society",
+              "id": "847896364256067584",
+              "name": "Society"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Marriage",
+              "id": "847896538105782272",
+              "name": "Marriage"
+            }
+          }
+        ],
+        "conversation_id": "2135426937778766230",
+        "created_at": "2026-12-22T17:27:10.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T18:27:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135426937778766230"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "739607592",
+              "start": 3,
+              "username": "MinModulation"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135426937778766230",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 29
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135389389266075894",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MinModulation: Serrano speaks of this in Whipping Girl too. In fact, even if you look at the actual staff in these human or even explic…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "739607592",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364236",
+              "name": "Dell"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Society",
+              "id": "847896364256067584",
+              "name": "Society"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Marriage",
+              "id": "847896538105782272",
+              "name": "Marriage"
+            }
+          }
+        ],
+        "conversation_id": "2135389389266075894",
+        "created_at": "2026-12-22T14:57:58.000Z",
+        "display_text_range": [
+          0,
+          279
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T15:57:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135389389266075894"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/tired_la_wolfi…",
+              "end": 303,
+              "expanded_url": "https://twitter.com/tired_la_wolfie/status/2135096106862493783",
+              "start": 280,
+              "url": "https://t.co/kUj9ukAMcA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135389389266075894",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 47,
+          "impression_count": 4157,
+          "like_count": 349,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 29
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135096106862493783",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Serrano speaks of this in Whipping Girl too. In fact, even if you look at the actual staff in these human or even explicit trans right orgs, there's little to no trans people to be found - it's just gay rights groups with a cheap rebrand, and zero change in strategy or rhetoric. https://t.co/kUj9ukAMcA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf @amber_toffee / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "amber_toffee"
+              },
+              {
+                "end": 42,
+                "start": 29,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 ᴛʀᴛ /🚪$50",
+        "most_recent_tweet_id": "2135426937778766230",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130003710143078400/ORh1OCdE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16358,
+          "following_count": 1686,
+          "like_count": 18429,
+          "listed_count": 32,
+          "media_count": 684,
+          "tweet_count": 11126
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-08-06T01:36:50.000Z",
+        "description": "Min Modulation, right next to the Min Pitch Bend knob. \n\nhttps://t.co/0EMglp3voH",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "twitch.tv/minmodu",
+                "end": 80,
+                "expanded_url": "http://twitch.tv/minmodu",
+                "start": 57,
+                "url": "https://t.co/0EMglp3voH"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ko-fi.com/minmod",
+                "end": 23,
+                "expanded_url": "https://ko-fi.com/minmod",
+                "start": 0,
+                "url": "https://t.co/7ywZGLB7Pc"
+              }
+            ]
+          }
+        },
+        "id": "739607592",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2135424611219087803",
+        "name": "Mini Modu",
+        "pinned_tweet_id": "905661038032330753",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/739607592/1509600329",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1882675239307415552/oDdqS7um_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26174,
+          "following_count": 3155,
+          "like_count": 1244905,
+          "listed_count": 135,
+          "media_count": 19738,
+          "tweet_count": 356232
+        },
+        "url": "https://t.co/7ywZGLB7Pc",
+        "username": "MinModulation",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

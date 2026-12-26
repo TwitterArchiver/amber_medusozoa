@@ -1,0 +1,506 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to household durables and non-durables, home remodeling, interior design, furniture",
+          "id": "1557696986668707842",
+          "name": "Household Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "id": "930481874400526336",
+          "name": "Home improvement"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "930481874400526336",
+          "name": "Home improvement"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1278016095144665089",
+          "name": "At home"
+        }
+      }
+    ],
+    "conversation_id": "2120429732843909347",
+    "created_at": "2026-11-11T08:13:38.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T09:13:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120429732843909347"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "961832160377282560",
+          "start": 3,
+          "username": "iMoeAya"
+        },
+        {
+          "end": 43,
+          "id": "1203596509670887425",
+          "start": 28,
+          "username": "Site1701ofPVAF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120429732843909347",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120418263020826900",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @iMoeAya: 分享一个我的相关职业朋友: \n@Site1701ofPVAF \n写的一篇关于如何在家DIY制作雌二醇栓剂的指导说明。（推特无法上传PDF文件，截图见谅）\n其他注意事项：\n所需器材可根据实际自行选择相近功能的家用器材\n雌二醇原料建议选购麦卡林或罗恩品牌，…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2120418250337251328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW09KgqbcAAQYyU.jpg",
+        "width": 836
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2120418250337247232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW09KgqbYAAxEt-.jpg",
+        "width": 739
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to household durables and non-durables, home remodeling, interior design, furniture",
+              "id": "1557696986668707842",
+              "name": "Household Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "id": "930481874400526336",
+              "name": "Home improvement"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "930481874400526336",
+              "name": "Home improvement"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1278016095144665089",
+              "name": "At home"
+            }
+          }
+        ],
+        "conversation_id": "2120429732843909347",
+        "created_at": "2026-11-11T08:13:38.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T09:13:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120429732843909347"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "961832160377282560",
+              "start": 3,
+              "username": "iMoeAya"
+            },
+            {
+              "end": 43,
+              "id": "1203596509670887425",
+              "start": 28,
+              "username": "Site1701ofPVAF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120429732843909347",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120418263020826900",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @iMoeAya: 分享一个我的相关职业朋友: \n@Site1701ofPVAF \n写的一篇关于如何在家DIY制作雌二醇栓剂的指导说明。（推特无法上传PDF文件，截图见谅）\n其他注意事项：\n所需器材可根据实际自行选择相近功能的家用器材\n雌二醇原料建议选购麦卡林或罗恩品牌，…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120418250337251328",
+            "3_2120418250337247232"
+          ]
+        },
+        "author_id": "961832160377282560",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to household durables and non-durables, home remodeling, interior design, furniture",
+              "id": "1557696986668707842",
+              "name": "Household Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "id": "930481874400526336",
+              "name": "Home improvement"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "930481874400526336",
+              "name": "Home improvement"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1278016095144665089",
+              "name": "At home"
+            }
+          }
+        ],
+        "conversation_id": "2120418263020826900",
+        "created_at": "2026-11-11T07:28:04.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T08:28:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120418263020826900"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 30,
+              "id": "1203596509670887425",
+              "start": 15,
+              "username": "Site1701ofPVAF"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jAY99IlXtU",
+              "end": 154,
+              "expanded_url": "https://x.com/iMoeAya/status/2120418263020826900/photo/1",
+              "media_key": "3_2120418250337251328",
+              "start": 131,
+              "url": "https://t.co/jAY99IlXtU"
+            },
+            {
+              "display_url": "pic.x.com/jAY99IlXtU",
+              "end": 154,
+              "expanded_url": "https://x.com/iMoeAya/status/2120418263020826900/photo/1",
+              "media_key": "3_2120418250337247232",
+              "start": 131,
+              "url": "https://t.co/jAY99IlXtU"
+            },
+            {
+              "display_url": "x.com/amber_medusozo…",
+              "end": 178,
+              "expanded_url": "https://twitter.com/amber_medusozoa/status/2120073999568760930",
+              "start": 155,
+              "url": "https://t.co/51mnzALGaH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120418263020826900",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120418250337251328"
+          },
+          {
+            "media_key": "3_2120418250337247232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 263,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120073999568760930",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "分享一个我的相关职业朋友: \n@Site1701ofPVAF \n写的一篇关于如何在家DIY制作雌二醇栓剂的指导说明。（推特无法上传PDF文件，截图见谅）\n其他注意事项：\n所需器材可根据实际自行选择相近功能的家用器材\n雌二醇原料建议选购麦卡林或罗恩品牌，谨防假货 https://t.co/jAY99IlXtU https://t.co/51mnzALGaH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 37,
+                "start": 24,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 55,
+                "start": 42,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪¥240",
+        "most_recent_tweet_id": "2120429732843909347",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2064041843520651681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12894,
+          "following_count": 1547,
+          "like_count": 14994,
+          "listed_count": 25,
+          "media_count": 593,
+          "tweet_count": 8789
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-02-09T05:20:31.000Z",
+        "description": "MTF/神楽坂/m属性⛓️/被B不恼/硬件DIY/玄学党🎧/响酱赛高💖/有主人📝 /Ingress🌱/风景摄影📷 /coser/🏳️‍🌈/G+难民/开发5cm/纯个人向分享推/不卖货🙅🏻‍♀️想要拍出可爱撩人的照片～喜欢请点个♥吧～萌绫会很开心的✧٩(ˊωˋ*)و\n无任何小号,所有自称小号都是冒充",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/MoeAya",
+                "end": 23,
+                "expanded_url": "https://t.me/MoeAya",
+                "start": 0,
+                "url": "https://t.co/3v3qwKUA0k"
+              }
+            ]
+          }
+        },
+        "id": "961832160377282560",
+        "is_identity_verified": false,
+        "location": "新宿 神楽坂",
+        "most_recent_tweet_id": "2120419187764211780",
+        "name": "神楽坂 萌绫🏳️‍⚧️",
+        "pinned_tweet_id": "2120418263020826900",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/961832160377282560/1734410948",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1974770448509595648/kkt3Z048_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44270,
+          "following_count": 5201,
+          "like_count": 201594,
+          "listed_count": 155,
+          "media_count": 1229,
+          "tweet_count": 36805
+        },
+        "url": "https://t.co/3v3qwKUA0k",
+        "username": "iMoeAya",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-12-08T08:45:54.000Z",
+        "description": "此处是叹息的收容之地，伤心者，你可以留下你的故事和遗憾。\n倘我先走一步，遗嘱原件在我文件夹里，复印件会通过挂号信函寄送给委托的同志们的，但我尽量寿终正寝。",
+        "id": "1203596509670887425",
+        "is_identity_verified": false,
+        "location": "联合邮政时间线检视计划委员会下辖第十机械工业部南河舰务支局",
+        "most_recent_tweet_id": "2068378140754550861",
+        "name": "鸳影",
+        "pinned_tweet_id": "2082360460905689488",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1203596509670887425/1775578263",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041549305107169280/TEXRTtfX_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 45,
+          "following_count": 2057,
+          "like_count": 2637,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 385
+        },
+        "url": "",
+        "username": "Site1701ofPVAF",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

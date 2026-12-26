@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "conversation_id": "2108104000814137682",
+    "created_at": "2026-10-08T08:15:51.000Z",
+    "display_text_range": [
+      16,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T09:15:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108109102505193496"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1656591376174415873",
+          "start": 0,
+          "username": "buwendingyinzi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108109102505193496",
+    "in_reply_to_user_id": "1656591376174415873",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108104000814137682",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@buwendingyinzi 很有感觉"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7402,
+        "height": 720,
+        "media_key": "13_2108103334972583936",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2108103334972583936/img/QEC_ycjUoiVF5btx.jpg",
+        "public_metrics": {
+          "view_count": 25
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108103334972583936/vid/avc1/320x320/XNGBjuUd0Du1O6Un.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108103334972583936/vid/avc1/540x540/gaQP2q-OSVfOC6pC.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108103334972583936/vid/avc1/720x720/t1ES-5-k2PjozYaF.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2108103334972583936/pl/mlgD71DYsDOcCJDM.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "conversation_id": "2108104000814137682",
+        "created_at": "2026-10-08T08:15:51.000Z",
+        "display_text_range": [
+          16,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T09:15:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108109102505193496"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1656591376174415873",
+              "start": 0,
+              "username": "buwendingyinzi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108109102505193496",
+        "in_reply_to_user_id": "1656591376174415873",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108104000814137682",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@buwendingyinzi 很有感觉"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108103334972583936"
+          ]
+        },
+        "author_id": "1656591376174415873",
+        "conversation_id": "2108104000814137682",
+        "created_at": "2026-10-08T07:55:35.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T08:55:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108104000814137682"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/J87kcZDYXl",
+              "end": 39,
+              "expanded_url": "https://x.com/buwendingyinzi/status/2108104000814137682/video/1",
+              "media_key": "13_2108103334972583936",
+              "start": 16,
+              "url": "https://t.co/J87kcZDYXl"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "d029ddcdc4fc44b6"
+        },
+        "id": "2108104000814137682",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2108103334972583936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 56,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有谁会对着我打吗我的腿有感觉吗 https://t.co/J87kcZDYXl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "mtf / 175cm / 55kg\n❦ @noaayoyaoaya ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 21,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 50,
+                "start": 37,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 ᴛʀᴛ",
+        "most_recent_tweet_id": "2108109102505193496",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2097782883188424922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096301120717000706/WTDahM4M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11822,
+          "following_count": 1424,
+          "like_count": 12062,
+          "listed_count": 22,
+          "media_count": 538,
+          "tweet_count": 7333
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-11T09:25:43.000Z",
+        "description": "182cm 57kg 🇨🇳🇹🇭 女装 模特  B站:不稳定因子x 全网5.1w 偶尔cos同好互关互赞互转叫🐱❤️欢迎投喂感谢支持🚪52r 同好可直接扩好友加群 （目前备考ing）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "b23.tv/QEKp0GV",
+                "end": 23,
+                "expanded_url": "https://b23.tv/QEKp0GV",
+                "start": 0,
+                "url": "https://t.co/P3HSbnENZl"
+              }
+            ]
+          }
+        },
+        "id": "1656591376174415873",
+        "is_identity_verified": false,
+        "location": "China",
+        "most_recent_tweet_id": "2108106270372937971",
+        "name": "不稳定因子x",
+        "pinned_tweet_id": "2102275791858045180",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1656591376174415873/1788633874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047842450694340609/cdgg1XHJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4443,
+          "following_count": 1743,
+          "like_count": 34356,
+          "listed_count": 13,
+          "media_count": 742,
+          "tweet_count": 2365
+        },
+        "url": "https://t.co/P3HSbnENZl",
+        "username": "buwendingyinzi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

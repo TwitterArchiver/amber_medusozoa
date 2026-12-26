@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Conversation about global finance and economies.",
+          "id": "847511168268644352",
+          "name": "Global Economy"
+        }
+      }
+    ],
+    "conversation_id": "2115284740823781631",
+    "created_at": "2026-10-28T03:29:16.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T04:29:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115284740823781631"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2020285701183401985",
+          "start": 3,
+          "username": "hellspatisserie"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115284740823781631",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 18
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115253361293369437",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hellspatisserie: If only a theorist had already written about how jobs should exist primarily to fulfill tasks, but the current social…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Conversation about global finance and economies.",
+              "id": "847511168268644352",
+              "name": "Global Economy"
+            }
+          }
+        ],
+        "conversation_id": "2115284740823781631",
+        "created_at": "2026-10-28T03:29:16.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T04:29:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115284740823781631"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2020285701183401985",
+              "start": 3,
+              "username": "hellspatisserie"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115284740823781631",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 18
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115253361293369437",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hellspatisserie: If only a theorist had already written about how jobs should exist primarily to fulfill tasks, but the current social…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2020285701183401985",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Conversation about global finance and economies.",
+              "id": "847511168268644352",
+              "name": "Global Economy"
+            }
+          }
+        ],
+        "conversation_id": "2115253361293369437",
+        "created_at": "2026-10-28T01:24:35.000Z",
+        "display_text_range": [
+          0,
+          268
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T02:24:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115253361293369437"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/KristyT/status…",
+              "end": 292,
+              "expanded_url": "https://twitter.com/KristyT/status/2115162977993142425",
+              "start": 269,
+              "url": "https://t.co/G3FFJC5srU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115253361293369437",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 43,
+          "impression_count": 2546,
+          "like_count": 242,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 18
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115162977993142425",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "If only a theorist had already written about how jobs should exist primarily to fulfill tasks, but the current social forces dictate the necessity of employment as a social technology, thereby necessitating some kind of drastic revolt against the current social forces https://t.co/G3FFJC5srU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf / 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 39,
+                "start": 26,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 57,
+                "start": 44,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪¥240",
+        "most_recent_tweet_id": "2115284740823781631",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2097770631366328653",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12491,
+          "following_count": 1483,
+          "like_count": 13639,
+          "listed_count": 23,
+          "media_count": 568,
+          "tweet_count": 8091
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T23:58:03.000Z",
+        "description": "⋆˙⟡ — 𝚒 𝚍𝚘𝚗'𝚝 𝚔𝚗𝚘𝚠 𝚊𝚗𝚢𝚝𝚑𝚒𝚗𝚐. 𝚢𝚘𝚞'𝚛𝚎 𝚝𝚑𝚎 𝚘𝚗𝚎 𝚠𝚑𝚘 𝚔𝚗𝚘𝚠𝚜. — ⋆˙⟡",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "dahirinsaat.com",
+                "end": 23,
+                "expanded_url": "http://dahirinsaat.com",
+                "start": 0,
+                "url": "https://t.co/bSJx2jmphV"
+              }
+            ]
+          }
+        },
+        "id": "2020285701183401985",
+        "is_identity_verified": false,
+        "location": "nyc",
+        "most_recent_tweet_id": "2115266400512250095",
+        "name": "𝚑𝚎𝚕𝚕𝚜𝚙𝚊𝚝𝚒𝚜𝚜𝚎𝚛𝚒𝚎",
+        "pinned_tweet_id": "2020289317269303457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020285701183401985/1770508867",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081905699093651456/gshotz2N_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9789,
+          "following_count": 1624,
+          "like_count": 27519,
+          "listed_count": 9,
+          "media_count": 777,
+          "tweet_count": 9403
+        },
+        "url": "https://t.co/bSJx2jmphV",
+        "username": "hellspatisserie",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

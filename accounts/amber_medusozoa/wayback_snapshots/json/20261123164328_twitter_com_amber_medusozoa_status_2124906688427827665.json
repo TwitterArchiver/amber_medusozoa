@@ -1,0 +1,532 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291447199595782144",
+          "name": "United States politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      }
+    ],
+    "conversation_id": "2124906688427827665",
+    "created_at": "2026-11-23T16:43:28.000Z",
+    "display_text_range": [
+      0,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T17:43:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124906688427827665"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/atrupar/status…",
+          "end": 54,
+          "expanded_url": "https://twitter.com/atrupar/status/2124508016489664585",
+          "start": 31,
+          "url": "https://t.co/Jw8GIwNcTp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124906688427827665",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124508016489664585",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "如果真的能以这个方式过 那确实说明美国政治达到了新的抽象高度 https://t.co/Jw8GIwNcTp"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 74170,
+        "height": 720,
+        "media_key": "13_2124507632216023041",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124507632216023041/img/CYPVv83w7Ghnje7w.jpg",
+        "public_metrics": {
+          "view_count": 77856
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124507632216023041/vid/avc1/480x270/8xSAE7sQLLjMK_fT.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124507632216023041/vid/avc1/640x360/B5kJjevm5JwGT10f.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124507632216023041/vid/avc1/1280x720/s3uKIjVe6ecb2Vmy.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2124507632216023041/pl/pGmq52LgYyxBfXM4.m3u8?v=16d"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2124906688427827665",
+        "created_at": "2026-11-23T16:43:28.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T17:43:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124906688427827665"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/atrupar/status…",
+              "end": 54,
+              "expanded_url": "https://twitter.com/atrupar/status/2124508016489664585",
+              "start": 31,
+              "url": "https://t.co/Jw8GIwNcTp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124906688427827665",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124508016489664585",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "如果真的能以这个方式过 那确实说明美国政治达到了新的抽象高度 https://t.co/Jw8GIwNcTp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124507632216023041"
+          ]
+        },
+        "author_id": "288277167",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1139111921494269952",
+              "name": "Aaron Rupar"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "News",
+              "id": "1046545033657081857",
+              "name": "News"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Journalism",
+              "id": "1074755369530880001",
+              "name": "Journalists"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1139111921494269952",
+              "name": "Aaron Rupar"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2124508016489664585",
+        "created_at": "2026-11-22T14:19:17.000Z",
+        "display_text_range": [
+          0,
+          279
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T15:19:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124508016489664585"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZVFd4CFFT5",
+              "end": 303,
+              "expanded_url": "https://x.com/atrupar/status/2124508016489664585/video/1",
+              "media_key": "13_2124507632216023041",
+              "start": 280,
+              "url": "https://t.co/ZVFd4CFFT5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124508016489664585",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2124507632216023041"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "El-Sayed: \"The president has signaled openness to the opportunity. I played lacrosse growing up and I was always taught you play the ball, not the ban. My goal is to make sure we are advancing the goal to get everybody in this country healthcare ... I don't really care what it's called.\""
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 195,
+          "impression_count": 167296,
+          "like_count": 4116,
+          "quote_count": 50,
+          "reply_count": 87,
+          "retweet_count": 530
+        },
+        "reply_settings": "everyone",
+        "text": "El-Sayed: \"The president has signaled openness to the opportunity. I played lacrosse growing up and I was always taught you play the ball, not the ban. My goal is to make sure we are advancing the goal to get everybody in this country healthcare ... I don't really care what it's https://t.co/ZVFd4CFFT5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✿ #ts #mtf 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee\n✒︎ https://t.co/W74fuif0mm",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 37,
+                "start": 24,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 55,
+                "start": 42,
+                "username": "amber_toffee"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "open.substack.com/pub/amberjelly…",
+                "end": 82,
+                "expanded_url": "http://open.substack.com/pub/amberjellyfish",
+                "start": 59,
+                "url": "https://t.co/W74fuif0mm"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 TRT /🚪$50",
+        "most_recent_tweet_id": "2124906688427827665",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14033,
+          "following_count": 1586,
+          "like_count": 16169,
+          "listed_count": 27,
+          "media_count": 626,
+          "tweet_count": 9356
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-04-26T15:22:47.000Z",
+        "description": "journalist. sign up for my newsletter, Public Notice (link below). Powered by @SnapStream (more info: https://t.co/2oHPuuFBnN).",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 89,
+                "start": 78,
+                "username": "SnapStream"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "go.snapstream.com/moments/aaron?…",
+                "end": 125,
+                "expanded_url": "https://go.snapstream.com/moments/aaron?utm_source=partn",
+                "start": 102,
+                "url": "https://t.co/2oHPuuFBnN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "publicnotice.co/subscribe",
+                "end": 23,
+                "expanded_url": "https://www.publicnotice.co/subscribe",
+                "start": 0,
+                "url": "https://t.co/H5kvTa6Tzt"
+              }
+            ]
+          }
+        },
+        "id": "288277167",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124905392106811889",
+        "name": "Aaron Rupar",
+        "pinned_tweet_id": "2124519590537593171",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/288277167/1469538346",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1335565046290804738/eGXNmTvg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1178681,
+          "following_count": 5796,
+          "like_count": 280939,
+          "listed_count": 10699,
+          "media_count": 83642,
+          "tweet_count": 215676
+        },
+        "url": "https://t.co/H5kvTa6Tzt",
+        "username": "atrupar",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

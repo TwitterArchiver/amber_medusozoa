@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "conversation_id": "2128052881135952370",
+    "created_at": "2026-12-02T09:05:18.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T10:05:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128052881135952370"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1877311712845770757",
+          "start": 3,
+          "username": "wu05397190298"
+        },
+        {
+          "end": 26,
+          "id": "2101318474404683777",
+          "start": 19,
+          "username": "pteqwb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128052881135952370",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 32
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127746496342974957",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wu05397190298: @pteqwb 中国男人被全球警察疯抢"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "conversation_id": "2128052881135952370",
+        "created_at": "2026-12-02T09:05:18.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T10:05:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128052881135952370"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1877311712845770757",
+              "start": 3,
+              "username": "wu05397190298"
+            },
+            {
+              "end": 26,
+              "id": "2101318474404683777",
+              "start": 19,
+              "username": "pteqwb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128052881135952370",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 32
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127746496342974957",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wu05397190298: @pteqwb 中国男人被全球警察疯抢"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1877311712845770757",
+        "conversation_id": "2127601832860262686",
+        "created_at": "2026-12-01T12:47:51.000Z",
+        "display_text_range": [
+          8,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T13:47:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127746496342974957"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2101318474404683777",
+              "start": 0,
+              "username": "pteqwb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127746496342974957",
+        "in_reply_to_user_id": "2101318474404683777",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 18230,
+          "like_count": 963,
+          "quote_count": 7,
+          "reply_count": 10,
+          "retweet_count": 32
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127601832860262686",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pteqwb 中国男人被全球警察疯抢"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf 175cm 55kg / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 39,
+                "start": 26,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 trt /🚪$50",
+        "most_recent_tweet_id": "2128052881135952370",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14425,
+          "following_count": 1631,
+          "like_count": 16998,
+          "listed_count": 28,
+          "media_count": 640,
+          "tweet_count": 9957
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-09T11:09:40.000Z",
+        "description": "",
+        "id": "1877311712845770757",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127746496342974957",
+        "name": "Whisper",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089040943936909312/dMbXNc57_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 7,
+          "like_count": 33,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 10
+        },
+        "url": "",
+        "username": "wu05397190298",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-19T14:34:46.000Z",
+        "description": "社会观察｜现实吐槽｜风是自由的\n不讨好任何人，也不求任何人理解",
+        "id": "2101318474404683777",
+        "is_identity_verified": false,
+        "location": "0.01km",
+        "most_recent_tweet_id": "2128049531476689407",
+        "name": "风间澈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2101318474404683777/1795226322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101319188069650432/xs4kQGo9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8682,
+          "following_count": 7531,
+          "like_count": 1573,
+          "listed_count": 5,
+          "media_count": 561,
+          "tweet_count": 3925
+        },
+        "url": "",
+        "username": "pteqwb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

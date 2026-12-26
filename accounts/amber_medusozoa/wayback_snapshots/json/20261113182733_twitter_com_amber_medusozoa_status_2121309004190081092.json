@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Cities around the world",
+          "id": "156",
+          "name": "Cities"
+        },
+        "entity": {
+          "description": "Charlotte",
+          "id": "1016389746392612865",
+          "name": "Charlotte"
+        }
+      },
+      {
+        "domain": {
+          "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+          "id": "159",
+          "name": "States"
+        },
+        "entity": {
+          "description": "North Carolina",
+          "id": "1010252770618703872",
+          "name": "North Carolina"
+        }
+      }
+    ],
+    "conversation_id": "2121309004190081092",
+    "created_at": "2026-11-13T18:27:33.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T19:27:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121309004190081092"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/hnj3pd/status/…",
+          "end": 65,
+          "expanded_url": "https://twitter.com/hnj3pd/status/2121220339032371380",
+          "start": 42,
+          "url": "https://t.co/Uap8mlwDXF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121309004190081092",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121220339032371380",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "University of North Carolina at Charlotte https://t.co/Uap8mlwDXF"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Charlotte",
+              "id": "1016389746392612865",
+              "name": "Charlotte"
+            }
+          },
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "North Carolina",
+              "id": "1010252770618703872",
+              "name": "North Carolina"
+            }
+          }
+        ],
+        "conversation_id": "2121309004190081092",
+        "created_at": "2026-11-13T18:27:33.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T19:27:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121309004190081092"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/hnj3pd/status/…",
+              "end": 65,
+              "expanded_url": "https://twitter.com/hnj3pd/status/2121220339032371380",
+              "start": 42,
+              "url": "https://t.co/Uap8mlwDXF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121309004190081092",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121220339032371380",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "University of North Carolina at Charlotte https://t.co/Uap8mlwDXF"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "991428118245191686",
+        "conversation_id": "2121220339032371380",
+        "created_at": "2026-11-13T12:35:13.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T13:35:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121220339032371380"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/camtology/stat…",
+              "end": 91,
+              "expanded_url": "https://twitter.com/camtology/status/2120971193058550060",
+              "start": 68,
+              "url": "https://t.co/ArJozISTGe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121220339032371380",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 510,
+          "impression_count": 335272,
+          "like_count": 2889,
+          "quote_count": 15,
+          "reply_count": 32,
+          "retweet_count": 38
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120971193058550060",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "what kinda fuckass university would allow this as a master's thesis https://t.co/ArJozISTGe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 37,
+                "start": 24,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 55,
+                "start": 42,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪¥240",
+        "most_recent_tweet_id": "2121309004190081092",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2104794242367500772",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13070,
+          "following_count": 1554,
+          "like_count": 15205,
+          "listed_count": 28,
+          "media_count": 596,
+          "tweet_count": 8897
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-05-01T21:24:18.000Z",
+        "description": "veritable blatherskite\nthey/he/ona ❧ ADhD ❧ ⬛🟩🟥 ❧ 日本語もOK ❧ 敬天愛人",
+        "id": "991428118245191686",
+        "is_identity_verified": false,
+        "location": "pacific time 🇨🇦",
+        "most_recent_tweet_id": "2121306595019895176",
+        "name": "tachy-zuki 𓅬",
+        "pinned_tweet_id": "2108080922457420065",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/991428118245191686/1736148988",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054822946783608832/VbbgtOiQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 105,
+          "following_count": 418,
+          "like_count": 299976,
+          "listed_count": 4,
+          "media_count": 1917,
+          "tweet_count": 13401
+        },
+        "url": "",
+        "username": "hnj3pd",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

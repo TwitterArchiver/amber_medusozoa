@@ -1,0 +1,368 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2122372783778795520"
+      ],
+      "media_source_tweet_id": [
+        "2122372862606770426"
+      ]
+    },
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2122559939776238074",
+    "created_at": "2026-11-17T05:18:19.000Z",
+    "display_text_range": [
+      0,
+      100
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T06:18:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122559939776238074"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1545138500999299074",
+          "start": 3,
+          "username": "robfilms_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/gzvmgPYm7A",
+          "end": 100,
+          "expanded_url": "https://x.com/robfilms_/status/2122372862606770426/video/1",
+          "media_key": "13_2122372783778795520",
+          "start": 77,
+          "url": "https://t.co/gzvmgPYm7A"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122559939776238074",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2122372783778795520"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4390
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122372862606770426",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @robfilms_: THE RANGE THE TALENT THE VERSATILITY. nobody does it like him https://t.co/gzvmgPYm7A"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 62065,
+        "height": 720,
+        "media_key": "13_2122372783778795520",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122372783778795520/img/VwwyXxfLOEMm7Z8j.jpg",
+        "public_metrics": {
+          "view_count": 1138692
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122372783778795520/vid/avc1/478x270/tFE3k6gj3AH2e3KJ.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122372783778795520/vid/avc1/638x360/oAi2Ms_X5XMGIqKi.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122372783778795520/vid/avc1/1278x720/FZO5DsPaEl_U72nz.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122372783778795520/pl/AsajGnsLVOvo6vDk.m3u8?v=a5b"
+          }
+        ],
+        "width": 1278
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122372783778795520"
+          ],
+          "media_source_tweet_id": [
+            "2122372862606770426"
+          ]
+        },
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2122559939776238074",
+        "created_at": "2026-11-17T05:18:19.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T06:18:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122559939776238074"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1545138500999299074",
+              "start": 3,
+              "username": "robfilms_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gzvmgPYm7A",
+              "end": 100,
+              "expanded_url": "https://x.com/robfilms_/status/2122372862606770426/video/1",
+              "media_key": "13_2122372783778795520",
+              "start": 77,
+              "url": "https://t.co/gzvmgPYm7A"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122559939776238074",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2122372783778795520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4390
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122372862606770426",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @robfilms_: THE RANGE THE TALENT THE VERSATILITY. nobody does it like him https://t.co/gzvmgPYm7A"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122372783778795520"
+          ]
+        },
+        "author_id": "1545138500999299074",
+        "conversation_id": "2122372862606770426",
+        "created_at": "2026-11-16T16:54:56.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T17:54:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122372862606770426"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gzvmgPYm7A",
+              "end": 85,
+              "expanded_url": "https://x.com/robfilms_/status/2122372862606770426/video/1",
+              "media_key": "13_2122372783778795520",
+              "start": 62,
+              "url": "https://t.co/gzvmgPYm7A"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122372862606770426",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2122372783778795520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7957,
+          "impression_count": 2544644,
+          "like_count": 49290,
+          "quote_count": 654,
+          "reply_count": 96,
+          "retweet_count": 4390
+        },
+        "reply_settings": "everyone",
+        "text": "THE RANGE THE TALENT THE VERSATILITY. nobody does it like him https://t.co/gzvmgPYm7A"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 37,
+                "start": 24,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 55,
+                "start": 42,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪$50",
+        "most_recent_tweet_id": "2122559939776238074",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13492,
+          "following_count": 1569,
+          "like_count": 15607,
+          "listed_count": 30,
+          "media_count": 617,
+          "tweet_count": 9085
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-07T20:11:56.000Z",
+        "description": "robert pattinson’s campaign manager",
+        "id": "1545138500999299074",
+        "is_identity_verified": false,
+        "location": "she/her 20",
+        "most_recent_tweet_id": "2122451475498733649",
+        "name": "nina",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545138500999299074/1793699580",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116263959107932160/JDumo3uI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3275,
+          "following_count": 453,
+          "like_count": 106391,
+          "listed_count": 5,
+          "media_count": 738,
+          "tweet_count": 4446
+        },
+        "url": "",
+        "username": "robfilms_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,540 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1191453702109843462",
+          "name": "Kevin Aymoz"
+        }
+      },
+      {
+        "domain": {
+          "description": "Types of sports, like soccer and basketball",
+          "id": "11",
+          "name": "Sport"
+        },
+        "entity": {
+          "description": "Figure skating",
+          "id": "847901331507470336",
+          "name": "Figure skating"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+          "id": "1557697289971322880",
+          "name": "Sports & Fitness Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "An athlete in the world, like Serena Williams or Lionel Messi",
+          "id": "60",
+          "name": "Athlete"
+        },
+        "entity": {
+          "id": "1191453702109843462",
+          "name": "Kevin Aymoz"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Sports",
+          "id": "847900493514891265",
+          "name": "Sports"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Figure skating",
+          "id": "847901331507470336",
+          "name": "Figure skating"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1191453702109843462",
+          "name": "Kevin Aymoz"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1260978608199266304",
+          "name": "Winter sports"
+        }
+      }
+    ],
+    "conversation_id": "2133381535961325949",
+    "created_at": "2026-12-17T01:59:29.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T02:59:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133381535961325949"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1632034800440864768",
+          "start": 3,
+          "username": "liugloria5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133381535961325949",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 34
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132912344506257700",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @liugloria5: 直接抓住 Aymoz 的彩虹徽章，告诫他必须摘掉？？？这是什么黑道组织吗？他们凭什么干涉别人，还他妈的用这么野蛮的方式？\n这种独裁式、无人权、对一切被中共划入意识形态对立面的事物进行一刀切的处理方式，平时对我们老中人用习惯了，就以为只要是在老中的…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1191453702109843462",
+              "name": "Kevin Aymoz"
+            }
+          },
+          {
+            "domain": {
+              "description": "Types of sports, like soccer and basketball",
+              "id": "11",
+              "name": "Sport"
+            },
+            "entity": {
+              "description": "Figure skating",
+              "id": "847901331507470336",
+              "name": "Figure skating"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+              "id": "1557697289971322880",
+              "name": "Sports & Fitness Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "An athlete in the world, like Serena Williams or Lionel Messi",
+              "id": "60",
+              "name": "Athlete"
+            },
+            "entity": {
+              "id": "1191453702109843462",
+              "name": "Kevin Aymoz"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sports",
+              "id": "847900493514891265",
+              "name": "Sports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Figure skating",
+              "id": "847901331507470336",
+              "name": "Figure skating"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1191453702109843462",
+              "name": "Kevin Aymoz"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1260978608199266304",
+              "name": "Winter sports"
+            }
+          }
+        ],
+        "conversation_id": "2133381535961325949",
+        "created_at": "2026-12-17T01:59:29.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T02:59:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133381535961325949"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1632034800440864768",
+              "start": 3,
+              "username": "liugloria5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133381535961325949",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 34
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132912344506257700",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @liugloria5: 直接抓住 Aymoz 的彩虹徽章，告诫他必须摘掉？？？这是什么黑道组织吗？他们凭什么干涉别人，还他妈的用这么野蛮的方式？\n这种独裁式、无人权、对一切被中共划入意识形态对立面的事物进行一刀切的处理方式，平时对我们老中人用习惯了，就以为只要是在老中的…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1632034800440864768",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1191453702109843462",
+              "name": "Kevin Aymoz"
+            }
+          },
+          {
+            "domain": {
+              "description": "Types of sports, like soccer and basketball",
+              "id": "11",
+              "name": "Sport"
+            },
+            "entity": {
+              "description": "Figure skating",
+              "id": "847901331507470336",
+              "name": "Figure skating"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+              "id": "1557697289971322880",
+              "name": "Sports & Fitness Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "An athlete in the world, like Serena Williams or Lionel Messi",
+              "id": "60",
+              "name": "Athlete"
+            },
+            "entity": {
+              "id": "1191453702109843462",
+              "name": "Kevin Aymoz"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sports",
+              "id": "847900493514891265",
+              "name": "Sports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Figure skating",
+              "id": "847901331507470336",
+              "name": "Figure skating"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1191453702109843462",
+              "name": "Kevin Aymoz"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1260978608199266304",
+              "name": "Winter sports"
+            }
+          }
+        ],
+        "conversation_id": "2132912344506257700",
+        "created_at": "2026-12-15T18:55:05.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T19:55:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132912344506257700"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/queerlawwatchc…",
+              "end": 161,
+              "expanded_url": "https://twitter.com/queerlawwatchcn/status/2132892254620512268",
+              "start": 138,
+              "url": "https://t.co/QALYcSOKIs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132912344506257700",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "直接抓住 Aymoz 的彩虹徽章，告诫他必须摘掉？？？这是什么黑道组织吗？他们凭什么干涉别人，还他妈的用这么野蛮的方式？\n这种独裁式、无人权、对一切被中共划入意识形态对立面的事物进行一刀切的处理方式，平时对我们老中人用习惯了，就以为只要是在老中的土地上，对谁都可以这样是吧？\n换成别的政治议题，我觉得他们未必敢直接这么干，但在同性恋、LGBTQ 议题上，他们就是敢。他们习惯了把中国的酷儿当成老鼠：你可以存在，但不要让我知道你存在；你不准出现在阳光下，不准和异性恋共享同一片阳光。他们习惯了这样对待中国的酷儿，就以为这样对待全世界的酷儿也是理所当然的，结果翻车了吧，全球翻车，哈哈哈哈哈哈。\n不管这是老中哪个级别的机构干出来的事，都要感谢你们为让全世界进一步认识中国酷儿的真实处境贡献了一臂之力。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 10390,
+          "like_count": 456,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 34
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132892254620512268",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "直接抓住 Aymoz 的彩虹徽章，告诫他必须摘掉？？？这是什么黑道组织吗？他们凭什么干涉别人，还他妈的用这么野蛮的方式？\n这种独裁式、无人权、对一切被中共划入意识形态对立面的事物进行一刀切的处理方式，平时对我们老中人用习惯了，就以为只要是在老中的土地上，对谁都可以这样是吧？ https://t.co/QALYcSOKIs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf @amber_toffee / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "amber_toffee"
+              },
+              {
+                "end": 42,
+                "start": 29,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 ᴛʀᴛ /🚪$50",
+        "most_recent_tweet_id": "2133381535961325949",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130003710143078400/ORh1OCdE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15142,
+          "following_count": 1661,
+          "like_count": 18047,
+          "listed_count": 30,
+          "media_count": 673,
+          "tweet_count": 10917
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-04T15:06:52.000Z",
+        "description": "永爱小娘炮",
+        "id": "1632034800440864768",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133262904170533321",
+        "name": "Jesuis",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1632034800440864768/1794299780",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1923297883119292417/Aif4zpMm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 287,
+          "following_count": 95,
+          "like_count": 1730,
+          "listed_count": 1,
+          "media_count": 11,
+          "tweet_count": 221
+        },
+        "url": "",
+        "username": "liugloria5",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

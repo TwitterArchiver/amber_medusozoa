@@ -1,0 +1,338 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123088916974604288",
+        "3_2123088916949381120"
+      ]
+    },
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+          "id": "1557697121477832705",
+          "name": "Publisher & News Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Books and literature",
+          "id": "847519659179954178",
+          "name": "Books"
+        }
+      },
+      {
+        "domain": {
+          "description": "A product taxonomy for labeling categories of products. ",
+          "id": "173",
+          "name": "Product Taxonomy"
+        },
+        "entity": {
+          "description": "Books and literature",
+          "id": "847519659179954178",
+          "name": "Books"
+        }
+      }
+    ],
+    "conversation_id": "2123088920082559457",
+    "created_at": "2026-11-18T16:20:18.000Z",
+    "display_text_range": [
+      0,
+      98
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T17:20:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123088920082559457"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/i2fQFAgGiD",
+          "end": 122,
+          "expanded_url": "https://x.com/amber_medusozoa/status/2123088920082559457/photo/1",
+          "media_key": "3_2123088916974604288",
+          "start": 99,
+          "url": "https://t.co/i2fQFAgGiD"
+        },
+        {
+          "display_url": "pic.x.com/i2fQFAgGiD",
+          "end": 122,
+          "expanded_url": "https://x.com/amber_medusozoa/status/2123088920082559457/photo/2",
+          "media_key": "3_2123088916949381120",
+          "start": 99,
+          "url": "https://t.co/i2fQFAgGiD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123088920082559457",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123088916974604288"
+      },
+      {
+        "media_key": "3_2123088916949381120"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "由跨性别相关放送，跨儿文学小组，One Among Us等暨TDoR&amp;TDoV筹备委员会制作的2026年Tdor纪念晚会将于11月21日晚如期播出，请大家扫码加入通知群，收取实时资讯，感谢 https://t.co/i2fQFAgGiD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2123088916974604288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXa6HxLXEAAeM3W.jpg",
+        "width": 920
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123088916949381120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXa6HxFWMAAOyRK.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123088916974604288",
+            "3_2123088916949381120"
+          ]
+        },
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+              "id": "1557697121477832705",
+              "name": "Publisher & News Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          },
+          {
+            "domain": {
+              "description": "A product taxonomy for labeling categories of products. ",
+              "id": "173",
+              "name": "Product Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          }
+        ],
+        "conversation_id": "2123088920082559457",
+        "created_at": "2026-11-18T16:20:18.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T17:20:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123088920082559457"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/i2fQFAgGiD",
+              "end": 122,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2123088920082559457/photo/1",
+              "media_key": "3_2123088916974604288",
+              "start": 99,
+              "url": "https://t.co/i2fQFAgGiD"
+            },
+            {
+              "display_url": "pic.x.com/i2fQFAgGiD",
+              "end": 122,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2123088920082559457/photo/2",
+              "media_key": "3_2123088916949381120",
+              "start": 99,
+              "url": "https://t.co/i2fQFAgGiD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123088920082559457",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123088916974604288"
+          },
+          {
+            "media_key": "3_2123088916949381120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "由跨性别相关放送，跨儿文学小组，One Among Us等暨TDoR&amp;TDoV筹备委员会制作的2026年Tdor纪念晚会将于11月21日晚如期播出，请大家扫码加入通知群，收取实时资讯，感谢 https://t.co/i2fQFAgGiD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf / 175cm 55kg \n❦ @noaayoyaoaya / ✦ @amber_toffee\n✍︎ https://t.co/W74fuif0mm",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 40,
+                "start": 27,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 58,
+                "start": 45,
+                "username": "amber_toffee"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "open.substack.com/pub/amberjelly…",
+                "end": 85,
+                "expanded_url": "http://open.substack.com/pub/amberjellyfish",
+                "start": 62,
+                "url": "https://t.co/W74fuif0mm"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪$50",
+        "most_recent_tweet_id": "2123088920082559457",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13919,
+          "following_count": 1576,
+          "like_count": 15804,
+          "listed_count": 28,
+          "media_count": 621,
+          "tweet_count": 9185
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

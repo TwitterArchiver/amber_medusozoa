@@ -1,0 +1,844 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "id": "1297951101136732160",
+          "name": "Animation & comics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t ",
+          "id": "1005928152298737664",
+          "name": "Cyberpunk 2077"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t ",
+          "id": "1005928152298737664",
+          "name": "Cyberpunk 2077"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t ",
+          "id": "1005928152298737664",
+          "name": "Cyberpunk 2077"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1311309260597329921",
+          "name": "Visual novels"
+        }
+      }
+    ],
+    "conversation_id": "2127219258488668282",
+    "created_at": "2026-11-30T01:52:47.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T02:52:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127219258488668282"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1991741761048481792",
+          "start": 3,
+          "username": "struttonpigeon"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127219258488668282",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127193509279220142",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @struttonpigeon: UPCOMING CYBERPUNK VISUAL NOVEL \"THE SHELL OF THESEUS\"\n\n\"after they've replaced all their flesh and blood with machiner…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2127193488894861312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVPNTIaIAAwn9g.jpg",
+        "width": 1410
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127193488894877696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVPNTIaYAAgEr5.jpg",
+        "width": 1424
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127193488920072192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVPNTOa0AAqfA0.jpg",
+        "width": 1424
+      },
+      {
+        "height": 806,
+        "media_key": "3_2127193489360494593",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVPNU3bIAET8oH.jpg",
+        "width": 1440
+      },
+      {
+        "height": 806,
+        "media_key": "3_2127193488903352320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVPNTKbsAAxQrC.jpg",
+        "width": 1440
+      },
+      {
+        "height": 810,
+        "media_key": "3_2127193488911728640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVPNTMbgAAlcPo.jpg",
+        "width": 1440
+      },
+      {
+        "height": 810,
+        "media_key": "3_2127193488894951424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVPNTIbgAAWa2_.jpg",
+        "width": 1440
+      },
+      {
+        "height": 806,
+        "media_key": "3_2127193488886513664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVPNTGawAAnwWQ.jpg",
+        "width": 1440
+      },
+      {
+        "height": 816,
+        "media_key": "3_2127193488945221632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVPNTUakAAooYn.jpg",
+        "width": 1440
+      },
+      {
+        "height": 816,
+        "media_key": "3_2127193488978759680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVPNTcaUAArvXa.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t ",
+              "id": "1005928152298737664",
+              "name": "Cyberpunk 2077"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t ",
+              "id": "1005928152298737664",
+              "name": "Cyberpunk 2077"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t ",
+              "id": "1005928152298737664",
+              "name": "Cyberpunk 2077"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1311309260597329921",
+              "name": "Visual novels"
+            }
+          }
+        ],
+        "conversation_id": "2127219258488668282",
+        "created_at": "2026-11-30T01:52:47.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T02:52:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127219258488668282"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1991741761048481792",
+              "start": 3,
+              "username": "struttonpigeon"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127219258488668282",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127193509279220142",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @struttonpigeon: UPCOMING CYBERPUNK VISUAL NOVEL \"THE SHELL OF THESEUS\"\n\n\"after they've replaced all their flesh and blood with machiner…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127193488894861312",
+            "3_2127193488894877696",
+            "3_2127193488920072192",
+            "3_2127193489360494593",
+            "3_2127193488903352320",
+            "3_2127193488911728640",
+            "3_2127193488894951424",
+            "3_2127193488886513664",
+            "3_2127193488945221632",
+            "3_2127193488978759680"
+          ]
+        },
+        "author_id": "1991741761048481792",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t ",
+              "id": "1005928152298737664",
+              "name": "Cyberpunk 2077"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t ",
+              "id": "1005928152298737664",
+              "name": "Cyberpunk 2077"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t ",
+              "id": "1005928152298737664",
+              "name": "Cyberpunk 2077"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1311309260597329921",
+              "name": "Visual novels"
+            }
+          }
+        ],
+        "conversation_id": "2127193509279220142",
+        "created_at": "2026-11-30T00:10:28.000Z",
+        "display_text_range": [
+          0,
+          275
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T01:10:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127193509279220142"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "\"DO NOT BARK\"不可吠物 女女、黑色幽默与复古未来的多周目叙事 独立游戏《忒修丝之壳》开发中，demo将在steam发布 游戏相关情报陆续解锁中，感谢支持～",
+              "display_url": "xhslink.cn/m/4Jz81uT8Vz9",
+              "end": 275,
+              "expanded_url": "https://xhslink.cn/m/4Jz81uT8Vz9",
+              "start": 252,
+              "status": 200,
+              "title": "不可吠物[DNB]工作室 - rednote",
+              "unwound_url": "https://www.rednote.com/user/profile/6773ce660000000018015c40?xsec_token=YBOooZGAvTVq1T_7Nveo8mURoDVjHoPdKefo2q3a1wUy8=&xsec_source=app_share&xhsshare=CopyLink&shareRedId=ODZHMTRHNTw2NzUyOTgwNjY0OTc8OTpC&apptime=1795996931&share_id=632ac593a0d0494ab31cf9677f3a9f12",
+              "url": "https://t.co/nNzRr4IcOP"
+            },
+            {
+              "display_url": "pic.x.com/1gPjgayMpV",
+              "end": 299,
+              "expanded_url": "https://x.com/struttonpigeon/status/2127193509279220142/photo/1",
+              "media_key": "3_2127193488894861312",
+              "start": 276,
+              "url": "https://t.co/1gPjgayMpV"
+            },
+            {
+              "display_url": "pic.x.com/1gPjgayMpV",
+              "end": 299,
+              "expanded_url": "https://x.com/struttonpigeon/status/2127193509279220142/photo/2",
+              "media_key": "3_2127193488894877696",
+              "start": 276,
+              "url": "https://t.co/1gPjgayMpV"
+            },
+            {
+              "display_url": "pic.x.com/1gPjgayMpV",
+              "end": 299,
+              "expanded_url": "https://x.com/struttonpigeon/status/2127193509279220142/photo/3",
+              "media_key": "3_2127193488920072192",
+              "start": 276,
+              "url": "https://t.co/1gPjgayMpV"
+            },
+            {
+              "display_url": "pic.x.com/1gPjgayMpV",
+              "end": 299,
+              "expanded_url": "https://x.com/struttonpigeon/status/2127193509279220142/photo/4",
+              "media_key": "3_2127193489360494593",
+              "start": 276,
+              "url": "https://t.co/1gPjgayMpV"
+            },
+            {
+              "display_url": "pic.x.com/1gPjgayMpV",
+              "end": 299,
+              "expanded_url": "https://x.com/struttonpigeon/status/2127193509279220142/photo/5",
+              "media_key": "3_2127193488903352320",
+              "start": 276,
+              "url": "https://t.co/1gPjgayMpV"
+            },
+            {
+              "display_url": "pic.x.com/1gPjgayMpV",
+              "end": 299,
+              "expanded_url": "https://x.com/struttonpigeon/status/2127193509279220142/photo/6",
+              "media_key": "3_2127193488911728640",
+              "start": 276,
+              "url": "https://t.co/1gPjgayMpV"
+            },
+            {
+              "display_url": "pic.x.com/1gPjgayMpV",
+              "end": 299,
+              "expanded_url": "https://x.com/struttonpigeon/status/2127193509279220142/photo/7",
+              "media_key": "3_2127193488894951424",
+              "start": 276,
+              "url": "https://t.co/1gPjgayMpV"
+            },
+            {
+              "display_url": "pic.x.com/1gPjgayMpV",
+              "end": 299,
+              "expanded_url": "https://x.com/struttonpigeon/status/2127193509279220142/photo/8",
+              "media_key": "3_2127193488886513664",
+              "start": 276,
+              "url": "https://t.co/1gPjgayMpV"
+            },
+            {
+              "display_url": "pic.x.com/1gPjgayMpV",
+              "end": 299,
+              "expanded_url": "https://x.com/struttonpigeon/status/2127193509279220142/photo/9",
+              "media_key": "3_2127193488945221632",
+              "start": 276,
+              "url": "https://t.co/1gPjgayMpV"
+            },
+            {
+              "display_url": "pic.x.com/1gPjgayMpV",
+              "end": 299,
+              "expanded_url": "https://x.com/struttonpigeon/status/2127193509279220142/photo/10",
+              "media_key": "3_2127193488978759680",
+              "start": 276,
+              "url": "https://t.co/1gPjgayMpV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127193509279220142",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2127193488894861312"
+          },
+          {
+            "media_key": "3_2127193488894877696"
+          },
+          {
+            "media_key": "3_2127193488920072192"
+          },
+          {
+            "media_key": "3_2127193489360494593"
+          },
+          {
+            "media_key": "3_2127193488903352320"
+          },
+          {
+            "media_key": "3_2127193488911728640"
+          },
+          {
+            "media_key": "3_2127193488894951424"
+          },
+          {
+            "media_key": "3_2127193488886513664"
+          },
+          {
+            "media_key": "3_2127193488945221632"
+          },
+          {
+            "media_key": "3_2127193488978759680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 381,
+          "like_count": 17,
+          "quote_count": 3,
+          "reply_count": 1,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "UPCOMING CYBERPUNK VISUAL NOVEL \"THE SHELL OF THESEUS\"\n\n\"after they've replaced all their flesh and blood with machinery, are they still human?\"\n\na story centered around women, dark humour, your choices (and possible yuri route 👀)\n\ndev team's rednote: https://t.co/nNzRr4IcOP https://t.co/1gPjgayMpV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✿ #ts #mtf 175cm 55kg / ❦ @noaayoyaoaya \n✦ https://t.co/W74fuif0mm",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 39,
+                "start": 26,
+                "username": "noaayoyaoaya"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "open.substack.com/pub/amberjelly…",
+                "end": 66,
+                "expanded_url": "http://open.substack.com/pub/amberjellyfish",
+                "start": 43,
+                "url": "https://t.co/W74fuif0mm"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 trt /🚪$50",
+        "most_recent_tweet_id": "2127219258488668282",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14341,
+          "following_count": 1624,
+          "like_count": 16751,
+          "listed_count": 27,
+          "media_count": 637,
+          "tweet_count": 9731
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-21T05:33:40.000Z",
+        "description": "mandarin chinese to english translator, @LoveCurseFYS, Dry Spring Monologue, & more🦋 opinions my own. baihe, games, and an evil third thing",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 40,
+                "username": "LoveCurseFYS"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "struttonpigeon.carrd.co",
+                "end": 23,
+                "expanded_url": "https://struttonpigeon.carrd.co",
+                "start": 0,
+                "url": "https://t.co/gKKrY21PWU"
+              }
+            ]
+          }
+        },
+        "id": "1991741761048481792",
+        "is_identity_verified": false,
+        "location": "ic: 不学禅 | they/他 lesbian, 22",
+        "most_recent_tweet_id": "2127213358625821137",
+        "name": "bobbu/alfie 🦋",
+        "pinned_tweet_id": "2073526410581344514",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1991741761048481792/1795763843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126216708998197248/S6GwqZ-L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 206,
+          "following_count": 106,
+          "like_count": 7683,
+          "listed_count": 0,
+          "media_count": 282,
+          "tweet_count": 2302
+        },
+        "url": "https://t.co/gKKrY21PWU",
+        "username": "struttonpigeon",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

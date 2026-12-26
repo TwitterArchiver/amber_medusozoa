@@ -1,0 +1,642 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "News Categories like Entertainment or Technology",
+          "id": "69",
+          "name": "News Vertical"
+        },
+        "entity": {
+          "id": "1291447199595782144",
+          "name": "United States politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A section of a government, like The Supreme Court",
+          "id": "88",
+          "name": "Political Body"
+        },
+        "entity": {
+          "description": "Conversation about the Supreme Court and justices",
+          "id": "867872043672326144",
+          "name": "Supreme Court of the United States"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Conversation about the Supreme Court and justices",
+          "id": "867872043672326144",
+          "name": "Supreme Court of the United States"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Political Body",
+          "id": "1068583660914266113",
+          "name": "Government institutions"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1518650792080666625",
+          "name": "United States government institutions"
+        }
+      }
+    ],
+    "conversation_id": "2135258904351440947",
+    "created_at": "2026-12-22T06:19:28.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T07:19:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135258904351440947"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1646206488384356370",
+          "start": 3,
+          "username": "springbris"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135258904351440947",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 147
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135026826669953027",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @springbris: this is genuinely one of the most insane lies that has been bandied around in recent months. A trans guy argued in front of…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 832,
+        "media_key": "3_2135026821041115136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaEjlPYWUAAuZPC.jpg",
+        "width": 1206
+      },
+      {
+        "height": 979,
+        "media_key": "3_2135026821045366785",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaEjlPZXMAE-pWx.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1053,
+        "media_key": "3_2135026821037002752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaEjlPXXkAA21Pn.jpg",
+        "width": 1206
+      },
+      {
+        "height": 620,
+        "media_key": "3_2135026821070532609",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaEjlPfXMAESDoh.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1131,
+        "media_key": "3_2135026821057933312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaEjlPcW8AA3sXU.jpg",
+        "width": 1206
+      },
+      {
+        "height": 890,
+        "media_key": "3_2135026821036986368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaEjlPXXUAAOXp9.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1040,
+        "media_key": "3_2135026821053702144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaEjlPbWYAAudtN.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "News Categories like Entertainment or Technology",
+              "id": "69",
+              "name": "News Vertical"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A section of a government, like The Supreme Court",
+              "id": "88",
+              "name": "Political Body"
+            },
+            "entity": {
+              "description": "Conversation about the Supreme Court and justices",
+              "id": "867872043672326144",
+              "name": "Supreme Court of the United States"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Conversation about the Supreme Court and justices",
+              "id": "867872043672326144",
+              "name": "Supreme Court of the United States"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Political Body",
+              "id": "1068583660914266113",
+              "name": "Government institutions"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1518650792080666625",
+              "name": "United States government institutions"
+            }
+          }
+        ],
+        "conversation_id": "2135258904351440947",
+        "created_at": "2026-12-22T06:19:28.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T07:19:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135258904351440947"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1646206488384356370",
+              "start": 3,
+              "username": "springbris"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135258904351440947",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 147
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135026826669953027",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @springbris: this is genuinely one of the most insane lies that has been bandied around in recent months. A trans guy argued in front of…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2135026821041115136",
+            "3_2135026821045366785",
+            "3_2135026821037002752",
+            "3_2135026821070532609",
+            "3_2135026821057933312",
+            "3_2135026821036986368",
+            "3_2135026821053702144"
+          ]
+        },
+        "author_id": "1646206488384356370",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "News Categories like Entertainment or Technology",
+              "id": "69",
+              "name": "News Vertical"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A section of a government, like The Supreme Court",
+              "id": "88",
+              "name": "Political Body"
+            },
+            "entity": {
+              "description": "Conversation about the Supreme Court and justices",
+              "id": "867872043672326144",
+              "name": "Supreme Court of the United States"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Conversation about the Supreme Court and justices",
+              "id": "867872043672326144",
+              "name": "Supreme Court of the United States"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Political Body",
+              "id": "1068583660914266113",
+              "name": "Government institutions"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1518650792080666625",
+              "name": "United States government institutions"
+            }
+          }
+        ],
+        "conversation_id": "2135026826669953027",
+        "created_at": "2026-12-21T14:57:17.000Z",
+        "display_text_range": [
+          0,
+          268
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T15:57:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135026826669953027"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VvxdxefEx3",
+              "end": 292,
+              "expanded_url": "https://x.com/springbris/status/2135026826669953027/photo/1",
+              "media_key": "3_2135026821041115136",
+              "start": 269,
+              "url": "https://t.co/VvxdxefEx3"
+            },
+            {
+              "display_url": "pic.x.com/VvxdxefEx3",
+              "end": 292,
+              "expanded_url": "https://x.com/springbris/status/2135026826669953027/photo/2",
+              "media_key": "3_2135026821045366785",
+              "start": 269,
+              "url": "https://t.co/VvxdxefEx3"
+            },
+            {
+              "display_url": "pic.x.com/VvxdxefEx3",
+              "end": 292,
+              "expanded_url": "https://x.com/springbris/status/2135026826669953027/photo/3",
+              "media_key": "3_2135026821037002752",
+              "start": 269,
+              "url": "https://t.co/VvxdxefEx3"
+            },
+            {
+              "display_url": "pic.x.com/VvxdxefEx3",
+              "end": 292,
+              "expanded_url": "https://x.com/springbris/status/2135026826669953027/photo/4",
+              "media_key": "3_2135026821070532609",
+              "start": 269,
+              "url": "https://t.co/VvxdxefEx3"
+            },
+            {
+              "display_url": "pic.x.com/VvxdxefEx3",
+              "end": 292,
+              "expanded_url": "https://x.com/springbris/status/2135026826669953027/photo/5",
+              "media_key": "3_2135026821057933312",
+              "start": 269,
+              "url": "https://t.co/VvxdxefEx3"
+            },
+            {
+              "display_url": "pic.x.com/VvxdxefEx3",
+              "end": 292,
+              "expanded_url": "https://x.com/springbris/status/2135026826669953027/photo/6",
+              "media_key": "3_2135026821036986368",
+              "start": 269,
+              "url": "https://t.co/VvxdxefEx3"
+            },
+            {
+              "display_url": "pic.x.com/VvxdxefEx3",
+              "end": 292,
+              "expanded_url": "https://x.com/springbris/status/2135026826669953027/photo/7",
+              "media_key": "3_2135026821053702144",
+              "start": 269,
+              "url": "https://t.co/VvxdxefEx3"
+            },
+            {
+              "display_url": "x.com/jax_americana/…",
+              "end": 316,
+              "expanded_url": "https://twitter.com/jax_americana/status/2134764016949989755",
+              "start": 293,
+              "url": "https://t.co/tN6nBgrtFj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135026826669953027",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2135026821041115136"
+          },
+          {
+            "media_key": "3_2135026821045366785"
+          },
+          {
+            "media_key": "3_2135026821037002752"
+          },
+          {
+            "media_key": "3_2135026821070532609"
+          },
+          {
+            "media_key": "3_2135026821057933312"
+          },
+          {
+            "media_key": "3_2135026821036986368"
+          },
+          {
+            "media_key": "3_2135026821053702144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 210,
+          "impression_count": 31381,
+          "like_count": 1103,
+          "quote_count": 4,
+          "reply_count": 10,
+          "retweet_count": 147
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134764016949989755",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "this is genuinely one of the most insane lies that has been bandied around in recent months. A trans guy argued in front of the Supreme Court that banning HRT for trans minors was sex discrimination and that it was necessary to allow trans minors to live a normal life https://t.co/VvxdxefEx3 https://t.co/tN6nBgrtFj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf @amber_toffee / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "amber_toffee"
+              },
+              {
+                "end": 42,
+                "start": 29,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 ᴛʀᴛ /🚪$50",
+        "most_recent_tweet_id": "2135258904351440947",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130003710143078400/ORh1OCdE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15963,
+          "following_count": 1682,
+          "like_count": 18395,
+          "listed_count": 32,
+          "media_count": 684,
+          "tweet_count": 11114
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-12T17:40:08.000Z",
+        "description": "24. he/they. then perhaps there has been no i. pfp by @takueitaku https://t.co/Q8m5OTsoHh",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 54,
+                "username": "takueitaku"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "x.com/takueitaku/sta…",
+                "end": 89,
+                "expanded_url": "https://x.com/takueitaku/status/1992352518559629742?s=46",
+                "start": 66,
+                "url": "https://t.co/Q8m5OTsoHh"
+              }
+            ]
+          }
+        },
+        "id": "1646206488384356370",
+        "is_identity_verified": false,
+        "location": "Uppsala, Sverige",
+        "most_recent_tweet_id": "2135254597794959734",
+        "name": "G*rre",
+        "pinned_tweet_id": "2083517044713005077",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1646206488384356370/1772482251",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1992374840297148416/tBs3jvFh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4720,
+          "following_count": 445,
+          "like_count": 80938,
+          "listed_count": 13,
+          "media_count": 6389,
+          "tweet_count": 47533
+        },
+        "url": "",
+        "username": "springbris",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

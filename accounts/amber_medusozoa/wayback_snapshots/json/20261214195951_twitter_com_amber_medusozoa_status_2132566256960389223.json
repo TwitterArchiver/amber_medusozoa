@@ -1,0 +1,497 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2132475788205387776"
+      ],
+      "media_source_tweet_id": [
+        "2132475813492904306"
+      ]
+    },
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A film like Rogue One: A Star Wars Story",
+          "id": "86",
+          "name": "Movie"
+        },
+        "entity": {
+          "id": "1807823670506586114",
+          "name": "Gladiator 2"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544274442051584",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Action and adventure",
+          "id": "856976360337661952",
+          "name": "Action & adventure films"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Movies",
+          "id": "1072936713134071808",
+          "name": "Movies"
+        }
+      }
+    ],
+    "conversation_id": "2132566256960389223",
+    "created_at": "2026-12-14T19:59:51.000Z",
+    "display_text_range": [
+      0,
+      131
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T20:59:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132566256960389223"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1526517532055572481",
+          "start": 3,
+          "username": "wswm7212151"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/RSGVISm0mg",
+          "end": 131,
+          "expanded_url": "https://x.com/wswm7212151/status/2132475813492904306/photo/1",
+          "media_key": "3_2132475788205387776",
+          "start": 108,
+          "url": "https://t.co/RSGVISm0mg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132566256960389223",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2132475788205387776"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 82
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132475813492904306",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wswm7212151: CBP 警员在旧金山开枪打死 50 岁亚裔母亲 Olivia Kim Quinn，\n这是公权力犯罪，不是一句“路怒”就能避开警察身份责任。\n\n川普政府必须给公开说法，必须严惩凶手。 https://t.co/RSGVISm0mg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 672,
+        "media_key": "3_2132475788205387776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZgTblgacAAND4l.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132475788205387776"
+          ],
+          "media_source_tweet_id": [
+            "2132475813492904306"
+          ]
+        },
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A film like Rogue One: A Star Wars Story",
+              "id": "86",
+              "name": "Movie"
+            },
+            "entity": {
+              "id": "1807823670506586114",
+              "name": "Gladiator 2"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Action and adventure",
+              "id": "856976360337661952",
+              "name": "Action & adventure films"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Movies",
+              "id": "1072936713134071808",
+              "name": "Movies"
+            }
+          }
+        ],
+        "conversation_id": "2132566256960389223",
+        "created_at": "2026-12-14T19:59:51.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T20:59:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132566256960389223"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1526517532055572481",
+              "start": 3,
+              "username": "wswm7212151"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RSGVISm0mg",
+              "end": 131,
+              "expanded_url": "https://x.com/wswm7212151/status/2132475813492904306/photo/1",
+              "media_key": "3_2132475788205387776",
+              "start": 108,
+              "url": "https://t.co/RSGVISm0mg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132566256960389223",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132475788205387776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 82
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132475813492904306",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wswm7212151: CBP 警员在旧金山开枪打死 50 岁亚裔母亲 Olivia Kim Quinn，\n这是公权力犯罪，不是一句“路怒”就能避开警察身份责任。\n\n川普政府必须给公开说法，必须严惩凶手。 https://t.co/RSGVISm0mg"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132475788205387776"
+          ]
+        },
+        "author_id": "1526517532055572481",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A film like Rogue One: A Star Wars Story",
+              "id": "86",
+              "name": "Movie"
+            },
+            "entity": {
+              "id": "1807823670506586114",
+              "name": "Gladiator 2"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Action and adventure",
+              "id": "856976360337661952",
+              "name": "Action & adventure films"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Movies",
+              "id": "1072936713134071808",
+              "name": "Movies"
+            }
+          }
+        ],
+        "conversation_id": "2132475813492904306",
+        "created_at": "2026-12-14T14:00:28.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T15:00:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132475813492904306"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RSGVISm0mg",
+              "end": 114,
+              "expanded_url": "https://x.com/wswm7212151/status/2132475813492904306/photo/1",
+              "media_key": "3_2132475788205387776",
+              "start": 91,
+              "url": "https://t.co/RSGVISm0mg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132475813492904306",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132475788205387776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 7619,
+          "like_count": 697,
+          "quote_count": 3,
+          "reply_count": 21,
+          "retweet_count": 82
+        },
+        "reply_settings": "everyone",
+        "text": "CBP 警员在旧金山开枪打死 50 岁亚裔母亲 Olivia Kim Quinn，\n这是公权力犯罪，不是一句“路怒”就能避开警察身份责任。\n\n川普政府必须给公开说法，必须严惩凶手。 https://t.co/RSGVISm0mg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf @amber_toffee / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "amber_toffee"
+              },
+              {
+                "end": 42,
+                "start": 29,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 ᴛʀᴛ /🚪$50",
+        "most_recent_tweet_id": "2132566256960389223",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130003710143078400/ORh1OCdE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15112,
+          "following_count": 1663,
+          "like_count": 17917,
+          "listed_count": 29,
+          "media_count": 670,
+          "tweet_count": 10798
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-17T10:59:13.000Z",
+        "description": "",
+        "id": "1526517532055572481",
+        "is_identity_verified": false,
+        "location": "大陆江苏省淮安市淮安区",
+        "most_recent_tweet_id": "2132504461612605690",
+        "name": "王默 wswm721215",
+        "pinned_tweet_id": "1825504418143535429",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1526517532055572481/1742091233",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1718877516948180992/tDpeFMtV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11529,
+          "following_count": 939,
+          "like_count": 86943,
+          "listed_count": 48,
+          "media_count": 1053,
+          "tweet_count": 26176
+        },
+        "url": "",
+        "username": "wswm7212151",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Horoscope",
+          "id": "1068226612380889088",
+          "name": "Horoscope"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Horoscope",
+          "id": "1068226612380889088",
+          "name": "Horoscope"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      }
+    ],
+    "conversation_id": "2111278809747956113",
+    "created_at": "2026-10-17T02:11:08.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T03:11:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111278809747956113"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1239009078220816386",
+          "start": 3,
+          "username": "RealiaAmelia"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111278809747956113",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 83
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111094790217457990",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @RealiaAmelia: is the purpose of astrology that it’s real and true or is it for fun? if it’s true then the fact that it’s fun should be…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Horoscope",
+              "id": "1068226612380889088",
+              "name": "Horoscope"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Horoscope",
+              "id": "1068226612380889088",
+              "name": "Horoscope"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          }
+        ],
+        "conversation_id": "2111278809747956113",
+        "created_at": "2026-10-17T02:11:08.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T03:11:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111278809747956113"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1239009078220816386",
+              "start": 3,
+              "username": "RealiaAmelia"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111278809747956113",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 83
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111094790217457990",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @RealiaAmelia: is the purpose of astrology that it’s real and true or is it for fun? if it’s true then the fact that it’s fun should be…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1239009078220816386",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Horoscope",
+              "id": "1068226612380889088",
+              "name": "Horoscope"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Horoscope",
+              "id": "1068226612380889088",
+              "name": "Horoscope"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          }
+        ],
+        "conversation_id": "2111094790217457990",
+        "created_at": "2026-10-16T13:59:54.000Z",
+        "display_text_range": [
+          0,
+          207
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T14:59:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111094790217457990"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/wormfingers/st…",
+              "end": 231,
+              "expanded_url": "https://twitter.com/wormfingers/status/2110823684269306355",
+              "start": 208,
+              "url": "https://t.co/5QCuvlNSGN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111094790217457990",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 66,
+          "impression_count": 12867,
+          "like_count": 1472,
+          "quote_count": 1,
+          "reply_count": 7,
+          "retweet_count": 83
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110823684269306355",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "is the purpose of astrology that it’s real and true or is it for fun? if it’s true then the fact that it’s fun should be irrelevant. if it’s for fun then why are you so mad at people who don’t believe in it? https://t.co/5QCuvlNSGN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf / 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 39,
+                "start": 26,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 57,
+                "start": 44,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪¥240",
+        "most_recent_tweet_id": "2111278809747956113",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2097782883188424922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12196,
+          "following_count": 1465,
+          "like_count": 12984,
+          "listed_count": 24,
+          "media_count": 556,
+          "tweet_count": 7762
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-15T02:02:51.000Z",
+        "description": "She/Her. 21. 2 Kings 2:23-24.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "locations.quiktrip.com",
+                "end": 23,
+                "expanded_url": "https://locations.quiktrip.com/",
+                "start": 0,
+                "url": "https://t.co/J7UFY7bX9O"
+              }
+            ]
+          }
+        },
+        "id": "1239009078220816386",
+        "is_identity_verified": false,
+        "location": "1/1116 convenient QT locations",
+        "most_recent_tweet_id": "2111264464297509200",
+        "name": "Amelia™",
+        "pinned_tweet_id": "1886977969182134434",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1239009078220816386/1723211078",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072035994086297600/4BwZfzJR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4281,
+          "following_count": 966,
+          "like_count": 292175,
+          "listed_count": 33,
+          "media_count": 9728,
+          "tweet_count": 97727
+        },
+        "url": "https://t.co/J7UFY7bX9O",
+        "username": "RealiaAmelia",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

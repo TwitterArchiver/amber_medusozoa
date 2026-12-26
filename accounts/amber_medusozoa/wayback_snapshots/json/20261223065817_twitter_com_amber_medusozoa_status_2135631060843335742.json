@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "conversation_id": "2135618931411030474",
+    "created_at": "2026-12-23T06:58:17.000Z",
+    "display_text_range": [
+      9,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-23T07:58:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135631060843335742"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1792805623224061952",
+          "start": 0,
+          "username": "rskhm__"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135631060843335742",
+    "in_reply_to_user_id": "1792805623224061952",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135630651965505800",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rskhm__ 哦草没事 那就和我们一样"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "conversation_id": "2135618931411030474",
+        "created_at": "2026-12-23T06:58:17.000Z",
+        "display_text_range": [
+          9,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-23T07:58:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135631060843335742"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1792805623224061952",
+              "start": 0,
+              "username": "rskhm__"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135631060843335742",
+        "in_reply_to_user_id": "1792805623224061952",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135630651965505800",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rskhm__ 哦草没事 那就和我们一样"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1792805623224061952",
+        "conversation_id": "2135618931411030474",
+        "created_at": "2026-12-23T06:56:40.000Z",
+        "display_text_range": [
+          17,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-23T07:56:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135630651965505800"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2035882965671215104",
+              "start": 0,
+              "username": "amber_medusozoa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135630651965505800",
+        "in_reply_to_user_id": "2035882965671215104",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135618931411030474",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@amber_medusozoa 本人負担って書いてるんじゃ…？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf @amber_toffee / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "amber_toffee"
+              },
+              {
+                "end": 42,
+                "start": 29,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 ᴛʀᴛ /🚪$50",
+        "most_recent_tweet_id": "2135631060843335742",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130003710143078400/ORh1OCdE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16423,
+          "following_count": 1685,
+          "like_count": 18490,
+          "listed_count": 32,
+          "media_count": 686,
+          "tweet_count": 11171
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-21T06:32:30.000Z",
+        "description": "Le Despotisme expirera, la Liberté triomphera.\n\nServante et Amie de la Liberté Chérie.\n\n❤️💍@helv_etia",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 101,
+                "start": 91,
+                "username": "helv_etia"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "gutenberg.org/cache/epub/111…",
+                "end": 23,
+                "expanded_url": "https://www.gutenberg.org/cache/epub/11136/pg11136-images.html",
+                "start": 0,
+                "url": "https://t.co/GyqmmqymxR"
+              }
+            ]
+          }
+        },
+        "id": "1792805623224061952",
+        "is_identity_verified": false,
+        "location": "The Republic of Virtue",
+        "most_recent_tweet_id": "2135630651965505800",
+        "name": "rskhm (蝋燭姫)",
+        "pinned_tweet_id": "2129725614605455717",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1792805623224061952/1786859263",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1968064270135967744/cDHrp-QC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1912,
+          "following_count": 1137,
+          "like_count": 19555,
+          "listed_count": 12,
+          "media_count": 1019,
+          "tweet_count": 21068
+        },
+        "url": "https://t.co/GyqmmqymxR",
+        "username": "rskhm__",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

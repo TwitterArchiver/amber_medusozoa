@@ -1,0 +1,701 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122313717853356032",
+        "3_2122313717832388608",
+        "3_2122313717840809985",
+        "3_2122313717849178112"
+      ]
+    },
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Tea",
+          "id": "850450940213592064",
+          "name": "Tea"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1792595821940113408",
+          "name": "Matcha"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974596161376261",
+          "name": "Dining"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597017083904",
+          "name": "QSR - Dining"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026319212",
+          "name": "McDonald's"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Food",
+          "id": "825047692124442624",
+          "name": "Food"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026319212",
+          "name": "McDonald's"
+        }
+      },
+      {
+        "domain": {
+          "description": "Topics about food, like Donuts or Brunch",
+          "id": "152",
+          "name": "Food"
+        },
+        "entity": {
+          "description": "Fast food",
+          "id": "847865239886417922",
+          "name": "Fast food Restaurants"
+        }
+      }
+    ],
+    "conversation_id": "2122313725373800739",
+    "created_at": "2026-11-16T12:59:57.000Z",
+    "display_text_range": [
+      0,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T13:59:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122313725373800739"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/4Ooygpi0NS",
+          "end": 53,
+          "expanded_url": "https://x.com/amber_medusozoa/status/2122313725373800739/photo/1",
+          "media_key": "3_2122313717853356032",
+          "start": 30,
+          "url": "https://t.co/4Ooygpi0NS"
+        },
+        {
+          "display_url": "pic.x.com/4Ooygpi0NS",
+          "end": 53,
+          "expanded_url": "https://x.com/amber_medusozoa/status/2122313725373800739/photo/2",
+          "media_key": "3_2122313717832388608",
+          "start": 30,
+          "url": "https://t.co/4Ooygpi0NS"
+        },
+        {
+          "display_url": "pic.x.com/4Ooygpi0NS",
+          "end": 53,
+          "expanded_url": "https://x.com/amber_medusozoa/status/2122313725373800739/photo/3",
+          "media_key": "3_2122313717840809985",
+          "start": 30,
+          "url": "https://t.co/4Ooygpi0NS"
+        },
+        {
+          "display_url": "pic.x.com/4Ooygpi0NS",
+          "end": 53,
+          "expanded_url": "https://x.com/amber_medusozoa/status/2122313725373800739/photo/4",
+          "media_key": "3_2122313717849178112",
+          "start": 30,
+          "url": "https://t.co/4Ooygpi0NS"
+        },
+        {
+          "display_url": "x.com/actualwebutant…",
+          "end": 77,
+          "expanded_url": "https://twitter.com/actualwebutante/status/2121588078263624023",
+          "start": 54,
+          "url": "https://t.co/bNbVthDikb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122313725373800739",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2122313717853356032"
+      },
+      {
+        "media_key": "3_2122313717832388608"
+      },
+      {
+        "media_key": "3_2122313717840809985"
+      },
+      {
+        "media_key": "3_2122313717849178112"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121588078263624023",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "热知识：你可以在芝加哥的麦当劳总部点到全球各地的麦当劳菜单 https://t.co/4Ooygpi0NS https://t.co/bNbVthDikb"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2122313717853356032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXP5FPaWgAA9jlc.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122313717832388608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXP5FPVWkAA3BJj.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122313717840809985",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXP5FPXXEAE1OjR.jpg",
+        "width": 1152
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2122313717849178112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXP5FPZWwAATKW5.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122313717853356032",
+            "3_2122313717832388608",
+            "3_2122313717840809985",
+            "3_2122313717849178112"
+          ]
+        },
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Tea",
+              "id": "850450940213592064",
+              "name": "Tea"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1792595821940113408",
+              "name": "Matcha"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596161376261",
+              "name": "Dining"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597017083904",
+              "name": "QSR - Dining"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026319212",
+              "name": "McDonald's"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Food",
+              "id": "825047692124442624",
+              "name": "Food"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026319212",
+              "name": "McDonald's"
+            }
+          },
+          {
+            "domain": {
+              "description": "Topics about food, like Donuts or Brunch",
+              "id": "152",
+              "name": "Food"
+            },
+            "entity": {
+              "description": "Fast food",
+              "id": "847865239886417922",
+              "name": "Fast food Restaurants"
+            }
+          }
+        ],
+        "conversation_id": "2122313725373800739",
+        "created_at": "2026-11-16T12:59:57.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T13:59:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122313725373800739"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4Ooygpi0NS",
+              "end": 53,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2122313725373800739/photo/1",
+              "media_key": "3_2122313717853356032",
+              "start": 30,
+              "url": "https://t.co/4Ooygpi0NS"
+            },
+            {
+              "display_url": "pic.x.com/4Ooygpi0NS",
+              "end": 53,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2122313725373800739/photo/2",
+              "media_key": "3_2122313717832388608",
+              "start": 30,
+              "url": "https://t.co/4Ooygpi0NS"
+            },
+            {
+              "display_url": "pic.x.com/4Ooygpi0NS",
+              "end": 53,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2122313725373800739/photo/3",
+              "media_key": "3_2122313717840809985",
+              "start": 30,
+              "url": "https://t.co/4Ooygpi0NS"
+            },
+            {
+              "display_url": "pic.x.com/4Ooygpi0NS",
+              "end": 53,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2122313725373800739/photo/4",
+              "media_key": "3_2122313717849178112",
+              "start": 30,
+              "url": "https://t.co/4Ooygpi0NS"
+            },
+            {
+              "display_url": "x.com/actualwebutant…",
+              "end": 77,
+              "expanded_url": "https://twitter.com/actualwebutante/status/2121588078263624023",
+              "start": 54,
+              "url": "https://t.co/bNbVthDikb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122313725373800739",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122313717853356032"
+          },
+          {
+            "media_key": "3_2122313717832388608"
+          },
+          {
+            "media_key": "3_2122313717840809985"
+          },
+          {
+            "media_key": "3_2122313717849178112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121588078263624023",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "热知识：你可以在芝加哥的麦当劳总部点到全球各地的麦当劳菜单 https://t.co/4Ooygpi0NS https://t.co/bNbVthDikb"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1333968766506561537",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Tea",
+              "id": "850450940213592064",
+              "name": "Tea"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1792595821940113408",
+              "name": "Matcha"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596161376261",
+              "name": "Dining"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597017083904",
+              "name": "QSR - Dining"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026319212",
+              "name": "McDonald's"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Food",
+              "id": "825047692124442624",
+              "name": "Food"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026319212",
+              "name": "McDonald's"
+            }
+          },
+          {
+            "domain": {
+              "description": "Topics about food, like Donuts or Brunch",
+              "id": "152",
+              "name": "Food"
+            },
+            "entity": {
+              "description": "Fast food",
+              "id": "847865239886417922",
+              "name": "Fast food Restaurants"
+            }
+          }
+        ],
+        "conversation_id": "2121588078263624023",
+        "created_at": "2026-11-14T12:56:29.000Z",
+        "display_text_range": [
+          0,
+          277
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T13:56:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121588078263624023"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121588078263624023",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {},
+          "text": "I wish there was a mega McDonald’s flagship in NYC where you could order everything off of the global McDonald’s menu. Gimme the veggie dippers from British McD’s, and the matcha mcflurries from Indonesia. I want a Chicken McDo with McSpaghetti, a McKroket, and a Nasi Lemak on the side."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 142,
+          "impression_count": 1048612,
+          "like_count": 1892,
+          "quote_count": 34,
+          "reply_count": 57,
+          "retweet_count": 47
+        },
+        "reply_settings": "everyone",
+        "text": "I wish there was a mega McDonald’s flagship in NYC where you could order everything off of the global McDonald’s menu. Gimme the veggie dippers from British McD’s, and the matcha mcflurries from Indonesia. I want a Chicken McDo with McSpaghetti, a McKroket, and a Nasi Lemak on"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 37,
+                "start": 24,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 55,
+                "start": 42,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪¥240",
+        "most_recent_tweet_id": "2122313725373800739",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2104794242367500772",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13215,
+          "following_count": 1562,
+          "like_count": 15506,
+          "listed_count": 28,
+          "media_count": 613,
+          "tweet_count": 9035
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-02T02:58:39.000Z",
+        "description": "riding the elephant in the room",
+        "id": "1333968766506561537",
+        "is_identity_verified": false,
+        "location": "the phantom tollbooth ",
+        "most_recent_tweet_id": "2122201133544599739",
+        "name": "whoreaborealis (portland 11/15-30)",
+        "pinned_tweet_id": "2064388143093059857",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1333968766506561537/1740082124",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1884090925745426432/y4LdHvW7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3923,
+          "following_count": 1039,
+          "like_count": 132802,
+          "listed_count": 46,
+          "media_count": 819,
+          "tweet_count": 19257
+        },
+        "url": "",
+        "username": "Actualwebutante",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

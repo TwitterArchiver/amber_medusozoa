@@ -1,0 +1,780 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "description": "Apple App Store",
+          "id": "10053298770",
+          "name": "Apple App Store"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10046487168",
+          "name": "App Store"
+        }
+      }
+    ],
+    "conversation_id": "2132582318548369448",
+    "created_at": "2026-12-14T21:03:40.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T22:03:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132582318548369448"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1444716723978981380",
+          "start": 3,
+          "username": "EleanorAnatidae"
+        }
+      ],
+      "urls": [
+        {
+          "description": "Download Lycoris Maps by 澜城 孙 on the App Store. See screenshots, ratings and reviews, user tips and more games like Lycoris Maps.",
+          "display_url": "apps.apple.com/cn/app/lycoris…",
+          "end": 70,
+          "expanded_url": "https://apps.apple.com/cn/app/lycoris-maps/id6813043934?l=en-GB",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2132440579607052288/bcdeUoJm?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2132440579607052288/bcdeUoJm?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 47,
+          "status": 200,
+          "title": "Lycoris Maps App - App Store",
+          "unwound_url": "https://apps.apple.com/cn/app/lycoris-maps/id6813043934?l=en-GB",
+          "url": "https://t.co/F71IDQz1y1"
+        },
+        {
+          "display_url": "t.co/1KmBns2",
+          "end": 139,
+          "start": 119,
+          "url": "https://t.co/1KmBns2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132582318548369448",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132440519443915024",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @EleanorAnatidae: Lycoris无障碍地图已上线App Store🎉\nhttps://t.co/F71IDQz1y1\n欢迎大家前往下载，随时随地找到你身边的无障碍卫生间和设施～\n—————————————\n网页版：https://t.co/1KmBns2…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2132378898612776960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZe7T3pacAA3Ms0.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2132378898604412930",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZe7T3na0AIn-aI.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2132378898629541888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZe7T3taQAASXX3.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2132378898629541889",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZe7T3taQAEmrSR.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "description": "Apple App Store",
+              "id": "10053298770",
+              "name": "Apple App Store"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10046487168",
+              "name": "App Store"
+            }
+          }
+        ],
+        "conversation_id": "2132582318548369448",
+        "created_at": "2026-12-14T21:03:40.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T22:03:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132582318548369448"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1444716723978981380",
+              "start": 3,
+              "username": "EleanorAnatidae"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Download Lycoris Maps by 澜城 孙 on the App Store. See screenshots, ratings and reviews, user tips and more games like Lycoris Maps.",
+              "display_url": "apps.apple.com/cn/app/lycoris…",
+              "end": 70,
+              "expanded_url": "https://apps.apple.com/cn/app/lycoris-maps/id6813043934?l=en-GB",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2132440579607052288/bcdeUoJm?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2132440579607052288/bcdeUoJm?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 47,
+              "status": 200,
+              "title": "Lycoris Maps App - App Store",
+              "unwound_url": "https://apps.apple.com/cn/app/lycoris-maps/id6813043934?l=en-GB",
+              "url": "https://t.co/F71IDQz1y1"
+            },
+            {
+              "display_url": "t.co/1KmBns2",
+              "end": 139,
+              "start": 119,
+              "url": "https://t.co/1KmBns2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132582318548369448",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132440519443915024",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @EleanorAnatidae: Lycoris无障碍地图已上线App Store🎉\nhttps://t.co/F71IDQz1y1\n欢迎大家前往下载，随时随地找到你身边的无障碍卫生间和设施～\n—————————————\n网页版：https://t.co/1KmBns2…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132378898612776960",
+            "3_2132378898604412930",
+            "3_2132378898629541888",
+            "3_2132378898629541889"
+          ]
+        },
+        "author_id": "1444716723978981380",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "description": "Apple App Store",
+              "id": "10053298770",
+              "name": "Apple App Store"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10040692468",
+              "name": "GitHub"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10046487168",
+              "name": "App Store"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          }
+        ],
+        "conversation_id": "2132440519443915024",
+        "created_at": "2026-12-14T11:40:13.000Z",
+        "display_text_range": [
+          0,
+          203
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T12:40:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132440519443915024"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Download Lycoris Maps by 澜城 孙 on the App Store. See screenshots, ratings and reviews, user tips and more games like Lycoris Maps.",
+              "display_url": "apps.apple.com/cn/app/lycoris…",
+              "end": 49,
+              "expanded_url": "https://apps.apple.com/cn/app/lycoris-maps/id6813043934?l=en-GB",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2132440579607052288/bcdeUoJm?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2132440579607052288/bcdeUoJm?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 26,
+              "status": 200,
+              "title": "Lycoris Maps App - App Store",
+              "unwound_url": "https://apps.apple.com/cn/app/lycoris-maps/id6813043934?l=en-GB",
+              "url": "https://t.co/F71IDQz1y1"
+            },
+            {
+              "description": "Lycoris Maps — 无障碍与友好设施地图 / A community map of accessible toilets, nursing rooms, and friendly clinics.",
+              "display_url": "lycoris-map.com",
+              "end": 121,
+              "expanded_url": "https://lycoris-map.com",
+              "start": 98,
+              "status": 200,
+              "title": "Lycoris",
+              "unwound_url": "https://lycoris-map.com",
+              "url": "https://t.co/1KmBns2eK1"
+            },
+            {
+              "description": "What's Changed Permanent Account Deletion (#79): Self-service account deletion across Web, Android, iOS, and backend (POST /api/me/delete), with password re-authentication, immediate session i...",
+              "display_url": "github.com/Project-Lycori…",
+              "end": 161,
+              "expanded_url": "https://github.com/Project-Lycoris/lycoris-map/releases/tag/v1.3.0",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2132440565786820608/Jba2Bfvz?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2132440565786820608/Jba2Bfvz?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 138,
+              "status": 200,
+              "title": "Release Lycoris v1.3.0 · Project-Lycoris/lycoris-map",
+              "unwound_url": "https://github.com/Project-Lycoris/lycoris-map/releases/tag/v1.3.0",
+              "url": "https://t.co/ecCwazHwLL"
+            },
+            {
+              "description": "A community-built accessibility map for accessible toilets, nursing rooms, and friendly clinics - Project-Lycoris/lycoris-map",
+              "display_url": "github.com/Project-Lycori…",
+              "end": 203,
+              "expanded_url": "https://github.com/Project-Lycoris/lycoris-map",
+              "images": [
+                {
+                  "height": 640,
+                  "url": "https://pbs.twimg.com/news_img/2132440539639488512/7gXRf0-y?format=jpg&name=orig",
+                  "width": 1280
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2132440539639488512/7gXRf0-y?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 180,
+              "status": 200,
+              "title": "GitHub - Project-Lycoris/lycoris-map: A community-built accessibility map for accessible toilets, nursing rooms, and friendly clinics",
+              "unwound_url": "https://github.com/Project-Lycoris/lycoris-map",
+              "url": "https://t.co/wIFQ32b771"
+            },
+            {
+              "display_url": "pic.x.com/3xPoLgENip",
+              "end": 227,
+              "expanded_url": "https://x.com/EleanorAnatidae/status/2132440519443915024/photo/1",
+              "media_key": "3_2132378898612776960",
+              "start": 204,
+              "url": "https://t.co/3xPoLgENip"
+            },
+            {
+              "display_url": "pic.x.com/3xPoLgENip",
+              "end": 227,
+              "expanded_url": "https://x.com/EleanorAnatidae/status/2132440519443915024/photo/2",
+              "media_key": "3_2132378898604412930",
+              "start": 204,
+              "url": "https://t.co/3xPoLgENip"
+            },
+            {
+              "display_url": "pic.x.com/3xPoLgENip",
+              "end": 227,
+              "expanded_url": "https://x.com/EleanorAnatidae/status/2132440519443915024/photo/3",
+              "media_key": "3_2132378898629541888",
+              "start": 204,
+              "url": "https://t.co/3xPoLgENip"
+            },
+            {
+              "display_url": "pic.x.com/3xPoLgENip",
+              "end": 227,
+              "expanded_url": "https://x.com/EleanorAnatidae/status/2132440519443915024/photo/4",
+              "media_key": "3_2132378898629541889",
+              "start": 204,
+              "url": "https://t.co/3xPoLgENip"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132440519443915024",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132378898612776960"
+          },
+          {
+            "media_key": "3_2132378898604412930"
+          },
+          {
+            "media_key": "3_2132378898629541888"
+          },
+          {
+            "media_key": "3_2132378898629541889"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 1650,
+          "like_count": 42,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "Lycoris无障碍地图已上线App Store🎉\nhttps://t.co/F71IDQz1y1\n欢迎大家前往下载，随时随地找到你身边的无障碍卫生间和设施～\n—————————————\n网页版：https://t.co/1KmBns2eK1\nAndroid版（apk下载）\nhttps://t.co/ecCwazHwLL\nGithub仓库（欢迎来Star）\nhttps://t.co/wIFQ32b771 https://t.co/3xPoLgENip"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf @amber_toffee / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "amber_toffee"
+              },
+              {
+                "end": 42,
+                "start": 29,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 ᴛʀᴛ /🚪$50",
+        "most_recent_tweet_id": "2132582318548369448",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130003710143078400/ORh1OCdE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15111,
+          "following_count": 1664,
+          "like_count": 17928,
+          "listed_count": 31,
+          "media_count": 670,
+          "tweet_count": 10808
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-03T17:31:37.000Z",
+        "description": "恋人👩‍❤️‍👩🦌@aliciathesika/姐姐🐇@Shirlene_girl /写代码的/一起来给贫困孩子捐赠物资吧❤️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 9,
+                "username": "aliciathesika"
+              },
+              {
+                "end": 41,
+                "start": 27,
+                "username": "Shirlene_girl"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "nora1018.com",
+                "end": 23,
+                "expanded_url": "http://nora1018.com",
+                "start": 0,
+                "url": "https://t.co/5lQhzS0CAB"
+              }
+            ]
+          }
+        },
+        "id": "1444716723978981380",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132490484010656025",
+        "name": "雪雁",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1444716723978981380/1672378905",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2044799701971832832/750oUfl1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4422,
+          "following_count": 1971,
+          "like_count": 38588,
+          "listed_count": 10,
+          "media_count": 107,
+          "tweet_count": 7713
+        },
+        "url": "https://t.co/5lQhzS0CAB",
+        "username": "EleanorAnatidae",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

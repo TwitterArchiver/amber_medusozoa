@@ -1,0 +1,389 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1304078935932592131",
+          "name": "University of Toronto"
+        }
+      },
+      {
+        "domain": {
+          "description": "Colleges & universities around the world",
+          "id": "157",
+          "name": "Colleges & Universities"
+        },
+        "entity": {
+          "id": "1304078935932592131",
+          "name": "University of Toronto"
+        }
+      }
+    ],
+    "conversation_id": "2112723400858763276",
+    "created_at": "2026-10-21T01:51:25.000Z",
+    "display_text_range": [
+      0,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T02:51:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112723400858763276"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/yinsuecci/stat…",
+          "end": 51,
+          "expanded_url": "https://twitter.com/yinsuecci/status/2112701650322522205",
+          "start": 28,
+          "url": "https://t.co/CropqhhLIx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112723400858763276",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112701650322522205",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这有啥的 我还是Duke本科UChi硕士UofT博士呢 https://t.co/CropqhhLIx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2112505525678268416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVEglUQaYAAhCXH.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2112505525707661313",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVEglUXa4AE7cRk.jpg",
+        "width": 943
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2112505525737000960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVEglUeakAAyzzQ.jpg",
+        "width": 1140
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1304078935932592131",
+              "name": "University of Toronto"
+            }
+          },
+          {
+            "domain": {
+              "description": "Colleges & universities around the world",
+              "id": "157",
+              "name": "Colleges & Universities"
+            },
+            "entity": {
+              "id": "1304078935932592131",
+              "name": "University of Toronto"
+            }
+          }
+        ],
+        "conversation_id": "2112723400858763276",
+        "created_at": "2026-10-21T01:51:25.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T02:51:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112723400858763276"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yinsuecci/stat…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/yinsuecci/status/2112701650322522205",
+              "start": 28,
+              "url": "https://t.co/CropqhhLIx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112723400858763276",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112701650322522205",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这有啥的 我还是Duke本科UChi硕士UofT博士呢 https://t.co/CropqhhLIx"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112505525678268416",
+            "3_2112505525707661313",
+            "3_2112505525737000960"
+          ]
+        },
+        "author_id": "1841098665001435141",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112701650322522205",
+        "created_at": "2026-10-21T00:25:00.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T01:25:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112701650322522205"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UokHGgX32F",
+              "end": 46,
+              "expanded_url": "https://x.com/yinsuecci/status/2112701650322522205/photo/1",
+              "media_key": "3_2112505525678268416",
+              "start": 23,
+              "url": "https://t.co/UokHGgX32F"
+            },
+            {
+              "display_url": "pic.x.com/UokHGgX32F",
+              "end": 46,
+              "expanded_url": "https://x.com/yinsuecci/status/2112701650322522205/photo/1",
+              "media_key": "3_2112505525707661313",
+              "start": 23,
+              "url": "https://t.co/UokHGgX32F"
+            },
+            {
+              "display_url": "pic.x.com/UokHGgX32F",
+              "end": 46,
+              "expanded_url": "https://x.com/yinsuecci/status/2112701650322522205/photo/1",
+              "media_key": "3_2112505525737000960",
+              "start": 23,
+              "url": "https://t.co/UokHGgX32F"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112701650322522205",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112505525678268416"
+          },
+          {
+            "media_key": "3_2112505525707661313"
+          },
+          {
+            "media_key": "3_2112505525737000960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 71,
+          "impression_count": 41269,
+          "like_count": 107,
+          "quote_count": 2,
+          "reply_count": 9,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "上交研究生，在读辅导员\n居然是推特flj🫪🫪 https://t.co/UokHGgX32F"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf / 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 39,
+                "start": 26,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 57,
+                "start": 44,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪¥240",
+        "most_recent_tweet_id": "2112723400858763276",
+        "name": "amber水母🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12301,
+          "following_count": 1472,
+          "like_count": 13189,
+          "listed_count": 23,
+          "media_count": 561,
+          "tweet_count": 7892
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-01T12:52:21.000Z",
+        "description": "Math ｜ Investment ｜ AI\n🎓 08男大，努力攒学费中\n⚡ 境外代充 / 数学竞赛，高中数理化授课\n💬 纯音乐 / 写文看文 / 投资心得\n📌 请称呼我：小樱\nEn & Ch",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+LSzCWv_H4HM1Y…",
+                "end": 23,
+                "expanded_url": "https://t.me/+LSzCWv_H4HM1YTQ1",
+                "start": 0,
+                "url": "https://t.co/1pvXRAKJkZ"
+              }
+            ]
+          }
+        },
+        "id": "1841098665001435141",
+        "is_identity_verified": false,
+        "location": "Mars",
+        "most_recent_tweet_id": "2112701650322522205",
+        "name": "櫻序曦葉",
+        "pinned_tweet_id": "2101245194608009216",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1841098665001435141/1759751689",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975161887664050176/xM8Jqs6-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3617,
+          "following_count": 277,
+          "like_count": 377,
+          "listed_count": 3,
+          "media_count": 571,
+          "tweet_count": 2302
+        },
+        "url": "https://t.co/1pvXRAKJkZ",
+        "username": "yinsuecci",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

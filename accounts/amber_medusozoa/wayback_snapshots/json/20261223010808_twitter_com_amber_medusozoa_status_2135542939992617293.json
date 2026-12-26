@@ -1,0 +1,392 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2135392052204462080"
+      ],
+      "media_source_tweet_id": [
+        "2135392054742057318"
+      ]
+    },
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Cities around the world",
+          "id": "156",
+          "name": "Cities"
+        },
+        "entity": {
+          "description": "Chicago",
+          "id": "1012378946615181312",
+          "name": "Chicago"
+        }
+      }
+    ],
+    "conversation_id": "2135542939992617293",
+    "created_at": "2026-12-23T01:08:08.000Z",
+    "display_text_range": [
+      0,
+      106
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-23T02:08:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135542939992617293"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1062836293598670849",
+          "start": 3,
+          "username": "EmileJames_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/o39EOCeG9m",
+          "end": 106,
+          "expanded_url": "https://x.com/EmileJames_/status/2135392054742057318/photo/1",
+          "media_key": "3_2135392052204462080",
+          "start": 83,
+          "url": "https://t.co/o39EOCeG9m"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135542939992617293",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2135392052204462080"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 104
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135392054742057318",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @EmileJames_: Chicago is giving top-tier, storybook sunsets these past few days https://t.co/o39EOCeG9m"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1728,
+        "media_key": "3_2135392052204462080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaJvwffW4AAAwt1.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1205,
+        "media_key": "3_2135392051663441920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaJvwdeXkAAGsZj.jpg",
+        "width": 815
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2135392052204462080"
+          ],
+          "media_source_tweet_id": [
+            "2135392054742057318"
+          ]
+        },
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Chicago",
+              "id": "1012378946615181312",
+              "name": "Chicago"
+            }
+          }
+        ],
+        "conversation_id": "2135542939992617293",
+        "created_at": "2026-12-23T01:08:08.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-23T02:08:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135542939992617293"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1062836293598670849",
+              "start": 3,
+              "username": "EmileJames_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/o39EOCeG9m",
+              "end": 106,
+              "expanded_url": "https://x.com/EmileJames_/status/2135392054742057318/photo/1",
+              "media_key": "3_2135392052204462080",
+              "start": 83,
+              "url": "https://t.co/o39EOCeG9m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135542939992617293",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2135392052204462080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 104
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135392054742057318",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @EmileJames_: Chicago is giving top-tier, storybook sunsets these past few days https://t.co/o39EOCeG9m"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2135392052204462080",
+            "3_2135392051663441920"
+          ]
+        },
+        "author_id": "1062836293598670849",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Chicago",
+              "id": "1012378946615181312",
+              "name": "Chicago"
+            }
+          }
+        ],
+        "conversation_id": "2135392054742057318",
+        "created_at": "2026-12-22T15:08:34.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T16:08:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2135392054742057318"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/o39EOCeG9m",
+              "end": 89,
+              "expanded_url": "https://x.com/EmileJames_/status/2135392054742057318/photo/1",
+              "media_key": "3_2135392052204462080",
+              "start": 66,
+              "url": "https://t.co/o39EOCeG9m"
+            },
+            {
+              "display_url": "pic.x.com/o39EOCeG9m",
+              "end": 89,
+              "expanded_url": "https://x.com/EmileJames_/status/2135392054742057318/photo/2",
+              "media_key": "3_2135392051663441920",
+              "start": 66,
+              "url": "https://t.co/o39EOCeG9m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135392054742057318",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2135392052204462080"
+          },
+          {
+            "media_key": "3_2135392051663441920"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 63,
+          "impression_count": 18924,
+          "like_count": 1534,
+          "quote_count": 4,
+          "reply_count": 18,
+          "retweet_count": 104
+        },
+        "reply_settings": "everyone",
+        "text": "Chicago is giving top-tier, storybook sunsets these past few days https://t.co/o39EOCeG9m"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf @amber_toffee / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "amber_toffee"
+              },
+              {
+                "end": 42,
+                "start": 29,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 ᴛʀᴛ /🚪$50",
+        "most_recent_tweet_id": "2135542939992617293",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130003710143078400/ORh1OCdE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16400,
+          "following_count": 1684,
+          "like_count": 18458,
+          "listed_count": 32,
+          "media_count": 685,
+          "tweet_count": 11142
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-11-14T22:34:53.000Z",
+        "description": "There's always money in the banana stand",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "beacons.ai/emilejames",
+                "end": 23,
+                "expanded_url": "https://beacons.ai/emilejames",
+                "start": 0,
+                "url": "https://t.co/u8gkxa3TeH"
+              }
+            ]
+          }
+        },
+        "id": "1062836293598670849",
+        "is_identity_verified": false,
+        "location": "Chicago, IL",
+        "most_recent_tweet_id": "2135475960560681041",
+        "name": "Émile James | CHI",
+        "pinned_tweet_id": "1955290074456719578",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1062836293598670849/1719812595",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1807650766766927872/Feo0CnWK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 50042,
+          "following_count": 1295,
+          "like_count": 15628,
+          "listed_count": 115,
+          "media_count": 140,
+          "tweet_count": 2130
+        },
+        "url": "https://t.co/u8gkxa3TeH",
+        "username": "EmileJames_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "conversation_id": "2129169576277725405",
+    "created_at": "2026-12-06T13:42:25.000Z",
+    "display_text_range": [
+      14,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T14:42:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129572169386434630"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1758331200983482368",
+          "start": 0,
+          "username": "StarCoClaude"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129572169386434630",
+    "in_reply_to_user_id": "1758331200983482368",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129169576277725405",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@StarCoClaude 我可以"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "conversation_id": "2129169576277725405",
+        "created_at": "2026-12-06T13:42:25.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T14:42:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129572169386434630"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1758331200983482368",
+              "start": 0,
+              "username": "StarCoClaude"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129572169386434630",
+        "in_reply_to_user_id": "1758331200983482368",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129169576277725405",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@StarCoClaude 我可以"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758331200983482368",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1364667946291798017",
+              "name": "Study abroad"
+            }
+          }
+        ],
+        "conversation_id": "2129169576277725405",
+        "created_at": "2026-12-05T11:02:39.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T12:02:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129169576277725405"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129169576277725405",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 10055,
+          "like_count": 62,
+          "quote_count": 2,
+          "reply_count": 27,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有没有人知道什么靠谱的留学机构啊\n在张罗着准备要找留学中介了\n有什么推荐的吗\n感觉是不是很多留学中介基本上不搞phd啊"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf @amber_toffee / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "amber_toffee"
+              },
+              {
+                "end": 42,
+                "start": 29,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 trt /🚪$50",
+        "most_recent_tweet_id": "2129572169386434630",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14848,
+          "following_count": 1648,
+          "like_count": 17317,
+          "listed_count": 28,
+          "media_count": 654,
+          "tweet_count": 10258
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T03:23:29.000Z",
+        "description": "泥嚎，我叫StarCo📍上海 ENTP Major in EECS（但是硕士想去AI）side 避难所@lewis061102，如果你想要看到更多东西，Please follow @KMlewis0611 AI Lover @OpenAI 绿泡泡 OK whatsapp OK",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 51,
+                "username": "lewis061102"
+              },
+              {
+                "end": 102,
+                "start": 90,
+                "username": "KMlewis0611"
+              },
+              {
+                "end": 119,
+                "start": 112,
+                "username": "OpenAI"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/StarCo-Lewis/s…",
+                "end": 23,
+                "expanded_url": "https://github.com/StarCo-Lewis/scene-graph-task-planner",
+                "start": 0,
+                "url": "https://t.co/sDMRF4KcFh"
+              }
+            ]
+          }
+        },
+        "id": "1758331200983482368",
+        "is_identity_verified": false,
+        "location": "Hongshan Science Academy",
+        "most_recent_tweet_id": "2129564628900581801",
+        "name": "星辰StarCo",
+        "pinned_tweet_id": "2061512272443506791",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758331200983482368/1783330392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129510364169781248/IEsDutkd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1001,
+          "following_count": 1958,
+          "like_count": 2948,
+          "listed_count": 4,
+          "media_count": 397,
+          "tweet_count": 3350
+        },
+        "url": "https://t.co/sDMRF4KcFh",
+        "username": "StarCoClaude",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

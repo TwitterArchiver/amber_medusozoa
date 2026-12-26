@@ -1,0 +1,379 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Elizabeth Holmes",
+          "id": "974016503652614144",
+          "name": "Elizabeth Holmes"
+        }
+      }
+    ],
+    "conversation_id": "2115224966790787522",
+    "created_at": "2026-10-27T23:31:45.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T00:31:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115224966790787522"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/jaybronious/st…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/jaybronious/status/2115114109049967088",
+          "start": 10,
+          "url": "https://t.co/w25fGOjJSC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115224966790787522",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115114109049967088",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "six seven https://t.co/w25fGOjJSC"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15066,
+        "height": 1080,
+        "media_key": "13_2115113852199120896",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115113852199120896/img/8ak6tHJIJ-2Fz0Lo.jpg",
+        "public_metrics": {
+          "view_count": 594305
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115113852199120896/vid/avc1/480x270/juNVC_TZSw_Z03PR.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115113852199120896/vid/avc1/1280x720/35j8i9c5iRZLxZK6.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115113852199120896/vid/avc1/1920x1080/VEJTqfEqJVjBJBFA.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115113852199120896/pl/FDOpB8p1wq-fzU7E.m3u8?v=0fb"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115113852199120896/vid/avc1/640x360/NH078MOFRNnHN8rr.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Elizabeth Holmes",
+              "id": "974016503652614144",
+              "name": "Elizabeth Holmes"
+            }
+          }
+        ],
+        "conversation_id": "2115224966790787522",
+        "created_at": "2026-10-27T23:31:45.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T00:31:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115224966790787522"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/jaybronious/st…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/jaybronious/status/2115114109049967088",
+              "start": 10,
+              "url": "https://t.co/w25fGOjJSC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115224966790787522",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115114109049967088",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "six seven https://t.co/w25fGOjJSC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115113852199120896"
+          ]
+        },
+        "author_id": "1550612136061181952",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Elizabeth Holmes",
+              "id": "974016503652614144",
+              "name": "Elizabeth Holmes"
+            }
+          }
+        ],
+        "conversation_id": "2115114109049967088",
+        "created_at": "2026-10-27T16:11:15.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T17:11:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115114109049967088"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 54,
+              "start": 38,
+              "tag": "elizabethholmes"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fPzw50qfYT",
+              "end": 78,
+              "expanded_url": "https://x.com/jaybronious/status/2115114109049967088/video/1",
+              "media_key": "13_2115113852199120896",
+              "start": 55,
+              "url": "https://t.co/fPzw50qfYT"
+            },
+            {
+              "display_url": "x.com/jaybronious/st…",
+              "end": 102,
+              "expanded_url": "https://twitter.com/jaybronious/status/2112312139595538770",
+              "start": 79,
+              "url": "https://t.co/nm1IwBjDfa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115114109049967088",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2115113852199120896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2705,
+          "impression_count": 1106902,
+          "like_count": 5951,
+          "quote_count": 92,
+          "reply_count": 204,
+          "retweet_count": 190
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112312139595538770",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Holy shit. Watch her face change here #elizabethholmes https://t.co/fPzw50qfYT https://t.co/nm1IwBjDfa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf / 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 39,
+                "start": 26,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 57,
+                "start": 44,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪¥240",
+        "most_recent_tweet_id": "2115224966790787522",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2097770631366328653",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12481,
+          "following_count": 1482,
+          "like_count": 13626,
+          "listed_count": 23,
+          "media_count": 568,
+          "tweet_count": 8089
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-22T22:42:06.000Z",
+        "description": "Just Another Asshole",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/jaybronious",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/jaybronious",
+                "start": 0,
+                "url": "https://t.co/49hhNqVN4Z"
+              }
+            ]
+          }
+        },
+        "id": "1550612136061181952",
+        "is_identity_verified": false,
+        "location": "New York, USA",
+        "most_recent_tweet_id": "2115173210274623681",
+        "name": "Jay",
+        "pinned_tweet_id": "2009336384910446608",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1550612136061181952/1778932676",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1868742559880622080/-YV-r81a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16279,
+          "following_count": 2355,
+          "like_count": 173076,
+          "listed_count": 57,
+          "media_count": 11238,
+          "tweet_count": 56670
+        },
+        "url": "https://t.co/49hhNqVN4Z",
+        "username": "jaybronious",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

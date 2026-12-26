@@ -1,0 +1,405 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2134409114549919744"
+      ],
+      "media_source_tweet_id": [
+        "2134476381035839813"
+      ]
+    },
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2134791871306277265",
+    "created_at": "2026-12-20T23:23:39.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-21T00:23:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134791871306277265"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "139601315",
+          "start": 3,
+          "username": "rock_rat"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/LArQ8fhf0e",
+          "end": 48,
+          "expanded_url": "https://x.com/rock_rat/status/2134476381035839813/video/1",
+          "media_key": "13_2134409114549919744",
+          "start": 25,
+          "url": "https://t.co/LArQ8fhf0e"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134791871306277265",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2134409114549919744"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 12743
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134476381035839813",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rock_rat: うわぁイカ🦑きた🦔💦 https://t.co/LArQ8fhf0e"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 5820,
+        "height": 1721,
+        "media_key": "13_2134409114549919744",
+        "preview_image_url": "https://pbs.twimg.com/media/HZ7xx_daYAAK969.jpg",
+        "public_metrics": {
+          "view_count": 1320198
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134409114549919744/vid/avc1/960x720/TMwMt8Y1EqZ2YzI9.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134409114549919744/vid/avc1/1440x1080/1QPo7pWmFk7zhslF.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134409114549919744/vid/avc1/360x270/RXzKLNQ3WzNQSpip.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2134409114549919744/pl/aRFkeCdIJdNH8LJv.m3u8"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134409114549919744/vid/avc1/2880x2160/OBSAiGDs79cJE5MY.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134409114549919744/vid/avc1/480x360/xi4f2Oh8ck9CxOMK.mp4"
+          }
+        ],
+        "width": 2294
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2134409114549919744"
+          ],
+          "media_source_tweet_id": [
+            "2134476381035839813"
+          ]
+        },
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2134791871306277265",
+        "created_at": "2026-12-20T23:23:39.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T00:23:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134791871306277265"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "139601315",
+              "start": 3,
+              "username": "rock_rat"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LArQ8fhf0e",
+              "end": 48,
+              "expanded_url": "https://x.com/rock_rat/status/2134476381035839813/video/1",
+              "media_key": "13_2134409114549919744",
+              "start": 25,
+              "url": "https://t.co/LArQ8fhf0e"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134791871306277265",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2134409114549919744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12743
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134476381035839813",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rock_rat: うわぁイカ🦑きた🦔💦 https://t.co/LArQ8fhf0e"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2134409114549919744"
+          ]
+        },
+        "author_id": "139601315",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2134476381035839813",
+        "created_at": "2026-12-20T02:30:00.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T03:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134476381035839813"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LArQ8fhf0e",
+              "end": 34,
+              "expanded_url": "https://x.com/rock_rat/status/2134476381035839813/video/1",
+              "media_key": "13_2134409114549919744",
+              "start": 11,
+              "url": "https://t.co/LArQ8fhf0e"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134476381035839813",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2134409114549919744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10828,
+          "impression_count": 3840666,
+          "like_count": 108513,
+          "quote_count": 589,
+          "reply_count": 138,
+          "retweet_count": 12743
+        },
+        "reply_settings": "everyone",
+        "text": "うわぁイカ🦑きた🦔💦 https://t.co/LArQ8fhf0e"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf @amber_toffee / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "amber_toffee"
+              },
+              {
+                "end": 42,
+                "start": 29,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 ᴛʀᴛ /🚪$50",
+        "most_recent_tweet_id": "2134791871306277265",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130003710143078400/ORh1OCdE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15305,
+          "following_count": 1674,
+          "like_count": 18251,
+          "listed_count": 31,
+          "media_count": 679,
+          "tweet_count": 11032
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-05-03T03:43:43.000Z",
+        "description": "主にハリネズミ銀時さん（2026/03/20没）と月詠さん（2026/10/12没）。この２人の子供の紅丸さんと火華さんの４ハリ達の日常をポストしてます。時々行くけど釣れない釣人🐟",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/channel/UC9Gjq…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/channel/UC9GjqopbgDpHKs79RE8sk9w",
+                "start": 0,
+                "url": "https://t.co/3gLMiolcOC"
+              }
+            ]
+          }
+        },
+        "id": "139601315",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2134785936923738163",
+        "name": "iwa",
+        "pinned_tweet_id": "2034928099230720321",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/139601315/1741899338",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1623936544162840576/1OC2k0JX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6206,
+          "following_count": 667,
+          "like_count": 224320,
+          "listed_count": 73,
+          "media_count": 57431,
+          "tweet_count": 178926
+        },
+        "url": "https://t.co/3gLMiolcOC",
+        "username": "rock_rat",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

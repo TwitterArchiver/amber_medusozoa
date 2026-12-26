@@ -1,0 +1,400 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1237004504219828224",
+          "name": "Computer hardware"
+        }
+      }
+    ],
+    "conversation_id": "2120872650834882718",
+    "created_at": "2026-11-17T03:30:00.000Z",
+    "display_text_range": [
+      25,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T04:30:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122532682068574289"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1056506023857479680",
+          "start": 0,
+          "username": "Bonnie0219Y"
+        },
+        {
+          "end": 24,
+          "id": "2112436601225895936",
+          "start": 13,
+          "username": "lincatglow"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122532682068574289",
+    "in_reply_to_user_id": "1056506023857479680",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121184283096183085",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Bonnie0219Y @lincatglow 你的感受是对的，苹果的处理器性能至少在CPU和能耗比方面都能秒杀别的手机一大截"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1237004504219828224",
+              "name": "Computer hardware"
+            }
+          }
+        ],
+        "conversation_id": "2120872650834882718",
+        "created_at": "2026-11-17T03:30:00.000Z",
+        "display_text_range": [
+          25,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T04:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122532682068574289"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1056506023857479680",
+              "start": 0,
+              "username": "Bonnie0219Y"
+            },
+            {
+              "end": 24,
+              "id": "2112436601225895936",
+              "start": 13,
+              "username": "lincatglow"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122532682068574289",
+        "in_reply_to_user_id": "1056506023857479680",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121184283096183085",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Bonnie0219Y @lincatglow 你的感受是对的，苹果的处理器性能至少在CPU和能耗比方面都能秒杀别的手机一大截"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1056506023857479680",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          }
+        ],
+        "conversation_id": "2120872650834882718",
+        "created_at": "2026-11-13T10:11:57.000Z",
+        "display_text_range": [
+          29,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T11:11:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121184283096183085"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2112436601225895936",
+              "start": 0,
+              "username": "lincatglow"
+            },
+            {
+              "end": 28,
+              "id": "2035882965671215104",
+              "start": 12,
+              "username": "amber_medusozoa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121184283096183085",
+        "in_reply_to_user_id": "2112436601225895936",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 209,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121127850833006703",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lincatglow @amber_medusozoa 他就是个很喜欢捣鼓电脑手机的人 各种参数说的人一愣一愣的 不过我只认我自己的感受 苹果就是好用的多"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 37,
+                "start": 24,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 55,
+                "start": 42,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪$50",
+        "most_recent_tweet_id": "2122532682068574289",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13436,
+          "following_count": 1569,
+          "like_count": 15583,
+          "listed_count": 28,
+          "media_count": 617,
+          "tweet_count": 9079
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-10-28T11:20:39.000Z",
+        "description": "（01/双鱼/INFP）从今天起 做一个幸福的人 喂马 劈柴 周游世界 从今天起 关心粮食和蔬菜 我有一所房子 面朝大海 春暖花开",
+        "id": "1056506023857479680",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122269688814047725",
+        "name": "昭昭zzzz",
+        "pinned_tweet_id": "2004610941451993206",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1056506023857479680/1764863744",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1820718065589329920/dnL8gS5Y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29,
+          "following_count": 122,
+          "like_count": 534,
+          "listed_count": 0,
+          "media_count": 432,
+          "tweet_count": 992
+        },
+        "url": "",
+        "username": "Bonnie0219Y",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-20T06:54:52.000Z",
+        "description": "🐈‍⬛ Non-binary · INFP (Te↑) · Enjoys trading · Random learner · Pantheist 🐾\n\n❤️‍🩹bpd · ed · doll/precious\n\nJust a clean,empty vessel.❤️‍🩹",
+        "id": "2112436601225895936",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121694678349164805",
+        "name": "lincat",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113131223891726336/YDQwWo33_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 36,
+          "following_count": 32,
+          "like_count": 108,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 236
+        },
+        "url": "",
+        "username": "lincatglow",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

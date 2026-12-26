@@ -1,0 +1,323 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+          "id": "159",
+          "name": "States"
+        },
+        "entity": {
+          "description": "Tennessee",
+          "id": "1016382805914210304",
+          "name": "Tennessee"
+        }
+      }
+    ],
+    "conversation_id": "2109056613717815610",
+    "created_at": "2026-10-10T23:00:55.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T00:00:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109056613717815610"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "19605981",
+          "start": 3,
+          "username": "truthout"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109056613717815610",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 164
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108608659555078524",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @truthout: Tennessee court rules killing of woman may have been justifiable because she was trans. The case is a bitter reminder of the…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "Tennessee",
+              "id": "1016382805914210304",
+              "name": "Tennessee"
+            }
+          }
+        ],
+        "conversation_id": "2109056613717815610",
+        "created_at": "2026-10-10T23:00:55.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T00:00:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109056613717815610"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "19605981",
+              "start": 3,
+              "username": "truthout"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109056613717815610",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 164
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108608659555078524",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @truthout: Tennessee court rules killing of woman may have been justifiable because she was trans. The case is a bitter reminder of the…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "19605981",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "Tennessee",
+              "id": "1016382805914210304",
+              "name": "Tennessee"
+            }
+          }
+        ],
+        "conversation_id": "2108608659555078524",
+        "created_at": "2026-10-09T17:20:55.000Z",
+        "display_text_range": [
+          0,
+          278
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T18:20:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108608659555078524"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "The ruling, the first of its kind in Tennessee history, revives elements of the infamous “trans panic” defense.",
+              "display_url": "truthout.org/articles/tn-co…",
+              "end": 278,
+              "expanded_url": "https://truthout.org/articles/tn-court-rules-killing-of-woman-may-have-been-justifiable-because-she-was-trans/",
+              "images": [
+                {
+                  "height": 848,
+                  "url": "https://pbs.twimg.com/news_img/2108589948618031104/srd1g4zm?format=jpg&name=orig",
+                  "width": 1280
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2108589948618031104/srd1g4zm?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 255,
+              "status": 200,
+              "title": "TN Court Rules Killing of Woman May Have Been Justifiable Because She Was Trans",
+              "unwound_url": "https://truthout.org/articles/tn-court-rules-killing-of-woman-may-have-been-justifiable-because-she-was-trans/",
+              "url": "https://t.co/NJakzXdgvH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108608659555078524",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 116,
+          "impression_count": 69919,
+          "like_count": 528,
+          "quote_count": 57,
+          "reply_count": 68,
+          "retweet_count": 164
+        },
+        "reply_settings": "everyone",
+        "text": "Tennessee court rules killing of woman may have been justifiable because she was trans. The case is a bitter reminder of the ways LGBTQ people have had their identities weaponized, most notoriously through the legal defense tactic of gay or trans “panic.”https://t.co/NJakzXdgvH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "ଳ  #ts #mtf / 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 6,
+                "start": 3,
+                "tag": "ts"
+              },
+              {
+                "end": 11,
+                "start": 7,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 40,
+                "start": 27,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 58,
+                "start": 45,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪¥240",
+        "most_recent_tweet_id": "2109056613717815610",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2097782883188424922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096301120717000706/WTDahM4M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12073,
+          "following_count": 1439,
+          "like_count": 12319,
+          "listed_count": 22,
+          "media_count": 542,
+          "tweet_count": 7456
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-01-27T18:17:38.000Z",
+        "description": "Truthout is a nonprofit news organization dedicated to providing independent reporting and commentary on a diverse range of social justice issues.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "bsky.app/starter-pack/t…",
+                "end": 23,
+                "expanded_url": "https://bsky.app/starter-pack/truthout.org/3lawibu3ufd2i",
+                "start": 0,
+                "url": "https://t.co/p6ZKIf0MGt"
+              }
+            ]
+          }
+        },
+        "id": "19605981",
+        "is_identity_verified": false,
+        "location": "United States",
+        "most_recent_tweet_id": "2108980904206950784",
+        "name": "Truthout",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/19605981/1680031605",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/880563448463142914/LSLFltuq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 167734,
+          "following_count": 37670,
+          "like_count": 5408,
+          "listed_count": 5073,
+          "media_count": 5222,
+          "tweet_count": 84573
+        },
+        "url": "https://t.co/p6ZKIf0MGt",
+        "username": "truthout",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

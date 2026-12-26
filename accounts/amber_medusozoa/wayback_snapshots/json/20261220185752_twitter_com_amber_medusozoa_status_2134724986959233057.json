@@ -1,0 +1,376 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "conversation_id": "2134724986959233057",
+    "created_at": "2026-12-20T18:57:52.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-20T19:57:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134724986959233057"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1913361109484253184",
+          "start": 3,
+          "username": "maizi333000"
+        },
+        {
+          "end": 42,
+          "id": "1639147009440616449",
+          "start": 28,
+          "username": "Bruce_Shibari"
+        },
+        {
+          "end": 118,
+          "id": "1639147009440616449",
+          "start": 104,
+          "username": "Bruce_Shibari"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134724986959233057",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 77
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133909330047148515",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @maizi333000: 经原作者Bruce  @Bruce_shibari  同意，转发他的文章，希望大家都能安全玩绳，特别是萌新被缚，建议多看几遍，把要点都记在脑子里。\n\n（以下文字与视频均来自于@Bruce_shibari，我在国内见到的，在绳缚生理安全与康复方面…"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [Bruce_Shibari].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "Bruce_Shibari",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "Bruce_Shibari"
+    },
+    {
+      "detail": "User has been suspended: [Bruce_Shibari].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "Bruce_Shibari",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "Bruce_Shibari"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7896,
+        "height": 1920,
+        "media_key": "7_2133909289693802497",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2133909289693802497/pu/img/RJ-brfglK1rabVZn.jpg",
+        "public_metrics": {
+          "view_count": 24795
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2133909289693802497/pu/vid/avc1/480x852/RusZbsmgDQuSlpVd.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/2133909289693802497/pu/pl/x6ifspi9Qr9Qufdw.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2133909289693802497/pu/vid/avc1/720x1280/6nU3SEtac6MRO2Gy.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2133909289693802497/pu/vid/avc1/1080x1920/EnAJczXFyIdWaH29.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2133909289693802497/pu/vid/avc1/320x568/QOUzj9r2Rz3fqIf_.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "conversation_id": "2134724986959233057",
+        "created_at": "2026-12-20T18:57:52.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T19:57:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134724986959233057"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1913361109484253184",
+              "start": 3,
+              "username": "maizi333000"
+            },
+            {
+              "end": 42,
+              "id": "1639147009440616449",
+              "start": 28,
+              "username": "Bruce_Shibari"
+            },
+            {
+              "end": 118,
+              "id": "1639147009440616449",
+              "start": 104,
+              "username": "Bruce_Shibari"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134724986959233057",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 77
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133909330047148515",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @maizi333000: 经原作者Bruce  @Bruce_shibari  同意，转发他的文章，希望大家都能安全玩绳，特别是萌新被缚，建议多看几遍，把要点都记在脑子里。\n\n（以下文字与视频均来自于@Bruce_shibari，我在国内见到的，在绳缚生理安全与康复方面…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_2133909289693802497"
+          ]
+        },
+        "author_id": "1913361109484253184",
+        "conversation_id": "2133909330047148515",
+        "created_at": "2026-12-18T12:56:45.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T13:56:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133909330047148515"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 25,
+              "id": "1639147009440616449",
+              "start": 11,
+              "username": "Bruce_Shibari"
+            },
+            {
+              "end": 101,
+              "id": "1639147009440616449",
+              "start": 87,
+              "username": "Bruce_Shibari"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QosXzCYCIh",
+              "end": 158,
+              "expanded_url": "https://x.com/maizi333000/status/2133909330047148515/video/1",
+              "media_key": "7_2133909289693802497",
+              "start": 135,
+              "url": "https://t.co/QosXzCYCIh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133909330047148515",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "7_2133909289693802497"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 25,
+                "id": "1639147009440616449",
+                "start": 11,
+                "username": "Bruce_shibari"
+              },
+              {
+                "end": 101,
+                "id": "1639147009440616449",
+                "start": 87,
+                "username": "Bruce_shibari"
+              }
+            ]
+          },
+          "text": "经原作者Bruce  @Bruce_shibari  同意，转发他的文章，希望大家都能安全玩绳，特别是萌新被缚，建议多看几遍，把要点都记在脑子里。\n\n（以下文字与视频均来自于@Bruce_shibari，我在国内见到的，在绳缚生理安全与康复方面最专业的的绳师）\n\n——\n\n最近不幸垂腕的朋友有点多，更新一下预防自救指南供大家参考：\n​1.绳缚本身是双向风险，没有谁（包括我在内）能保证永远不让被缚受伤，只能尽量谨慎[合十]\n2.没有所谓的全麻和血麻就是没事儿，麻了就是神经压迫的感觉，没有标准的体感可供判断还能承受多久～\n3.因为大多数绳缚受伤来自 TK，桡神经压迫占比超过 90% ，握拳[拳头]并不能检查桡神经❗️\n4.尽快寻求专业帮助，通常运动康复（物理治疗）包括中医针灸都是很好的选择。\n如果去医院可挂康复科或者手外科。你就说你睡觉硌到胳膊了[旺柴]\n5. 不要完全制动，不要完全静养，好手带动抬不起来的手一起使用有利于恢复～\n6. 保暖和热敷。绳子压迫造成的神经失能通常是减少了局部的供血，恢复神经的血供很重要。\n7. 多走路，走路自然摆臂，神经是全身联通的网络系统，走路上下肢的运动会促进全身的神经滑动🚶‍♀️"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 160,
+          "impression_count": 52185,
+          "like_count": 266,
+          "quote_count": 10,
+          "reply_count": 5,
+          "retweet_count": 77
+        },
+        "reply_settings": "everyone",
+        "text": "经原作者Bruce  @Bruce_shibari  同意，转发他的文章，希望大家都能安全玩绳，特别是萌新被缚，建议多看几遍，把要点都记在脑子里。\n\n（以下文字与视频均来自于@Bruce_shibari，我在国内见到的，在绳缚生理安全与康复方面最专业的的绳师）\n\n—— https://t.co/QosXzCYCIh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf @amber_toffee / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "amber_toffee"
+              },
+              {
+                "end": 42,
+                "start": 29,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 ᴛʀᴛ /🚪$50",
+        "most_recent_tweet_id": "2134724986959233057",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130003710143078400/ORh1OCdE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15303,
+          "following_count": 1674,
+          "like_count": 18242,
+          "listed_count": 31,
+          "media_count": 679,
+          "tweet_count": 11026
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-18T22:37:22.000Z",
+        "description": "捆绑美学探索者，男，只玩清水绳，可互勉，无性无重口 | 以绳子为基础一起构建虚拟空间，对沉浸式体验有兴趣的妹妹请联系我 | 喜欢拍美照的妹妹，也欢迎联系我 | VX: maizi333000 | 公众号：无花盛域，记录一些绳子的杂七杂八",
+        "id": "1913361109484253184",
+        "is_identity_verified": false,
+        "location": "北京",
+        "most_recent_tweet_id": "2134528156036190332",
+        "name": "麦子",
+        "pinned_tweet_id": "2078701641189195798",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1913361109484253184/1768398421",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1913583647812440065/I-D0ulSl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7756,
+          "following_count": 564,
+          "like_count": 796,
+          "listed_count": 32,
+          "media_count": 259,
+          "tweet_count": 889
+        },
+        "url": "",
+        "username": "maizi333000",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

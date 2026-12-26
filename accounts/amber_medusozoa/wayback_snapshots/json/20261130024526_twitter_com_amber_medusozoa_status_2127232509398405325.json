@@ -1,0 +1,461 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Global conversation about threats of terrorism, response of governments, and national security  ",
+          "id": "847543836330958848",
+          "name": "Global security & terrorism"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Political issues",
+          "id": "900740740468191232",
+          "name": "Political issues"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1427352573401452555",
+          "name": "Crisis in Afghanistan"
+        }
+      }
+    ],
+    "conversation_id": "2127232509398405325",
+    "created_at": "2026-11-30T02:45:26.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T03:45:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127232509398405325"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1785744414494654464",
+          "start": 3,
+          "username": "icuselle"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127232509398405325",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 587
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127137239386001673",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @icuselle: the brave daughters of afghanistan have resisted since 2021 when the taliban took over. a disgraceful parasite like you is no…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 48700,
+        "height": 720,
+        "media_key": "13_2127137176093925376",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127137176093925376/img/vNjSbkyMXJ_Kwrzn.jpg",
+        "public_metrics": {
+          "view_count": 12224
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127137176093925376/vid/avc1/360x270/yYY65qvHO_pxUnR3.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127137176093925376/vid/avc1/480x360/t0K50fLf_PmDoEKr.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127137176093925376/vid/avc1/960x720/tmEoZAtgSBz4Ysfm.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2127137176093925376/pl/sjCSSU9JXoqRnAS_.m3u8"
+          }
+        ],
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Global conversation about threats of terrorism, response of governments, and national security  ",
+              "id": "847543836330958848",
+              "name": "Global security & terrorism"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Political issues",
+              "id": "900740740468191232",
+              "name": "Political issues"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1427352573401452555",
+              "name": "Crisis in Afghanistan"
+            }
+          }
+        ],
+        "conversation_id": "2127232509398405325",
+        "created_at": "2026-11-30T02:45:26.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T03:45:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127232509398405325"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1785744414494654464",
+              "start": 3,
+              "username": "icuselle"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127232509398405325",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 587
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127137239386001673",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @icuselle: the brave daughters of afghanistan have resisted since 2021 when the taliban took over. a disgraceful parasite like you is no…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2127137176093925376"
+          ]
+        },
+        "author_id": "1785744414494654464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Global conversation about threats of terrorism, response of governments, and national security  ",
+              "id": "847543836330958848",
+              "name": "Global security & terrorism"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Political issues",
+              "id": "900740740468191232",
+              "name": "Political issues"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1427352573401452555",
+              "name": "Crisis in Afghanistan"
+            }
+          }
+        ],
+        "conversation_id": "2127137239386001673",
+        "created_at": "2026-11-29T20:26:52.000Z",
+        "display_text_range": [
+          0,
+          160
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T21:26:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127137239386001673"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/t0ERTrfUj2",
+              "end": 184,
+              "expanded_url": "https://x.com/icuselle/status/2127137239386001673/video/1",
+              "media_key": "13_2127137176093925376",
+              "start": 161,
+              "url": "https://t.co/t0ERTrfUj2"
+            },
+            {
+              "display_url": "x.com/dekarioso/stat…",
+              "end": 208,
+              "expanded_url": "https://twitter.com/dekarioso/status/2126981008025346408",
+              "start": 185,
+              "url": "https://t.co/LvXl1bUFU1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127137239386001673",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2127137176093925376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 140,
+          "impression_count": 20026,
+          "like_count": 2377,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 587
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126981008025346408",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "the brave daughters of afghanistan have resisted since 2021 when the taliban took over. a disgraceful parasite like you is not even worth the dirt of their feet https://t.co/t0ERTrfUj2 https://t.co/LvXl1bUFU1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✿ #ts #mtf 175cm 55kg / ❦ @noaayoyaoaya \n✦ https://t.co/W74fuif0mm",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 39,
+                "start": 26,
+                "username": "noaayoyaoaya"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "open.substack.com/pub/amberjelly…",
+                "end": 66,
+                "expanded_url": "http://open.substack.com/pub/amberjellyfish",
+                "start": 43,
+                "url": "https://t.co/W74fuif0mm"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 trt /🚪$50",
+        "most_recent_tweet_id": "2127232509398405325",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14344,
+          "following_count": 1625,
+          "like_count": 16756,
+          "listed_count": 28,
+          "media_count": 638,
+          "tweet_count": 9735
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-01T18:53:54.000Z",
+        "description": "⚢ antitheist | wittigian",
+        "id": "1785744414494654464",
+        "is_identity_verified": false,
+        "location": "24 ☭ ",
+        "most_recent_tweet_id": "2127194080451129573",
+        "name": "mila",
+        "pinned_tweet_id": "2114116591239782444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1785744414494654464/1771000825",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2022350725268017158/7ebnaU9A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2528,
+          "following_count": 1221,
+          "like_count": 133093,
+          "listed_count": 36,
+          "media_count": 5982,
+          "tweet_count": 31703
+        },
+        "url": "",
+        "username": "icuselle",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

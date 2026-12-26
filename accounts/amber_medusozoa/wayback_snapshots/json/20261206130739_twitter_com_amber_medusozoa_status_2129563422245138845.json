@@ -1,0 +1,609 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "News",
+          "id": "1046545033657081857",
+          "name": "News"
+        }
+      }
+    ],
+    "conversation_id": "2129460390534742090",
+    "created_at": "2026-12-06T13:07:39.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T14:07:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129563422245138845"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/amber_medusozo…",
+          "end": 60,
+          "expanded_url": "https://x.com/amber_medusozoa/status/2097842085592179146",
+          "start": 37,
+          "url": "https://t.co/ecH6DjFLtQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129563422245138845",
+    "in_reply_to_user_id": "2035882965671215104",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2097842085592179146",
+        "type": "quoted"
+      },
+      {
+        "id": "2129460390534742090",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "also i’ve posted this before already https://t.co/ecH6DjFLtQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1880,
+        "media_key": "3_2129459959674941441",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY1cjQvXsAEiEjz.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1166,
+        "media_key": "3_2129459959876222976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY1cjRfXAAAn7tJ.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1082,
+        "media_key": "3_2129459959662309376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY1cjQsW8AAjucs.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1945,
+        "media_key": "3_2129459959632977920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY1cjQlXYAAKAfy.jpg",
+        "width": 1206
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2129459959633002496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY1cjQlXwAAKhYc.jpg",
+        "width": 1068
+      },
+      {
+        "height": 1474,
+        "media_key": "3_2129459959637131264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY1cjQmWwAA1dqF.jpg",
+        "width": 922
+      },
+      {
+        "height": 1880,
+        "media_key": "3_2097842078151585794",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HR0IQVcXsAIoqCE.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1166,
+        "media_key": "3_2097842078302810112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HR0IQWAbMAAA8SM.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1082,
+        "media_key": "3_2097842078294388736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HR0IQV-asAABtZt.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "News",
+              "id": "1046545033657081857",
+              "name": "News"
+            }
+          }
+        ],
+        "conversation_id": "2129460390534742090",
+        "created_at": "2026-12-06T13:07:39.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T14:07:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129563422245138845"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/amber_medusozo…",
+              "end": 60,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2097842085592179146",
+              "start": 37,
+              "url": "https://t.co/ecH6DjFLtQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129563422245138845",
+        "in_reply_to_user_id": "2035882965671215104",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2097842085592179146",
+            "type": "quoted"
+          },
+          {
+            "id": "2129460390534742090",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "also i’ve posted this before already https://t.co/ecH6DjFLtQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129459959674941441",
+            "3_2129459959876222976",
+            "3_2129459959662309376",
+            "3_2129459959632977920",
+            "3_2129459959633002496",
+            "3_2129459959637131264"
+          ]
+        },
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Society",
+              "id": "847896364256067584",
+              "name": "Society"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Marriage",
+              "id": "847896538105782272",
+              "name": "Marriage"
+            }
+          }
+        ],
+        "conversation_id": "2129460390534742090",
+        "created_at": "2026-12-06T06:18:15.000Z",
+        "display_text_range": [
+          0,
+          278
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T07:16:33.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129459964099903628",
+          "2129460390534742090"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IfTbB4gBin",
+              "end": 302,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2129460390534742090/photo/1",
+              "media_key": "3_2129459959674941441",
+              "start": 279,
+              "url": "https://t.co/IfTbB4gBin"
+            },
+            {
+              "display_url": "pic.x.com/IfTbB4gBin",
+              "end": 302,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2129460390534742090/photo/2",
+              "media_key": "3_2129459959876222976",
+              "start": 279,
+              "url": "https://t.co/IfTbB4gBin"
+            },
+            {
+              "display_url": "pic.x.com/IfTbB4gBin",
+              "end": 302,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2129460390534742090/photo/3",
+              "media_key": "3_2129459959662309376",
+              "start": 279,
+              "url": "https://t.co/IfTbB4gBin"
+            },
+            {
+              "display_url": "pic.x.com/IfTbB4gBin",
+              "end": 302,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2129460390534742090/photo/4",
+              "media_key": "3_2129459959632977920",
+              "start": 279,
+              "url": "https://t.co/IfTbB4gBin"
+            },
+            {
+              "display_url": "pic.x.com/IfTbB4gBin",
+              "end": 302,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2129460390534742090/photo/5",
+              "media_key": "3_2129459959633002496",
+              "start": 279,
+              "url": "https://t.co/IfTbB4gBin"
+            },
+            {
+              "display_url": "pic.x.com/IfTbB4gBin",
+              "end": 302,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2129460390534742090/photo/6",
+              "media_key": "3_2129459959637131264",
+              "start": 279,
+              "url": "https://t.co/IfTbB4gBin"
+            },
+            {
+              "display_url": "x.com/icuyell/status…",
+              "end": 326,
+              "expanded_url": "https://twitter.com/icuyell/status/2129414396095221850",
+              "start": 303,
+              "url": "https://t.co/IdGjGKulxT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129460390534742090",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2129459959674941441"
+          },
+          {
+            "media_key": "3_2129459959876222976"
+          },
+          {
+            "media_key": "3_2129459959662309376"
+          },
+          {
+            "media_key": "3_2129459959632977920"
+          },
+          {
+            "media_key": "3_2129459959633002496"
+          },
+          {
+            "media_key": "3_2129459959637131264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "as a chinese woman who personally witnessed how 4B transformed her country’s feminist sphere into a trans misogynistic hellscape, i am once again reminding everyone that the 4B movement was founded for the sole purpose of making feminism more queerphobic and transphobic. the 4B version of “abolishing marriage” means attacking and ridiculing domestic abuse victims in practice"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 212,
+          "impression_count": 14930,
+          "like_count": 892,
+          "quote_count": 8,
+          "reply_count": 7,
+          "retweet_count": 186
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129414396095221850",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "as a chinese woman who personally witnessed how 4B transformed her country’s feminist sphere into a trans misogynistic hellscape, i am once again reminding everyone that the 4B movement was founded for the sole purpose of making feminism more queerphobic and transphobic. the 4B https://t.co/IfTbB4gBin https://t.co/IdGjGKulxT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2097842078151585794",
+            "3_2097842078302810112",
+            "3_2097842078294388736"
+          ]
+        },
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "News",
+              "id": "1046545033657081857",
+              "name": "News"
+            }
+          }
+        ],
+        "conversation_id": "2097842085592179146",
+        "created_at": "2026-09-10T00:18:23.000Z",
+        "display_text_range": [
+          0,
+          276
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-10T01:18:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2097842085592179146"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qFFehIto3h",
+              "end": 300,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2097842085592179146/photo/1",
+              "media_key": "3_2097842078151585794",
+              "start": 277,
+              "url": "https://t.co/qFFehIto3h"
+            },
+            {
+              "display_url": "pic.x.com/qFFehIto3h",
+              "end": 300,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2097842085592179146/photo/2",
+              "media_key": "3_2097842078302810112",
+              "start": 277,
+              "url": "https://t.co/qFFehIto3h"
+            },
+            {
+              "display_url": "pic.x.com/qFFehIto3h",
+              "end": 300,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2097842085592179146/photo/3",
+              "media_key": "3_2097842078294388736",
+              "start": 277,
+              "url": "https://t.co/qFFehIto3h"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2097842085592179146",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2097842078151585794"
+          },
+          {
+            "media_key": "3_2097842078302810112"
+          },
+          {
+            "media_key": "3_2097842078294388736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "jstor.org/stable/26979894",
+                "end": 300,
+                "expanded_url": "https://www.jstor.org/stable/26979894",
+                "start": 277,
+                "url": "https://t.co/Z7b50cy90G"
+              },
+              {
+                "display_url": "tandfonline.com/doi/full/10.10…",
+                "end": 324,
+                "expanded_url": "https://www.tandfonline.com/doi/full/10.1080/14680777.2019.1622585",
+                "start": 301,
+                "url": "https://t.co/7jMyba8iuN"
+              },
+              {
+                "display_url": "ijoc.org/index.php/ijoc…",
+                "end": 348,
+                "expanded_url": "https://ijoc.org/index.php/ijoc/article/download/14736/3421",
+                "start": 325,
+                "url": "https://t.co/g7Dq7711PP"
+              }
+            ]
+          },
+          "text": "this is your reminder that the 4B movement was created by womad almost exclusively out of spite for queer and trans people, and I find its popularity in the west to be quite telling of the ubiquity of trans misogyny as a mobilizing agent for fascist politics on a global scale\nhttps://t.co/Z7b50cy90G\nhttps://t.co/7jMyba8iuN\nhttps://t.co/g7Dq7711PP"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 744,
+          "impression_count": 109523,
+          "like_count": 1877,
+          "quote_count": 84,
+          "reply_count": 28,
+          "retweet_count": 495
+        },
+        "reply_settings": "everyone",
+        "text": "this is your reminder that the 4B movement was created by womad almost exclusively out of spite for queer and trans people, and I find its popularity in the west to be quite telling of the ubiquity of trans misogyny as a mobilizing agent for fascist politics on a global scale https://t.co/qFFehIto3h"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf @amber_toffee / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "amber_toffee"
+              },
+              {
+                "end": 42,
+                "start": 29,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 trt /🚪$50",
+        "most_recent_tweet_id": "2129563422245138845",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14838,
+          "following_count": 1645,
+          "like_count": 17311,
+          "listed_count": 28,
+          "media_count": 654,
+          "tweet_count": 10247
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

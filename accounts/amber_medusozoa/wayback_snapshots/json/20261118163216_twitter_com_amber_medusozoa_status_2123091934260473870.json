@@ -1,0 +1,417 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123024068379291648",
+        "3_2123024089262731264"
+      ],
+      "media_source_tweet_id": [
+        "2123024103724683465",
+        "2123024103724683465"
+      ]
+    },
+    "author_id": "2035882965671215104",
+    "conversation_id": "2123091934260473870",
+    "created_at": "2026-11-18T16:32:16.000Z",
+    "display_text_range": [
+      0,
+      116
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T17:32:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123091934260473870"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1943276379451330563",
+          "start": 3,
+          "username": "MingQiSJDY"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/eJqlAwekZc",
+          "end": 116,
+          "expanded_url": "https://x.com/MingQiSJDY/status/2123024103724683465/photo/1",
+          "media_key": "3_2123024068379291648",
+          "start": 93,
+          "url": "https://t.co/eJqlAwekZc"
+        },
+        {
+          "display_url": "pic.x.com/eJqlAwekZc",
+          "end": 116,
+          "expanded_url": "https://x.com/MingQiSJDY/status/2123024103724683465/photo/2",
+          "media_key": "3_2123024089262731264",
+          "start": 93,
+          "url": "https://t.co/eJqlAwekZc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123091934260473870",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123024068379291648"
+      },
+      {
+        "media_key": "3_2123024089262731264"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 14
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123024103724683465",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MingQiSJDY: 我给你父母的党籍退了，顺便给烟台税务局写俩举报信骂一下你爹的单位，山东上益贸易有限公司。哦对了，冒昧的问一句，王烟洛 或者是王建文先生，你什么时候回国？ https://t.co/eJqlAwekZc"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2123024068379291648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXZ_JFVaMAAAZFZ.jpg",
+        "width": 2691
+      },
+      {
+        "height": 687,
+        "media_key": "3_2123024089262731264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXZ_KTIaMAAcZgO.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123024068379291648",
+            "3_2123024089262731264"
+          ],
+          "media_source_tweet_id": [
+            "2123024103724683465",
+            "2123024103724683465"
+          ]
+        },
+        "author_id": "2035882965671215104",
+        "conversation_id": "2123091934260473870",
+        "created_at": "2026-11-18T16:32:16.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T17:32:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123091934260473870"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1943276379451330563",
+              "start": 3,
+              "username": "MingQiSJDY"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/eJqlAwekZc",
+              "end": 116,
+              "expanded_url": "https://x.com/MingQiSJDY/status/2123024103724683465/photo/1",
+              "media_key": "3_2123024068379291648",
+              "start": 93,
+              "url": "https://t.co/eJqlAwekZc"
+            },
+            {
+              "display_url": "pic.x.com/eJqlAwekZc",
+              "end": 116,
+              "expanded_url": "https://x.com/MingQiSJDY/status/2123024103724683465/photo/2",
+              "media_key": "3_2123024089262731264",
+              "start": 93,
+              "url": "https://t.co/eJqlAwekZc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123091934260473870",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123024068379291648"
+          },
+          {
+            "media_key": "3_2123024089262731264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 14
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123024103724683465",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MingQiSJDY: 我给你父母的党籍退了，顺便给烟台税务局写俩举报信骂一下你爹的单位，山东上益贸易有限公司。哦对了，冒昧的问一句，王烟洛 或者是王建文先生，你什么时候回国？ https://t.co/eJqlAwekZc"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123024068379291648",
+            "3_2123024089262731264"
+          ]
+        },
+        "author_id": "1943276379451330563",
+        "conversation_id": "2123024103724683465",
+        "created_at": "2026-11-18T12:02:44.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T13:02:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123024103724683465"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eJqlAwekZc",
+              "end": 100,
+              "expanded_url": "https://x.com/MingQiSJDY/status/2123024103724683465/photo/1",
+              "media_key": "3_2123024068379291648",
+              "start": 77,
+              "url": "https://t.co/eJqlAwekZc"
+            },
+            {
+              "display_url": "pic.x.com/eJqlAwekZc",
+              "end": 100,
+              "expanded_url": "https://x.com/MingQiSJDY/status/2123024103724683465/photo/2",
+              "media_key": "3_2123024089262731264",
+              "start": 77,
+              "url": "https://t.co/eJqlAwekZc"
+            },
+            {
+              "display_url": "x.com/mtfxynmtf/stat…",
+              "end": 124,
+              "expanded_url": "https://twitter.com/mtfxynmtf/status/2122922252647977428",
+              "start": 101,
+              "url": "https://t.co/E668Y6uNPG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123024103724683465",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123024068379291648"
+          },
+          {
+            "media_key": "3_2123024089262731264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 52,
+          "impression_count": 83723,
+          "like_count": 307,
+          "quote_count": 5,
+          "reply_count": 37,
+          "retweet_count": 14
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122922252647977428",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我给你父母的党籍退了，顺便给烟台税务局写俩举报信骂一下你爹的单位，山东上益贸易有限公司。哦对了，冒昧的问一句，王烟洛 或者是王建文先生，你什么时候回国？ https://t.co/eJqlAwekZc https://t.co/E668Y6uNPG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf / 175cm 55kg \n❦ @noaayoyaoaya / ✦ @amber_toffee\n✍︎ https://t.co/W74fuif0mm",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 40,
+                "start": 27,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 58,
+                "start": 45,
+                "username": "amber_toffee"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "open.substack.com/pub/amberjelly…",
+                "end": 85,
+                "expanded_url": "http://open.substack.com/pub/amberjellyfish",
+                "start": 62,
+                "url": "https://t.co/W74fuif0mm"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 TRT /🚪$50",
+        "most_recent_tweet_id": "2123091934260473870",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13922,
+          "following_count": 1576,
+          "like_count": 15815,
+          "listed_count": 28,
+          "media_count": 621,
+          "tweet_count": 9195
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-10T11:49:48.000Z",
+        "description": "无证断续含糖🍥｜hrt.2k26/2/11 已炸柜\nINFP 社恐 孤僻 自卑 自闭 休学 重度躁狂转双相\n神秘的地雷系恶俗人妖...\n不想当好人的好人，为消灭施暴者尽力。\n爱师@Lonestar6072\n妹妹@xiaosuda567\n小徒弟@aextreme1677194",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 102,
+                "start": 89,
+                "username": "Lonestar6072"
+              },
+              {
+                "end": 117,
+                "start": 105,
+                "username": "xiaosuda567"
+              },
+              {
+                "end": 137,
+                "start": 121,
+                "username": "aextreme1677194"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/ERCesu2th",
+                "end": 23,
+                "expanded_url": "http://t.me/ERCesu2th",
+                "start": 0,
+                "url": "https://t.co/NDLFAoTqUu"
+              }
+            ]
+          }
+        },
+        "id": "1943276379451330563",
+        "is_identity_verified": false,
+        "location": "第十八层地狱",
+        "most_recent_tweet_id": "2123060215079969134",
+        "name": "Mizuki.启明星璇🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2106649851622731877",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1943276379451330563/1795003867",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120355831099392000/JZ_rnGko_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 530,
+          "following_count": 515,
+          "like_count": 464,
+          "listed_count": 0,
+          "media_count": 55,
+          "tweet_count": 265
+        },
+        "url": "https://t.co/NDLFAoTqUu",
+        "username": "MingQiSJDY",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

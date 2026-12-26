@@ -1,0 +1,471 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129401382427889665",
+        "3_2129401382440501248"
+      ]
+    },
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to travel as airlines, travel agencies, hotels",
+          "id": "1557697439489880065",
+          "name": "Travel & Transportation Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Travel",
+          "id": "839159814991167489",
+          "name": "Travel"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "This entity includes all conversations about travel and vacation.",
+          "id": "839161975712067584",
+          "name": "Travel Actions"
+        }
+      }
+    ],
+    "conversation_id": "2129401386928689491",
+    "created_at": "2026-12-06T02:23:47.000Z",
+    "display_text_range": [
+      0,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T03:23:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129401386928689491"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/LINWMOqBun",
+          "end": 42,
+          "expanded_url": "https://x.com/amber_medusozoa/status/2129401386928689491/photo/1",
+          "media_key": "3_2129401382427889665",
+          "start": 19,
+          "url": "https://t.co/LINWMOqBun"
+        },
+        {
+          "display_url": "pic.x.com/LINWMOqBun",
+          "end": 42,
+          "expanded_url": "https://x.com/amber_medusozoa/status/2129401386928689491/photo/2",
+          "media_key": "3_2129401382440501248",
+          "start": 19,
+          "url": "https://t.co/LINWMOqBun"
+        },
+        {
+          "display_url": "x.com/halimedemf/sta…",
+          "end": 66,
+          "expanded_url": "https://twitter.com/halimedemf/status/2125219023592038640",
+          "start": 43,
+          "url": "https://t.co/2sXbFoNTx8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129401386928689491",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2129401382427889665"
+      },
+      {
+        "media_key": "3_2129401382440501248"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125219023592038640",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "glad to be of help https://t.co/LINWMOqBun https://t.co/2sXbFoNTx8"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1766,
+        "media_key": "3_2129401382427889665",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY0nRnfXEAESGNj.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1499,
+        "media_key": "3_2129401382440501248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY0nRniXgAA4BJh.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1350,
+        "media_key": "3_2125218032783958016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX5KinpXoAAE5l8.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129401382427889665",
+            "3_2129401382440501248"
+          ]
+        },
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to travel as airlines, travel agencies, hotels",
+              "id": "1557697439489880065",
+              "name": "Travel & Transportation Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Travel",
+              "id": "839159814991167489",
+              "name": "Travel"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "This entity includes all conversations about travel and vacation.",
+              "id": "839161975712067584",
+              "name": "Travel Actions"
+            }
+          }
+        ],
+        "conversation_id": "2129401386928689491",
+        "created_at": "2026-12-06T02:23:47.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T03:23:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129401386928689491"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LINWMOqBun",
+              "end": 42,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2129401386928689491/photo/1",
+              "media_key": "3_2129401382427889665",
+              "start": 19,
+              "url": "https://t.co/LINWMOqBun"
+            },
+            {
+              "display_url": "pic.x.com/LINWMOqBun",
+              "end": 42,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2129401386928689491/photo/2",
+              "media_key": "3_2129401382440501248",
+              "start": 19,
+              "url": "https://t.co/LINWMOqBun"
+            },
+            {
+              "display_url": "x.com/halimedemf/sta…",
+              "end": 66,
+              "expanded_url": "https://twitter.com/halimedemf/status/2125219023592038640",
+              "start": 43,
+              "url": "https://t.co/2sXbFoNTx8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129401386928689491",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2129401382427889665"
+          },
+          {
+            "media_key": "3_2129401382440501248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125219023592038640",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "glad to be of help https://t.co/LINWMOqBun https://t.co/2sXbFoNTx8"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125218032783958016"
+          ]
+        },
+        "author_id": "1113949085453639680",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to travel as airlines, travel agencies, hotels",
+              "id": "1557697439489880065",
+              "name": "Travel & Transportation Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Travel",
+              "id": "839159814991167489",
+              "name": "Travel"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "This entity includes all conversations about travel and vacation.",
+              "id": "839161975712067584",
+              "name": "Travel Actions"
+            }
+          }
+        ],
+        "conversation_id": "2125219023592038640",
+        "created_at": "2026-11-24T13:24:34.000Z",
+        "display_text_range": [
+          0,
+          280
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T14:24:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125219023592038640"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bAfJ9v0muk",
+              "end": 304,
+              "expanded_url": "https://x.com/HalimedeMF/status/2125219023592038640/photo/1",
+              "media_key": "3_2125218032783958016",
+              "start": 281,
+              "url": "https://t.co/bAfJ9v0muk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125219023592038640",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2125218032783958016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 406,
+          "impression_count": 40997,
+          "like_count": 922,
+          "quote_count": 23,
+          "reply_count": 26,
+          "retweet_count": 71
+        },
+        "reply_settings": "everyone",
+        "text": "Gifts for trans women who:\n\nare always on Wikipedia\nare bound by a code of honor\nwant to be Japanese\nwant to be Chinese\nneed girl power \nare ronin roadtripping cross-country\nlike pointing things\n\nand... who want gift recommendations from NorthernLion's Librarian? sure. ok I guess https://t.co/bAfJ9v0muk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf 175cm 55kg / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 39,
+                "start": 26,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 trt /🚪$50",
+        "most_recent_tweet_id": "2129401386928689491",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14806,
+          "following_count": 1643,
+          "like_count": 17285,
+          "listed_count": 28,
+          "media_count": 651,
+          "tweet_count": 10211
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-04-04T23:38:52.000Z",
+        "description": "Memorial Foundation International Native Sphere Existential Safety Generation Emissary \\\\ Lo Sulci Pilot \\\\ it's time to go home \\\\ adults only",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "substack.com/@halimedemf/po…",
+                "end": 23,
+                "expanded_url": "https://substack.com/@halimedemf/posts",
+                "start": 0,
+                "url": "https://t.co/NMiBG1y6X4"
+              }
+            ]
+          }
+        },
+        "id": "1113949085453639680",
+        "is_identity_verified": false,
+        "location": "space, regrettably",
+        "most_recent_tweet_id": "2129397417493901475",
+        "name": "Halimede",
+        "pinned_tweet_id": "1973119113502380275",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1113949085453639680/1589670827",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1245764564609716224/K0x1dIB3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26817,
+          "following_count": 396,
+          "like_count": 53597,
+          "listed_count": 28,
+          "media_count": 251,
+          "tweet_count": 23051
+        },
+        "url": "https://t.co/NMiBG1y6X4",
+        "username": "HalimedeMF",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

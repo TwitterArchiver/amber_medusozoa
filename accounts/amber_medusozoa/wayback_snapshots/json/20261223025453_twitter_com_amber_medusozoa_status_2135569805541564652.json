@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "conversation_id": "2135544722919956612",
+    "created_at": "2026-12-23T02:54:53.000Z",
+    "display_text_range": [
+      12,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-23T03:54:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135569805541564652"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1742850339173281792",
+          "start": 0,
+          "username": "Ganfan_man"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135569805541564652",
+    "in_reply_to_user_id": "1742850339173281792",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135558834978689336",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ganfan_man 是"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "conversation_id": "2135544722919956612",
+        "created_at": "2026-12-23T02:54:53.000Z",
+        "display_text_range": [
+          12,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-23T03:54:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135569805541564652"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1742850339173281792",
+              "start": 0,
+              "username": "Ganfan_man"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135569805541564652",
+        "in_reply_to_user_id": "1742850339173281792",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135558834978689336",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ganfan_man 是"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1742850339173281792",
+        "conversation_id": "2135544722919956612",
+        "created_at": "2026-12-23T02:11:17.000Z",
+        "display_text_range": [
+          17,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-23T03:11:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135558834978689336"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2035882965671215104",
+              "start": 0,
+              "username": "amber_medusozoa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135558834978689336",
+        "in_reply_to_user_id": "2035882965671215104",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135544722919956612",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@amber_medusozoa amber会说自己是(至少某种范畴内 或者某种意义上)精神病吗?🙃"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf @amber_toffee / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "amber_toffee"
+              },
+              {
+                "end": 42,
+                "start": 29,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 ᴛʀᴛ /🚪$50",
+        "most_recent_tweet_id": "2135569805541564652",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130003710143078400/ORh1OCdE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16399,
+          "following_count": 1684,
+          "like_count": 18469,
+          "listed_count": 32,
+          "media_count": 684,
+          "tweet_count": 11155
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-04T10:08:20.000Z",
+        "description": "你应通过阅读我的贴文了解我 而不是通过这里的抽象概述\n\n抽象的语言不足以概括我 我不会预设我的价值 而你眼中的我才具备价值 对你来说\n\n抽象性和符号化意味着一种否定 对我来说是无必要的负担\n\n无意识形态状态是不可能的 但是我已经尽可能不预设意识形态了 虽然这不是一个伦理行为 但我想对笔者和读者都不是坏事",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "gan-fan-man.github.io",
+                "end": 23,
+                "expanded_url": "https://gan-fan-man.github.io/",
+                "start": 0,
+                "url": "https://t.co/FpHAZAm71K"
+              }
+            ]
+          }
+        },
+        "id": "1742850339173281792",
+        "is_identity_verified": false,
+        "location": "Mars",
+        "most_recent_tweet_id": "2135559680936312966",
+        "name": "Ganfan_man",
+        "pinned_tweet_id": "2128074708730191896",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1742850339173281792/1744966411",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1742864938438184960/zvobOKA7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 127,
+          "following_count": 436,
+          "like_count": 28963,
+          "listed_count": 4,
+          "media_count": 75,
+          "tweet_count": 1666
+        },
+        "url": "https://t.co/FpHAZAm71K",
+        "username": "Ganfan_man",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

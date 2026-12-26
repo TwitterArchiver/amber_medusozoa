@@ -1,0 +1,415 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114589490597830656",
+        "3_2114589991674523649"
+      ],
+      "media_source_tweet_id": [
+        "2114590176483938615",
+        "2114590176483938615"
+      ]
+    },
+    "author_id": "2035882965671215104",
+    "conversation_id": "2114695174404325555",
+    "created_at": "2026-10-26T12:26:33.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T13:26:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114695174404325555"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2038105340974092289",
+          "start": 3,
+          "username": "syyann2026"
+        },
+        {
+          "end": 25,
+          "id": "1763577841588056064",
+          "start": 16,
+          "username": "yxrchina"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/QJScGWXa9b",
+          "end": 75,
+          "expanded_url": "https://x.com/syyann2026/status/2114590176483938615/photo/1",
+          "media_key": "3_2114589490597830656",
+          "start": 52,
+          "url": "https://t.co/QJScGWXa9b"
+        },
+        {
+          "display_url": "pic.x.com/QJScGWXa9b",
+          "end": 75,
+          "expanded_url": "https://x.com/syyann2026/status/2114590176483938615/photo/1",
+          "media_key": "3_2114589991674523649",
+          "start": 52,
+          "url": "https://t.co/QJScGWXa9b"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114695174404325555",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114589490597830656"
+      },
+      {
+        "media_key": "3_2114589991674523649"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 12
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114590176483938615",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @syyann2026: @yxrchina \n我的大号被🐜🐉炸飞了\n🫠…\n还有人会关注我吗🥺… https://t.co/QJScGWXa9b"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [yxrchina].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "yxrchina",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "yxrchina"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 1814,
+        "media_key": "3_2114589490597830656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HViH8CjboAAs5Rb.jpg",
+        "width": 3104
+      },
+      {
+        "height": 664,
+        "media_key": "3_2114589991674523649",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HViIZNNbMAE3jpL.jpg",
+        "width": 1180
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114589490597830656",
+            "3_2114589991674523649"
+          ],
+          "media_source_tweet_id": [
+            "2114590176483938615",
+            "2114590176483938615"
+          ]
+        },
+        "author_id": "2035882965671215104",
+        "conversation_id": "2114695174404325555",
+        "created_at": "2026-10-26T12:26:33.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T13:26:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114695174404325555"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2038105340974092289",
+              "start": 3,
+              "username": "syyann2026"
+            },
+            {
+              "end": 25,
+              "id": "1763577841588056064",
+              "start": 16,
+              "username": "yxrchina"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QJScGWXa9b",
+              "end": 75,
+              "expanded_url": "https://x.com/syyann2026/status/2114590176483938615/photo/1",
+              "media_key": "3_2114589490597830656",
+              "start": 52,
+              "url": "https://t.co/QJScGWXa9b"
+            },
+            {
+              "display_url": "pic.x.com/QJScGWXa9b",
+              "end": 75,
+              "expanded_url": "https://x.com/syyann2026/status/2114590176483938615/photo/1",
+              "media_key": "3_2114589991674523649",
+              "start": 52,
+              "url": "https://t.co/QJScGWXa9b"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114695174404325555",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114589490597830656"
+          },
+          {
+            "media_key": "3_2114589991674523649"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114590176483938615",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @syyann2026: @yxrchina \n我的大号被🐜🐉炸飞了\n🫠…\n还有人会关注我吗🥺… https://t.co/QJScGWXa9b"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114589490597830656",
+            "3_2114589991674523649"
+          ]
+        },
+        "author_id": "2038105340974092289",
+        "conversation_id": "2114590176483938615",
+        "created_at": "2026-10-26T05:29:19.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T06:29:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114590176483938615"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1763577841588056064",
+              "start": 0,
+              "username": "yxrchina"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QJScGWXa9b",
+              "end": 59,
+              "expanded_url": "https://x.com/syyann2026/status/2114590176483938615/photo/1",
+              "media_key": "3_2114589490597830656",
+              "start": 36,
+              "url": "https://t.co/QJScGWXa9b"
+            },
+            {
+              "display_url": "pic.x.com/QJScGWXa9b",
+              "end": 59,
+              "expanded_url": "https://x.com/syyann2026/status/2114590176483938615/photo/1",
+              "media_key": "3_2114589991674523649",
+              "start": 36,
+              "url": "https://t.co/QJScGWXa9b"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114590176483938615",
+        "in_reply_to_user_id": "1763577841588056064",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114589490597830656"
+          },
+          {
+            "media_key": "3_2114589991674523649"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 2647,
+          "like_count": 22,
+          "quote_count": 13,
+          "reply_count": 10,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "@yxrchina \n我的大号被🐜🐉炸飞了\n🫠…\n还有人会关注我吗🥺… https://t.co/QJScGWXa9b"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf / 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 39,
+                "start": 26,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 57,
+                "start": 44,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪¥240",
+        "most_recent_tweet_id": "2114695174404325555",
+        "name": "amber水母🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12418,
+          "following_count": 1479,
+          "like_count": 13488,
+          "listed_count": 23,
+          "media_count": 565,
+          "tweet_count": 8018
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-29T04:06:06.000Z",
+        "description": "Show Thinking… (@yxrchina)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 16,
+                "username": "yxrchina"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "20110815.xyz",
+                "end": 23,
+                "expanded_url": "http://20110815.xyz",
+                "start": 0,
+                "url": "https://t.co/9YVAFtfH7F"
+              }
+            ]
+          }
+        },
+        "id": "2038105340974092289",
+        "is_identity_verified": false,
+        "location": "Seoul",
+        "most_recent_tweet_id": "2114590354548949022",
+        "name": "uuɐ⅄ ʎS",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2038105340974092289/1788014695",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114591644586774528/ehyO6pip_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 128,
+          "following_count": 43,
+          "like_count": 33,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 53
+        },
+        "url": "https://t.co/9YVAFtfH7F",
+        "username": "syyann2026",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

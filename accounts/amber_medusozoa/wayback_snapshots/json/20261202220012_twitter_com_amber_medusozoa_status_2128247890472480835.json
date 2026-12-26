@@ -1,0 +1,487 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128130265604345856"
+      ],
+      "media_source_tweet_id": [
+        "2128130269156888987"
+      ]
+    },
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291447199595782144",
+          "name": "United States politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      }
+    ],
+    "conversation_id": "2128247890472480835",
+    "created_at": "2026-12-02T22:00:12.000Z",
+    "display_text_range": [
+      0,
+      120
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T23:00:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128247890472480835"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1854125914516574208",
+          "start": 3,
+          "username": "MesaHimejoshi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Wmb4o74wa5",
+          "end": 120,
+          "expanded_url": "https://x.com/MesaHimejoshi/status/2128130269156888987/photo/1",
+          "media_key": "3_2128130265604345856",
+          "start": 97,
+          "url": "https://t.co/Wmb4o74wa5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128247890472480835",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2128130265604345856"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128130269156888987",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MesaHimejoshi: Lenin's opinion on running in bourgeois elections is pretty cut and dry: Yes! https://t.co/Wmb4o74wa5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1510,
+        "media_key": "3_2128130265604345856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYijM4Ua0AAL_-d.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128130265604345856"
+          ],
+          "media_source_tweet_id": [
+            "2128130269156888987"
+          ]
+        },
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2128247890472480835",
+        "created_at": "2026-12-02T22:00:12.000Z",
+        "display_text_range": [
+          0,
+          120
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T23:00:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128247890472480835"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1854125914516574208",
+              "start": 3,
+              "username": "MesaHimejoshi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Wmb4o74wa5",
+              "end": 120,
+              "expanded_url": "https://x.com/MesaHimejoshi/status/2128130269156888987/photo/1",
+              "media_key": "3_2128130265604345856",
+              "start": 97,
+              "url": "https://t.co/Wmb4o74wa5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128247890472480835",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2128130265604345856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128130269156888987",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MesaHimejoshi: Lenin's opinion on running in bourgeois elections is pretty cut and dry: Yes! https://t.co/Wmb4o74wa5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128130265604345856"
+          ]
+        },
+        "author_id": "1854125914516574208",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2128130269156888987",
+        "created_at": "2026-12-02T14:12:49.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T15:12:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128130269156888987"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Wmb4o74wa5",
+              "end": 101,
+              "expanded_url": "https://x.com/MesaHimejoshi/status/2128130269156888987/photo/1",
+              "media_key": "3_2128130265604345856",
+              "start": 78,
+              "url": "https://t.co/Wmb4o74wa5"
+            },
+            {
+              "display_url": "x.com/Josiphas/statu…",
+              "end": 125,
+              "expanded_url": "https://twitter.com/Josiphas/status/2127948534645510613",
+              "start": 102,
+              "url": "https://t.co/1NQYjiDH7z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128130269156888987",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2128130265604345856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 1427,
+          "like_count": 56,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127948534645510613",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Lenin's opinion on running in bourgeois elections is pretty cut and dry: Yes! https://t.co/Wmb4o74wa5 https://t.co/1NQYjiDH7z"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf 175cm 55kg / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 39,
+                "start": 26,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 trt /🚪$50",
+        "most_recent_tweet_id": "2128247890472480835",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14528,
+          "following_count": 1631,
+          "like_count": 17050,
+          "listed_count": 28,
+          "media_count": 641,
+          "tweet_count": 10013
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-06T11:37:28.000Z",
+        "description": "I'm just an every cook can learn to govern democrat. @DemSocialists and @SunflowerDSA\n\n22 years young",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 67,
+                "start": 53,
+                "username": "DemSocialists"
+              },
+              {
+                "end": 85,
+                "start": 72,
+                "username": "SunflowerDSA"
+              }
+            ]
+          }
+        },
+        "id": "1854125914516574208",
+        "is_identity_verified": false,
+        "location": "(she/her)",
+        "most_recent_tweet_id": "2128238291535409332",
+        "name": "Fruit of good works",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1854125914516574208/1794218964",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119735535367495680/H_b6sC_s_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 860,
+          "following_count": 608,
+          "like_count": 43118,
+          "listed_count": 4,
+          "media_count": 3044,
+          "tweet_count": 38494
+        },
+        "url": "",
+        "username": "MesaHimejoshi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

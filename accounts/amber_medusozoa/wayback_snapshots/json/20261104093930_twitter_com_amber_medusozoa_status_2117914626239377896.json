@@ -1,0 +1,457 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117904507594301440",
+        "3_2117904507602673664",
+        "3_2117904507581685760"
+      ],
+      "media_source_tweet_id": [
+        "2117904538124611996",
+        "2117904538124611996",
+        "2117904538124611996"
+      ]
+    },
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2117914626239377896",
+    "created_at": "2026-11-04T09:39:30.000Z",
+    "display_text_range": [
+      0,
+      131
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T10:39:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117914626239377896"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1376372423940001793",
+          "start": 3,
+          "username": "radission123"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/njEcvxPge5",
+          "end": 131,
+          "expanded_url": "https://x.com/radission123/status/2117904538124611996/photo/1",
+          "media_key": "3_2117904507594301440",
+          "start": 108,
+          "url": "https://t.co/njEcvxPge5"
+        },
+        {
+          "display_url": "pic.x.com/njEcvxPge5",
+          "end": 131,
+          "expanded_url": "https://x.com/radission123/status/2117904538124611996/photo/1",
+          "media_key": "3_2117904507602673664",
+          "start": 108,
+          "url": "https://t.co/njEcvxPge5"
+        },
+        {
+          "display_url": "pic.x.com/njEcvxPge5",
+          "end": 131,
+          "expanded_url": "https://x.com/radission123/status/2117904538124611996/photo/1",
+          "media_key": "3_2117904507581685760",
+          "start": 108,
+          "url": "https://t.co/njEcvxPge5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117914626239377896",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117904507594301440"
+      },
+      {
+        "media_key": "3_2117904507602673664"
+      },
+      {
+        "media_key": "3_2117904507581685760"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117904538124611996",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @radission123: 建立在“相互帮对方撒谎”基础上的合作是没有什么信义可言的。天涯被封之前我在一路同行版块看到过很多形婚的男方给了彩礼去“娶”一个比自身条件差很多的les，然后被对方骗光财产的案例。 https://t.co/njEcvxPge5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2117904507594301440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWRO7bNbYAAgP5B.jpg",
+        "width": 984
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2117904507602673664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWRO7bPbIAAkXQM.jpg",
+        "width": 984
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2117904507581685760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWRO7bKa4AAW2UZ.jpg",
+        "width": 984
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117904507594301440",
+            "3_2117904507602673664",
+            "3_2117904507581685760"
+          ],
+          "media_source_tweet_id": [
+            "2117904538124611996",
+            "2117904538124611996",
+            "2117904538124611996"
+          ]
+        },
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117914626239377896",
+        "created_at": "2026-11-04T09:39:30.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T10:39:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117914626239377896"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1376372423940001793",
+              "start": 3,
+              "username": "radission123"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/njEcvxPge5",
+              "end": 131,
+              "expanded_url": "https://x.com/radission123/status/2117904538124611996/photo/1",
+              "media_key": "3_2117904507594301440",
+              "start": 108,
+              "url": "https://t.co/njEcvxPge5"
+            },
+            {
+              "display_url": "pic.x.com/njEcvxPge5",
+              "end": 131,
+              "expanded_url": "https://x.com/radission123/status/2117904538124611996/photo/1",
+              "media_key": "3_2117904507602673664",
+              "start": 108,
+              "url": "https://t.co/njEcvxPge5"
+            },
+            {
+              "display_url": "pic.x.com/njEcvxPge5",
+              "end": 131,
+              "expanded_url": "https://x.com/radission123/status/2117904538124611996/photo/1",
+              "media_key": "3_2117904507581685760",
+              "start": 108,
+              "url": "https://t.co/njEcvxPge5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117914626239377896",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117904507594301440"
+          },
+          {
+            "media_key": "3_2117904507602673664"
+          },
+          {
+            "media_key": "3_2117904507581685760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117904538124611996",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @radission123: 建立在“相互帮对方撒谎”基础上的合作是没有什么信义可言的。天涯被封之前我在一路同行版块看到过很多形婚的男方给了彩礼去“娶”一个比自身条件差很多的les，然后被对方骗光财产的案例。 https://t.co/njEcvxPge5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117904507594301440",
+            "3_2117904507602673664",
+            "3_2117904507581685760"
+          ]
+        },
+        "author_id": "1376372423940001793",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117901778121617426",
+        "created_at": "2026-11-04T08:59:25.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T09:59:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117904538124611996"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/njEcvxPge5",
+              "end": 113,
+              "expanded_url": "https://x.com/radission123/status/2117904538124611996/photo/1",
+              "media_key": "3_2117904507594301440",
+              "start": 90,
+              "url": "https://t.co/njEcvxPge5"
+            },
+            {
+              "display_url": "pic.x.com/njEcvxPge5",
+              "end": 113,
+              "expanded_url": "https://x.com/radission123/status/2117904538124611996/photo/1",
+              "media_key": "3_2117904507602673664",
+              "start": 90,
+              "url": "https://t.co/njEcvxPge5"
+            },
+            {
+              "display_url": "pic.x.com/njEcvxPge5",
+              "end": 113,
+              "expanded_url": "https://x.com/radission123/status/2117904538124611996/photo/1",
+              "media_key": "3_2117904507581685760",
+              "start": 90,
+              "url": "https://t.co/njEcvxPge5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117904538124611996",
+        "in_reply_to_user_id": "1376372423940001793",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117904507594301440"
+          },
+          {
+            "media_key": "3_2117904507602673664"
+          },
+          {
+            "media_key": "3_2117904507581685760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 93,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117901778121617426",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "建立在“相互帮对方撒谎”基础上的合作是没有什么信义可言的。天涯被封之前我在一路同行版块看到过很多形婚的男方给了彩礼去“娶”一个比自身条件差很多的les，然后被对方骗光财产的案例。 https://t.co/njEcvxPge5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf / 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 39,
+                "start": 26,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 57,
+                "start": 44,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪¥240",
+        "most_recent_tweet_id": "2117914626239377896",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2064041843520651681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12676,
+          "following_count": 1513,
+          "like_count": 14260,
+          "listed_count": 24,
+          "media_count": 586,
+          "tweet_count": 8380
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-29T03:15:47.000Z",
+        "description": "爱所有生活在这片土地上的性少数。🌈\n每一条贴文都是我的肺腑之言",
+        "id": "1376372423940001793",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117904538124611996",
+        "name": "Radission123",
+        "pinned_tweet_id": "2116577597102731637",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1376372423940001793/1792838899",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109647586336632832/gFDsjMLg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 811,
+          "following_count": 321,
+          "like_count": 7275,
+          "listed_count": 1,
+          "media_count": 53,
+          "tweet_count": 220
+        },
+        "url": "",
+        "username": "radission123",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

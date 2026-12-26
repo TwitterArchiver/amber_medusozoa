@@ -1,0 +1,344 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10041873021",
+          "name": "NVIDIA"
+        }
+      },
+      {
+        "domain": {
+          "description": "Video Game Hardware",
+          "id": "79",
+          "name": "Video Game Hardware"
+        },
+        "entity": {
+          "id": "10041873021",
+          "name": "NVIDIA"
+        }
+      }
+    ],
+    "conversation_id": "2121823690207977623",
+    "created_at": "2026-11-15T04:32:43.000Z",
+    "display_text_range": [
+      0,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T05:32:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121823690207977623"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "724322567159468032",
+          "start": 3,
+          "username": "plazynoodles"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121823690207977623",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 619
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121640155635442044",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @plazynoodles: beyond parody"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10041873021",
+              "name": "NVIDIA"
+            }
+          },
+          {
+            "domain": {
+              "description": "Video Game Hardware",
+              "id": "79",
+              "name": "Video Game Hardware"
+            },
+            "entity": {
+              "id": "10041873021",
+              "name": "NVIDIA"
+            }
+          }
+        ],
+        "conversation_id": "2121823690207977623",
+        "created_at": "2026-11-15T04:32:43.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T05:32:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121823690207977623"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "724322567159468032",
+              "start": 3,
+              "username": "plazynoodles"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121823690207977623",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 619
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121640155635442044",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @plazynoodles: beyond parody"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "724322567159468032",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10041873021",
+              "name": "NVIDIA"
+            }
+          },
+          {
+            "domain": {
+              "description": "Video Game Hardware",
+              "id": "79",
+              "name": "Video Game Hardware"
+            },
+            "entity": {
+              "id": "10041873021",
+              "name": "NVIDIA"
+            }
+          }
+        ],
+        "conversation_id": "2121640155635442044",
+        "created_at": "2026-11-14T16:23:25.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T17:23:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121640155635442044"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/middleeasteye/…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/middleeasteye/status/2121618408542274019",
+              "start": 14,
+              "url": "https://t.co/7mmJvbbdoW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121640155635442044",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 150,
+          "impression_count": 60391,
+          "like_count": 7185,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 619
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121618408542274019",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "beyond parody https://t.co/7mmJvbbdoW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 37,
+                "start": 24,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 55,
+                "start": 42,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪¥240",
+        "most_recent_tweet_id": "2121823690207977623",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2104794242367500772",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13113,
+          "following_count": 1555,
+          "like_count": 15317,
+          "listed_count": 28,
+          "media_count": 604,
+          "tweet_count": 8958
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-04-24T19:42:12.000Z",
+        "description": "plaz ✨ 25 ✨ cosplayer/artist! 💖💕 :3c\n\npost this cat 🐈",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "bsky.app/profile/plazyn…",
+                "end": 23,
+                "expanded_url": "https://bsky.app/profile/plazynoodles.bsky.social",
+                "start": 0,
+                "url": "https://t.co/rjW8L7T0JR"
+              }
+            ]
+          }
+        },
+        "id": "724322567159468032",
+        "is_identity_verified": false,
+        "location": "any pronouns ✿",
+        "most_recent_tweet_id": "2121723043563044966",
+        "name": "plazy ☾*✲⋆.",
+        "pinned_tweet_id": "1782544921737511005",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/724322567159468032/1617348203",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1521602738131554304/AVS_SM95_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16866,
+          "following_count": 713,
+          "like_count": 309720,
+          "listed_count": 66,
+          "media_count": 19219,
+          "tweet_count": 173186
+        },
+        "url": "https://t.co/rjW8L7T0JR",
+        "username": "plazynoodles",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

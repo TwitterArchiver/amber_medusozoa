@@ -1,0 +1,412 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+          "id": "1557697121477832705",
+          "name": "Publisher & News Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Books and literature",
+          "id": "847519659179954178",
+          "name": "Books"
+        }
+      },
+      {
+        "domain": {
+          "description": "A product taxonomy for labeling categories of products. ",
+          "id": "173",
+          "name": "Product Taxonomy"
+        },
+        "entity": {
+          "description": "Books and literature",
+          "id": "847519659179954178",
+          "name": "Books"
+        }
+      }
+    ],
+    "conversation_id": "2128329863857594711",
+    "created_at": "2026-12-03T03:25:56.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T04:25:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128329863857594711"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2089991503716515840",
+          "start": 3,
+          "username": "zhubaobaopm5b"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128329863857594711",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128303012158570640",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zhubaobaopm5b: 脑子刚清醒点，多说两句，仅供参考。其实从20世纪开始，基本上各种艺术形式在表达的内容和方式上都在渐渐向后现代主义靠拢。而描写伤痛这一永恒的主题也渐渐开始脱实向虚，从前现代具体的冲突转向后现代没有敌人的战争，最典型的现象就是反派衰落。近十年的…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+              "id": "1557697121477832705",
+              "name": "Publisher & News Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          },
+          {
+            "domain": {
+              "description": "A product taxonomy for labeling categories of products. ",
+              "id": "173",
+              "name": "Product Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          }
+        ],
+        "conversation_id": "2128329863857594711",
+        "created_at": "2026-12-03T03:25:56.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T04:25:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128329863857594711"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2089991503716515840",
+              "start": 3,
+              "username": "zhubaobaopm5b"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128329863857594711",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128303012158570640",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zhubaobaopm5b: 脑子刚清醒点，多说两句，仅供参考。其实从20世纪开始，基本上各种艺术形式在表达的内容和方式上都在渐渐向后现代主义靠拢。而描写伤痛这一永恒的主题也渐渐开始脱实向虚，从前现代具体的冲突转向后现代没有敌人的战争，最典型的现象就是反派衰落。近十年的…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2089991503716515840",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+              "id": "1557697121477832705",
+              "name": "Publisher & News Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          },
+          {
+            "domain": {
+              "description": "A product taxonomy for labeling categories of products. ",
+              "id": "173",
+              "name": "Product Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          }
+        ],
+        "conversation_id": "2128303012158570640",
+        "created_at": "2026-12-03T01:39:14.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T02:39:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128303012158570640"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/zhubaobaopm5b/…",
+              "end": 165,
+              "expanded_url": "https://twitter.com/zhubaobaopm5b/status/2127888144980656524",
+              "start": 142,
+              "url": "https://t.co/bnXcSWtKRc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128303012158570640",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "脑子刚清醒点，多说两句，仅供参考。其实从20世纪开始，基本上各种艺术形式在表达的内容和方式上都在渐渐向后现代主义靠拢。而描写伤痛这一永恒的主题也渐渐开始脱实向虚，从前现代具体的冲突转向后现代没有敌人的战争，最典型的现象就是反派衰落。近十年的的各种文艺作品里，你能列举出几个塑造非常成功的有血有肉的反派角色？（千万别跟我说灭霸🤣🤣🤣）因为你可以建立一个新秩序反对一个旧秩序，推翻一个旧皇帝扶植一个新主席，但这一切的前提都是：人们知道旧事物哪里不好，知道做什么可以解决他们的问题，或者至少相信某种愿景可以给他们带来永恒的幸福。但在后现代，愿景本身变成了虚无，推翻和建立都变得不再有意义，不能给人带来任何共鸣。\n\n所以在后现代，跨女这个身份和经历本身对于好的文学创作并没有什么帮助。因为不管怎么说，跨女面对的问题跟冉阿让一样，某种程度上依然是前现代的，可定义的和可解决的。吃不饱饭，有足够的面包就行了，不被家庭接纳，换个家庭就行了，这个国家不接纳你，换个能接纳你的国家就行了，没钱做手术，赚钱就行了。我这里说的不是作为个体或者个例能很容易解决这些问题获得幸福，而是这些问题本身是可以有明确的解决方案和路径的，需要的或许只是时间，就像现在基本上已经消除了饥饿和绝对贫困一样。以这样的经历作为蓝本的写作，如果一个没有相关经历的读者，不可能从中获得共鸣。从文学的角度上，这样的作品太“小”了。尤利西斯为什么能成为20世纪最伟大的英文小说？其实它就讲了两个普通人一天的生活。除了他的叙事方式和体裁之外，即使100年后的完全不了解当时爱尔兰的读者，也能从中感受到一种全人类共通的脉络。这就是好的文学，他足够大，无论你是哪个年代的人，哪种文化背景，都能从中找到共鸣。包括百年孤独，包括我一直很喜欢的黑色喜剧马男波杰克，都是如此。\n\n当然了这只是说严肃文学🫠🫠喜欢写写网文轻小说什么的我觉得有人看都挺好的.......我也喜欢看药娘的天空......"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 113,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127888144980656524",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "脑子刚清醒点，多说两句，仅供参考。其实从20世纪开始，基本上各种艺术形式在表达的内容和方式上都在渐渐向后现代主义靠拢。而描写伤痛这一永恒的主题也渐渐开始脱实向虚，从前现代具体的冲突转向后现代没有敌人的战争，最典型的现象就是反派衰落。近十年的的各种文艺作品里，你能列举出几个塑造非常成 https://t.co/bnXcSWtKRc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf 175cm 55kg / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 39,
+                "start": 26,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 trt /🚪$50",
+        "most_recent_tweet_id": "2128329863857594711",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14554,
+          "following_count": 1633,
+          "like_count": 17038,
+          "listed_count": 28,
+          "media_count": 642,
+          "tweet_count": 10014
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T08:25:48.000Z",
+        "description": "大号@jiafeimao3591，此号作为备用喵\n求寻回以前的互关喵",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 2,
+                "username": "jiafeimao3591"
+              }
+            ]
+          }
+        },
+        "id": "2089991503716515840",
+        "is_identity_verified": false,
+        "location": "changchun",
+        "most_recent_tweet_id": "2128319069418045860",
+        "name": "🏳️‍⚧️好猪宝宝🐷",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089992879188144128/BOjXjb08_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 692,
+          "following_count": 243,
+          "like_count": 171,
+          "listed_count": 0,
+          "media_count": 33,
+          "tweet_count": 444
+        },
+        "url": "",
+        "username": "zhubaobaopm5b",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

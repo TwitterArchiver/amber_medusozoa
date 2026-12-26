@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "conversation_id": "2135432817136029828",
+    "created_at": "2026-12-22T17:50:32.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T18:50:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135432817136029828"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2070134442367258624",
+          "start": 3,
+          "username": "TeaFueled"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135432817136029828",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 5,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135326721293549872",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @TeaFueled: 对着反对东方主义的东亚人把东方主义的定义又读了一遍🙄"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "conversation_id": "2135432817136029828",
+        "created_at": "2026-12-22T17:50:32.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T18:50:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135432817136029828"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2070134442367258624",
+              "start": 3,
+              "username": "TeaFueled"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135432817136029828",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135326721293549872",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @TeaFueled: 对着反对东方主义的东亚人把东方主义的定义又读了一遍🙄"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2070134442367258624",
+        "conversation_id": "2135326721293549872",
+        "created_at": "2026-12-22T10:48:57.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T11:48:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2135326721293549872"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/intentionalism…",
+              "end": 50,
+              "expanded_url": "https://twitter.com/intentionalisms/status/2135135380584505381",
+              "start": 27,
+              "url": "https://t.co/Fqk3yFUOvZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135326721293549872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1284,
+          "like_count": 104,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135135380584505381",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "对着反对东方主义的东亚人把东方主义的定义又读了一遍🙄 https://t.co/Fqk3yFUOvZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf @amber_toffee / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "amber_toffee"
+              },
+              {
+                "end": 42,
+                "start": 29,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 ᴛʀᴛ /🚪$50",
+        "most_recent_tweet_id": "2135432817136029828",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130003710143078400/ORh1OCdE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16371,
+          "following_count": 1686,
+          "like_count": 18434,
+          "listed_count": 33,
+          "media_count": 684,
+          "tweet_count": 11130
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-25T13:22:53.000Z",
+        "description": "06/177/57\n🏳️‍🌈🫡\n中國人 繁/簡中文均OK\n漢字愛好者，漢語方言愛好者",
+        "id": "2070134442367258624",
+        "is_identity_verified": false,
+        "location": "Xi'an , Shaanxi",
+        "most_recent_tweet_id": "2135428349136957461",
+        "name": "✧",
+        "pinned_tweet_id": "2128853796252188769",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070134442367258624/1793530658",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116595420839530496/BIFHfGdX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 571,
+          "following_count": 231,
+          "like_count": 23432,
+          "listed_count": 1,
+          "media_count": 159,
+          "tweet_count": 2484
+        },
+        "url": "",
+        "username": "TeaFueled",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

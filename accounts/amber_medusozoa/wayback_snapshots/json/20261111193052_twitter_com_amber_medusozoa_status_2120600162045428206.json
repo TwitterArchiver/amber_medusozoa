@@ -1,0 +1,450 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120238192104296449",
+        "3_2120238192087498752"
+      ],
+      "media_source_tweet_id": [
+        "2120238195254141191",
+        "2120238195254141191"
+      ]
+    },
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to automobile, spacecraft, aircraft and boat manufacturing",
+          "id": "1557696420500541440",
+          "name": "Automotive, Aircraft & Boat Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1491826087969447947",
+          "name": "Polestar Automotive"
+        }
+      }
+    ],
+    "conversation_id": "2120600162045428206",
+    "created_at": "2026-11-11T19:30:52.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T20:30:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120600162045428206"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "962134439047417856",
+          "start": 3,
+          "username": "Aking11624549"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/uATchddI6w",
+          "end": 49,
+          "expanded_url": "https://x.com/Aking11624549/status/2120238195254141191/photo/1",
+          "media_key": "3_2120238192104296449",
+          "start": 26,
+          "url": "https://t.co/uATchddI6w"
+        },
+        {
+          "display_url": "pic.x.com/uATchddI6w",
+          "end": 49,
+          "expanded_url": "https://x.com/Aking11624549/status/2120238195254141191/photo/1",
+          "media_key": "3_2120238192087498752",
+          "start": 26,
+          "url": "https://t.co/uATchddI6w"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120600162045428206",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2120238192104296449"
+      },
+      {
+        "media_key": "3_2120238192087498752"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 102
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120238195254141191",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Aking11624549: 最高オブ最高 https://t.co/uATchddI6w"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1136,
+        "media_key": "3_2120238192104296449",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyZZveX0AEQ-O0.jpg",
+        "width": 640
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2120238192087498752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyZZvaXgAANGZQ.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120238192104296449",
+            "3_2120238192087498752"
+          ],
+          "media_source_tweet_id": [
+            "2120238195254141191",
+            "2120238195254141191"
+          ]
+        },
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to automobile, spacecraft, aircraft and boat manufacturing",
+              "id": "1557696420500541440",
+              "name": "Automotive, Aircraft & Boat Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1491826087969447947",
+              "name": "Polestar Automotive"
+            }
+          }
+        ],
+        "conversation_id": "2120600162045428206",
+        "created_at": "2026-11-11T19:30:52.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T20:30:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120600162045428206"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "962134439047417856",
+              "start": 3,
+              "username": "Aking11624549"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/uATchddI6w",
+              "end": 49,
+              "expanded_url": "https://x.com/Aking11624549/status/2120238195254141191/photo/1",
+              "media_key": "3_2120238192104296449",
+              "start": 26,
+              "url": "https://t.co/uATchddI6w"
+            },
+            {
+              "display_url": "pic.x.com/uATchddI6w",
+              "end": 49,
+              "expanded_url": "https://x.com/Aking11624549/status/2120238195254141191/photo/1",
+              "media_key": "3_2120238192087498752",
+              "start": 26,
+              "url": "https://t.co/uATchddI6w"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120600162045428206",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120238192104296449"
+          },
+          {
+            "media_key": "3_2120238192087498752"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 102
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120238195254141191",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Aking11624549: 最高オブ最高 https://t.co/uATchddI6w"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120238192104296449",
+            "3_2120238192087498752"
+          ]
+        },
+        "author_id": "962134439047417856",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to automobile, spacecraft, aircraft and boat manufacturing",
+              "id": "1557696420500541440",
+              "name": "Automotive, Aircraft & Boat Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1491826087969447947",
+              "name": "Polestar Automotive"
+            }
+          }
+        ],
+        "conversation_id": "2120238195254141191",
+        "created_at": "2026-11-10T19:32:32.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T20:32:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120238195254141191"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uATchddI6w",
+              "end": 30,
+              "expanded_url": "https://x.com/Aking11624549/status/2120238195254141191/photo/1",
+              "media_key": "3_2120238192104296449",
+              "start": 7,
+              "url": "https://t.co/uATchddI6w"
+            },
+            {
+              "display_url": "pic.x.com/uATchddI6w",
+              "end": 30,
+              "expanded_url": "https://x.com/Aking11624549/status/2120238195254141191/photo/1",
+              "media_key": "3_2120238192087498752",
+              "start": 7,
+              "url": "https://t.co/uATchddI6w"
+            },
+            {
+              "display_url": "x.com/autocar/status…",
+              "end": 54,
+              "expanded_url": "https://twitter.com/autocar/status/2120065177622102130",
+              "start": 31,
+              "url": "https://t.co/0goBo94cE2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120238195254141191",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120238192104296449"
+          },
+          {
+            "media_key": "3_2120238192087498752"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 857,
+          "impression_count": 581719,
+          "like_count": 4131,
+          "quote_count": 29,
+          "reply_count": 29,
+          "retweet_count": 102
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120065177622102130",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "最高オブ最高 https://t.co/uATchddI6w https://t.co/0goBo94cE2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 37,
+                "start": 24,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 55,
+                "start": 42,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪¥240",
+        "most_recent_tweet_id": "2120600162045428206",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2064041843520651681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12910,
+          "following_count": 1546,
+          "like_count": 15015,
+          "listed_count": 25,
+          "media_count": 593,
+          "tweet_count": 8796
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-02-10T01:21:40.000Z",
+        "description": "",
+        "id": "962134439047417856",
+        "is_identity_verified": false,
+        "location": "United States",
+        "most_recent_tweet_id": "2120564144462258372",
+        "name": "Aking",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 468,
+          "following_count": 307,
+          "like_count": 9423,
+          "listed_count": 3,
+          "media_count": 1708,
+          "tweet_count": 3143
+        },
+        "url": "",
+        "username": "Aking11624549",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

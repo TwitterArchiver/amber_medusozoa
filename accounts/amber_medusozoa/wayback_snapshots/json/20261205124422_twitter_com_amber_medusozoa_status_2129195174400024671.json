@@ -1,0 +1,517 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to makeup, perfumes and skin care",
+          "id": "1557696505548394496",
+          "name": "Beauty, Cosmetic & Personal Care Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to travel as airlines, travel agencies, hotels",
+          "id": "1557697439489880065",
+          "name": "Travel & Transportation Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Beauty",
+          "id": "850395585941086209",
+          "name": "Beauty"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Spa and Medical Spa",
+          "id": "855066047157649408",
+          "name": "Spas"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Spa Bathing",
+          "id": "855073024814469120",
+          "name": "Spa Bathing"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Spa Bathing",
+          "id": "855073024814469120",
+          "name": "Spa Bathing"
+        }
+      }
+    ],
+    "conversation_id": "2129195174400024671",
+    "created_at": "2026-12-05T12:44:22.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T13:44:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129195174400024671"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/resoundnews/st…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/resoundnews/status/2129106214714016093",
+          "start": 5,
+          "url": "https://t.co/X8OBz2BeTW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129195174400024671",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129106214714016093",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "唉铁道迷 https://t.co/X8OBz2BeTW"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 781,
+        "media_key": "3_2129104701778169856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYwZch8aEAAML5i.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to makeup, perfumes and skin care",
+              "id": "1557696505548394496",
+              "name": "Beauty, Cosmetic & Personal Care Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to travel as airlines, travel agencies, hotels",
+              "id": "1557697439489880065",
+              "name": "Travel & Transportation Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Beauty",
+              "id": "850395585941086209",
+              "name": "Beauty"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Spa and Medical Spa",
+              "id": "855066047157649408",
+              "name": "Spas"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Spa Bathing",
+              "id": "855073024814469120",
+              "name": "Spa Bathing"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Spa Bathing",
+              "id": "855073024814469120",
+              "name": "Spa Bathing"
+            }
+          }
+        ],
+        "conversation_id": "2129195174400024671",
+        "created_at": "2026-12-05T12:44:22.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T13:44:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129195174400024671"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/resoundnews/st…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/resoundnews/status/2129106214714016093",
+              "start": 5,
+              "url": "https://t.co/X8OBz2BeTW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129195174400024671",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129106214714016093",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "唉铁道迷 https://t.co/X8OBz2BeTW"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129104701778169856"
+          ]
+        },
+        "author_id": "1965681813520871424",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to makeup, perfumes and skin care",
+              "id": "1557696505548394496",
+              "name": "Beauty, Cosmetic & Personal Care Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to travel as airlines, travel agencies, hotels",
+              "id": "1557697439489880065",
+              "name": "Travel & Transportation Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Beauty",
+              "id": "850395585941086209",
+              "name": "Beauty"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Spa and Medical Spa",
+              "id": "855066047157649408",
+              "name": "Spas"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Spa Bathing",
+              "id": "855073024814469120",
+              "name": "Spa Bathing"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Spa Bathing",
+              "id": "855073024814469120",
+              "name": "Spa Bathing"
+            }
+          }
+        ],
+        "conversation_id": "2129106214714016093",
+        "created_at": "2026-12-05T06:50:53.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T07:50:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129106214714016093"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TAPxlYk8Qc",
+              "end": 164,
+              "expanded_url": "https://x.com/resoundnews/status/2129106214714016093/photo/1",
+              "media_key": "3_2129104701778169856",
+              "start": 141,
+              "url": "https://t.co/TAPxlYk8Qc"
+            },
+            {
+              "display_url": "x.com/resoundnews/st…",
+              "end": 188,
+              "expanded_url": "https://twitter.com/resoundnews/status/2128772491988635790",
+              "start": 165,
+              "url": "https://t.co/9GMAnRrJFH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129106214714016093",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129104701778169856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "【痴迷日本电车的张雨轩曾去日暮里教会做礼拜】据接受“集英社在线”采访的张雨轩语言学校室友透露，“在谈论日本铁路时，他显得特别开心。”张雨轩对新干线沿途能够看到富士山的具体地点都了如指掌，有时还会独自前往较远的温泉胜地旅行。此外，他还曾前往日暮里的一家教会参加礼拜。\n\n随身携带药物\n\n这位室友向聚焦中国报道的自媒体《水瓶纪元》证实，他从张雨轩的母亲、唐战颖女士处了解到，张雨轩患有双相情感障碍，一直在服用相关处方药物。张雨轩有一个药盒，需要隔不同时段吃不同的药，有一次他不知道怎么分药，“逼着他妈妈过来，（唐女士）当晚就来了。”室友这才了解到他的病史。\n\n据日本《每日新潮》12月4日报道，案发后东京警方最初并未公布这位中国籍嫌疑人的姓名，原因是警方在其随身物品中发现了“药物”，“那是随身携带着装在一个容器里的药片。嫌疑人张雨轩解释称，这是‘住在上海的母亲寄来的治疗抑郁症的药物’。张雨轩还表示，自己在中国时曾殴打父母，因此被送进过精神病院。”因此，东京警方慎重研究是否能够追究其刑事责任。案发第二天，警方决定公布其姓名。\n\n朝日电视台12月4日也报道称，嫌疑人张雨轩在被捕时，身上携带有由中国医院开具处方的精神类药物。警方调查相关人士还透露，张雨轩供述称，他在来日本之前，“曾经对母亲施暴，闹到警察介入的地步”、“以前还曾用哑铃殴打过父亲”。\n\n据东京警视厅透露，张雨轩称自己来自上海，曾在中国的小学和中学就读，之后又先后进入两所国际学校学习，但均中途退学。\n\n据《水瓶纪元》报道，室友也曾询问过唐女士，张雨轩是否有自闭症的情况，“唐女士承认了，但表示程度较轻。”\n\n据日本“集英社在线”报道，在语言学校与张雨轩共同生活期间，这名室友一直比较在意的是，张雨轩在母亲面前表现出“与平时不同的一面”。“在与我以及其他室友相处时，张雨轩基本上都比较冷静，能够正常交流。然而，在与母亲相处时，他的情绪却会出现很大的波动，两人曾多次在他自己的房间里激烈争吵。就我亲眼所见的情况而言，这种强烈的情绪表现主要发生在他与母亲的互动过程中。”\n\n生活能够自理\n\n张雨轩于2026年10月进入一所日本语学校就读，10月14日正式开始上课。\n\n据室友介绍，受到药物影响，每天下午1点上课前，张雨轩需要室友叫他起床，但如果他不小心起晚或者室友忘记叫他，他一整天就会非常“难受”。\n\n不过，张雨轩在日常生活中的大部分事情，通常都是自己独立完成的。室友称，“来日本留学后，他曾和同班同学一起去轻井泽旅行，住了一晚、玩了两天；也曾独自前往较远的温泉胜地旅行。我向他询问有关温泉的事情时，他也会兴致勃勃地向我讲述自己的经历。平时他并不是一个话很多的人，但交谈时，他能够充分整理自己的想法，并清楚地表达给对方。”\n\n据室友介绍，张雨轩自己的房间也收拾得十分整洁。“他自己打扫房间，屋内收拾得非常干净整齐。平时他独自外出吃饭，之后返回宿舍，再自己去学校上课。不过，似乎有时因为在课堂上无法充分理解老师所讲的内容，他也会感到沮丧。”\n\n在语言学校，这位室友和张雨轩并不在同一个班级，但据他了解，因为上课听不懂，张雨轩总是很紧张，进而变得越来越烦躁。据称，当他因为模拟考试成绩不理想而情绪十分低落时，母亲甚至曾专程从中国赶来。\n\n在案件发生当周的周末，张雨轩原本计划参加难度较高的日语能力考试N1级考试。\n\n案发当晚，室友在接受张母请求报警时，还收到了当天张雨轩与母亲的微信聊天截图。“从聊天内容来看，他强烈要求母亲来日本。母亲告诉他，自己已经非常疲惫，拒绝了他来日本的请求，并劝他好好休息。此外，张母还表示，自己周五（据此推算应是指12月4日）可以来日本。我听说，他原本计划参加那个周末举行的日语能力测试N1（12月6日）。”根据这名室友的描述，张雨轩的母亲并非完全拒绝来日本，而是曾告诉儿子，几天后就可以来日本。\n\n在10月初语言学校开学前后，张母来日本待了三个星期左右，此后还来过两三次，都是张雨轩“随叫随到”。案发前3天，即11月27日，张母待了一周的时候刚离开日本。\n\n痴迷日本电车\n\n据室友了解，张家经济条件较好，持有的日本旅游签证是五年签，曾经来过日本很多次，每次都是母亲陪着张雨轩来，“把整个日本都玩遍了。”室友在跟张雨轩聊天中，他“说话很正常”。那些他感兴趣的事物——电车、线路，比如事发的JR总武快速线有几段、不同的站点什么样、火车是什么样子，“说这些的时候（张雨轩的）眼睛会放光。”室友表示，张雨轩极度喜爱日本电车文化，来日留学甚至怀揣着“当一名日本列车员”的念头。\n\n据“集英社在线”援引室友的话称，“尤其是在谈论日本铁路时，张雨轩显得特别开心。他对日本铁路非常了解。他曾告诉我，自己来到日本，是为了将来成为一名电车司机，并希望考入铁路相关的专门学校。”\n\n据室友介绍，张雨轩对日本铁路的了解确实相当深入。“比如，我要去京都的时候，他会非常详细地向我介绍新干线有哪些不同车型、各自需要多长时间、票价是多少、如何购买车票以及如何乘车等。对于东京都内的铁路线路和换乘方式，他掌握的知识也远远超过我。”\n\n室友还称，张雨轩不仅对新干线的不同车型及其运行速度了如指掌，还会详细讲解从车窗能够看到富士山的具体路段、自由席和指定席车票的购买方法，以及在客流高峰期是否需要提前预约等。\n\n曾去日暮里教会\n\n张雨轩似乎还信奉基督教。据“集英社在线”援引室友的话称，“我曾直接听他自己说过，他去过位于日暮里的教会做礼拜。不过，我并不清楚那家教会的名称、所属宗派，也不了解他母亲是否有宗教信仰。”\n\n11月29日（周日），也就是案件发生前一天的上午，室友也曾听到张雨轩与母亲激烈争吵的声音。室友称，张雨轩当天可能原本也计划外出参加礼拜。然而，第二天，也就是11月30日，发生了馬喰町駅惨案。\n\n“集英社在线”报道称，怀揣着将来成为铁路列车司机梦想来到日本的张雨轩，从他在日本语学校正式开始上课算起，仅仅47天后，却发生了推人落轨致死的事件。\n\n（图为张雨轩在上海某国际学校就读时的照片。）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 39,
+          "impression_count": 29254,
+          "like_count": 76,
+          "quote_count": 5,
+          "reply_count": 23,
+          "retweet_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128772491988635790",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "【痴迷日本电车的张雨轩曾去日暮里教会做礼拜】据接受“集英社在线”采访的张雨轩语言学校室友透露，“在谈论日本铁路时，他显得特别开心。”张雨轩对新干线沿途能够看到富士山的具体地点都了如指掌，有时还会独自前往较远的温泉胜地旅行。此外，他还曾前往日暮里的一家教会参加礼拜。\n\n随身携带药物 https://t.co/TAPxlYk8Qc https://t.co/9GMAnRrJFH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf 175cm 55kg / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 39,
+                "start": 26,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 trt /🚪$50",
+        "most_recent_tweet_id": "2129195174400024671",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14800,
+          "following_count": 1639,
+          "like_count": 17242,
+          "listed_count": 28,
+          "media_count": 647,
+          "tweet_count": 10168
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-10T07:40:50.000Z",
+        "description": "坚持洞悉",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "resoundnews.com",
+                "end": 23,
+                "expanded_url": "http://www.resoundnews.com",
+                "start": 0,
+                "url": "https://t.co/5GA3Fa6xOm"
+              }
+            ]
+          }
+        },
+        "id": "1965681813520871424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129194389453103494",
+        "name": "响亮新闻",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1965681813520871424/1775116601",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1966021559736242176/5XZRtREY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12765,
+          "following_count": 55,
+          "like_count": 662,
+          "listed_count": 59,
+          "media_count": 1081,
+          "tweet_count": 2276
+        },
+        "url": "https://t.co/5GA3Fa6xOm",
+        "username": "resoundnews",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

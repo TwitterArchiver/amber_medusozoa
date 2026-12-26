@@ -1,0 +1,565 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2121839840417419264"
+      ],
+      "media_source_tweet_id": [
+        "2121840359932309528"
+      ]
+    },
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "description": "Saturday Night Live is NBC's Emmy Award-winning late-night comedy showcase, now in its 48th season.\n\n",
+          "id": "10000621827",
+          "name": "Saturday Night Live"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2122623876815294573",
+    "created_at": "2026-11-17T09:32:23.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T10:32:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122623876815294573"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "28221296",
+          "start": 3,
+          "username": "nbcsnl"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/9Jq9LLrL1t",
+          "end": 42,
+          "expanded_url": "https://x.com/nbcsnl/status/2121840359932309528/video/1",
+          "media_key": "13_2121839840417419264",
+          "start": 19,
+          "url": "https://t.co/9Jq9LLrL1t"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122623876815294573",
+    "lang": "no",
+    "media_metadata": [
+      {
+        "description": "",
+        "media_key": "13_2121839840417419264",
+        "title": ""
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8285
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121840359932309528",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nbcsnl: Sister https://t.co/9Jq9LLrL1t"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 167200,
+        "height": 1080,
+        "media_key": "13_2121839840417419264",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121839840417419264/img/MbIlcL7AxqGN1Qpl.jpg",
+        "public_metrics": {
+          "view_count": 5492394
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121839840417419264/vid/avc1/1280x720/_rGI2CM24WwzR2sp.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121839840417419264/vid/avc1/480x270/4Udqblow2qI1ZGvf.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121839840417419264/pl/f4GLNYVTr_SyNiNt.m3u8"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121839840417419264/vid/avc1/1920x1080/54JcIgMsGmBP5ymY.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121839840417419264/vid/avc1/640x360/RMHzoflR62kp3lX4.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121839840417419264"
+          ],
+          "media_source_tweet_id": [
+            "2121840359932309528"
+          ]
+        },
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "description": "Saturday Night Live is NBC's Emmy Award-winning late-night comedy showcase, now in its 48th season.\n\n",
+              "id": "10000621827",
+              "name": "Saturday Night Live"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2122623876815294573",
+        "created_at": "2026-11-17T09:32:23.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T10:32:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122623876815294573"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "28221296",
+              "start": 3,
+              "username": "nbcsnl"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9Jq9LLrL1t",
+              "end": 42,
+              "expanded_url": "https://x.com/nbcsnl/status/2121840359932309528/video/1",
+              "media_key": "13_2121839840417419264",
+              "start": 19,
+              "url": "https://t.co/9Jq9LLrL1t"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122623876815294573",
+        "lang": "no",
+        "media_metadata": [
+          {
+            "description": "",
+            "media_key": "13_2121839840417419264",
+            "title": ""
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8285
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121840359932309528",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nbcsnl: Sister https://t.co/9Jq9LLrL1t"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121839840417419264"
+          ]
+        },
+        "author_id": "28221296",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "description": "Saturday Night Live is NBC's Emmy Award-winning late-night comedy showcase, now in its 48th season.\n\n",
+              "id": "10000621827",
+              "name": "Saturday Night Live"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Comedy",
+              "id": "847522909018914820",
+              "name": "Comedy"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Television",
+              "id": "1072937043393560576",
+              "name": "Television"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1223188615167000576",
+              "name": "Saturday Night Live"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1281311445355905024",
+              "name": "Comedy TV"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1281311935787487233",
+              "name": "Sketch comedy"
+            }
+          },
+          {
+            "domain": {
+              "description": "For global/conceptual TV shows without localization.",
+              "id": "172",
+              "name": "Global TV Show"
+            },
+            "entity": {
+              "id": "1223188615167000576",
+              "name": "Saturday Night Live"
+            }
+          }
+        ],
+        "conversation_id": "2121840359932309528",
+        "created_at": "2026-11-15T05:38:58.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T06:38:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121840359932309528"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9Jq9LLrL1t",
+              "end": 30,
+              "expanded_url": "https://x.com/nbcsnl/status/2121840359932309528/video/1",
+              "media_key": "13_2121839840417419264",
+              "start": 7,
+              "url": "https://t.co/9Jq9LLrL1t"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121840359932309528",
+        "lang": "no",
+        "media_metadata": [
+          {
+            "description": "",
+            "media_key": "13_2121839840417419264",
+            "title": ""
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 27235,
+          "impression_count": 12808277,
+          "like_count": 107726,
+          "quote_count": 3540,
+          "reply_count": 957,
+          "retweet_count": 8285
+        },
+        "reply_settings": "everyone",
+        "text": "Sister https://t.co/9Jq9LLrL1t"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 37,
+                "start": 24,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 55,
+                "start": 42,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪$50",
+        "most_recent_tweet_id": "2122623876815294573",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13615,
+          "following_count": 1573,
+          "like_count": 15644,
+          "listed_count": 28,
+          "media_count": 617,
+          "tweet_count": 9100
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2095189560867319808/zgxjbTnL_bigger.jpg",
+          "description": "NBC Entertainment",
+          "url": "https://twitter.com/nbc",
+          "user_id": [
+            "26585095"
+          ]
+        },
+        "created_at": "2009-04-01T23:06:46.000Z",
+        "description": "The official X of Saturday Night Live",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/snl",
+                "end": 23,
+                "expanded_url": "http://youtube.com/snl",
+                "start": 0,
+                "url": "https://t.co/dILAh4k7KY"
+              }
+            ]
+          }
+        },
+        "id": "28221296",
+        "is_identity_verified": false,
+        "location": "30 Rock",
+        "most_recent_tweet_id": "2122057085533729090",
+        "name": "Saturday Night Live",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/28221296/1758211196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1840239784809164800/peOuKyxG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3507084,
+          "following_count": 657,
+          "like_count": 9958,
+          "listed_count": 8358,
+          "media_count": 10912,
+          "tweet_count": 24901
+        },
+        "url": "https://t.co/dILAh4k7KY",
+        "username": "nbcsnl",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "conversation_id": "2112885370547302761",
+    "created_at": "2026-11-08T05:46:12.000Z",
+    "display_text_range": [
+      27,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T06:46:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119305466270368199"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2112772401171755009",
+          "start": 0,
+          "username": "Charlottefzgld"
+        },
+        {
+          "end": 26,
+          "id": "1150753335881826305",
+          "start": 16,
+          "username": "acacia038"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119305466270368199",
+    "in_reply_to_user_id": "2112772401171755009",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112885370547302761",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Charlottefzgld @acacia038 ！欢迎回来 之前有个朋友好像还在找你来着"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [acacia038].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "acacia038",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "acacia038"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "conversation_id": "2112885370547302761",
+        "created_at": "2026-11-08T05:46:12.000Z",
+        "display_text_range": [
+          27,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T06:46:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119305466270368199"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2112772401171755009",
+              "start": 0,
+              "username": "Charlottefzgld"
+            },
+            {
+              "end": 26,
+              "id": "1150753335881826305",
+              "start": 16,
+              "username": "acacia038"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119305466270368199",
+        "in_reply_to_user_id": "2112772401171755009",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112885370547302761",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Charlottefzgld @acacia038 ！欢迎回来 之前有个朋友好像还在找你来着"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2112772401171755009",
+        "conversation_id": "2112885370547302761",
+        "created_at": "2026-10-21T12:35:02.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T13:35:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112885370547302761"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 23,
+              "id": "1150753335881826305",
+              "start": 13,
+              "username": "acacia038"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112885370547302761",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 155,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "uu们，窝素夏洛特🥺前世是@acacia038 ，不知为何被突降天灾gank掉了，正在寻回互关好友中，前世还记得我的朋友们，补药忘记点点关注，爱你们喵qwq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf / 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 39,
+                "start": 26,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 57,
+                "start": 44,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪¥240",
+        "most_recent_tweet_id": "2119305466270368199",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2064041843520651681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12791,
+          "following_count": 1536,
+          "like_count": 14689,
+          "listed_count": 24,
+          "media_count": 589,
+          "tweet_count": 8617
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-21T05:10:33.000Z",
+        "description": "",
+        "id": "2112772401171755009",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119282890559365192",
+        "name": "Charlotte",
+        "pinned_tweet_id": "2112885370547302761",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112774304320413696/87o2f2iv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24,
+          "following_count": 110,
+          "like_count": 225,
+          "listed_count": 2,
+          "media_count": 0,
+          "tweet_count": 81
+        },
+        "url": "",
+        "username": "Charlottefzgld",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

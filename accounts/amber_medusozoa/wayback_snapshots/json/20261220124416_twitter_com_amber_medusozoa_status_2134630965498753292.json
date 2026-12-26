@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "conversation_id": "2134630965498753292",
+    "created_at": "2026-12-20T12:44:16.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-20T13:44:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134630965498753292"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2108178284550971392",
+          "start": 3,
+          "username": "vivianssweet"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134630965498753292",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 5,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134237046617035128",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @vivianssweet: 很多男娘给我的观感：自我认同不是女生而是男娘……"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "conversation_id": "2134630965498753292",
+        "created_at": "2026-12-20T12:44:16.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T13:44:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134630965498753292"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2108178284550971392",
+              "start": 3,
+              "username": "vivianssweet"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134630965498753292",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134237046617035128",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @vivianssweet: 很多男娘给我的观感：自我认同不是女生而是男娘……"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2108178284550971392",
+        "conversation_id": "2134237046617035128",
+        "created_at": "2026-12-19T10:38:58.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T11:38:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134237046617035128"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/sunnythreewate…",
+              "end": 48,
+              "expanded_url": "https://twitter.com/sunnythreewater/status/2119331803261751358",
+              "start": 25,
+              "url": "https://t.co/r9ZeIeXKZq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134237046617035128",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 10006,
+          "like_count": 93,
+          "quote_count": 1,
+          "reply_count": 11,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119331803261751358",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "很多男娘给我的观感：自我认同不是女生而是男娘…… https://t.co/r9ZeIeXKZq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf @amber_toffee / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "amber_toffee"
+              },
+              {
+                "end": 42,
+                "start": 29,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 ᴛʀᴛ /🚪$50",
+        "most_recent_tweet_id": "2134630965498753292",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130003710143078400/ORh1OCdE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15297,
+          "following_count": 1673,
+          "like_count": 18230,
+          "listed_count": 31,
+          "media_count": 679,
+          "tweet_count": 11018
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T12:54:54.000Z",
+        "description": "只被我看过的痣",
+        "id": "2108178284550971392",
+        "is_identity_verified": false,
+        "location": "hz",
+        "most_recent_tweet_id": "2134627256752591127",
+        "name": "杏花的季節",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108178284550971392/1791809076",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131652565175812096/M8yrflDi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 212,
+          "following_count": 2,
+          "like_count": 53,
+          "listed_count": 1,
+          "media_count": 27,
+          "tweet_count": 102
+        },
+        "url": "",
+        "username": "vivianssweet",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

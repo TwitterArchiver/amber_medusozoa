@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "conversation_id": "2130744705168056376",
+    "created_at": "2026-12-10T00:51:22.000Z",
+    "display_text_range": [
+      10,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T01:51:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130827681159897583"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1619959340039045121",
+          "start": 0,
+          "username": "ychngQvQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130827681159897583",
+    "in_reply_to_user_id": "1619959340039045121",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130812120757596573",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ychngQvQ 好哦 感谢"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "conversation_id": "2130744705168056376",
+        "created_at": "2026-12-10T00:51:22.000Z",
+        "display_text_range": [
+          10,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T01:51:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130827681159897583"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1619959340039045121",
+              "start": 0,
+              "username": "ychngQvQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130827681159897583",
+        "in_reply_to_user_id": "1619959340039045121",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130812120757596573",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ychngQvQ 好哦 感谢"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1619959340039045121",
+        "conversation_id": "2130744705168056376",
+        "created_at": "2026-12-09T23:49:32.000Z",
+        "display_text_range": [
+          17,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T00:49:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130812120757596573"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2035882965671215104",
+              "start": 0,
+              "username": "amber_medusozoa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130812120757596573",
+        "in_reply_to_user_id": "2035882965671215104",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 313,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130744705168056376",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@amber_medusozoa 不好意思应该是按错了，顺手关注老师一波"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf @amber_toffee / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "amber_toffee"
+              },
+              {
+                "end": 42,
+                "start": 29,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 ᴛʀᴛ /🚪$50",
+        "most_recent_tweet_id": "2130827681159897583",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130003710143078400/ORh1OCdE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15061,
+          "following_count": 1667,
+          "like_count": 17662,
+          "listed_count": 28,
+          "media_count": 663,
+          "tweet_count": 10478
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-30T07:23:06.000Z",
+        "description": "｜我有斯德哥尔摩综合征｜非法朋友圈（本账号均为本人出镜，🚪50永久更新绳艺写真）｜常驻广州｜职业证券经纪人｜玩绳子可以来我家@yunlingshibari｜男娘爆改可以去她家@SweetFlavor0720，有变装+绳艺组合｜缚手被缚妆娘三修｜捆我可互勉｜无任何商业行为｜所有内容创作严格遵循知情同意原则｜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 77,
+                "start": 62,
+                "username": "yunlingshibari"
+              },
+              {
+                "end": 103,
+                "start": 87,
+                "username": "SweetFlavor0720"
+              }
+            ]
+          }
+        },
+        "id": "1619959340039045121",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2130812120757596573",
+        "name": "夜城YECHEL",
+        "pinned_tweet_id": "2119819274160406593",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1619959340039045121/1746450000",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1713959833786040321/XxcbJoBw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 86375,
+          "following_count": 538,
+          "like_count": 8145,
+          "listed_count": 395,
+          "media_count": 299,
+          "tweet_count": 4342
+        },
+        "url": "",
+        "username": "ychngQvQ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

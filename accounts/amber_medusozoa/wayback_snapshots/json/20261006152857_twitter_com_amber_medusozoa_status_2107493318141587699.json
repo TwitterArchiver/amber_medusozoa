@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "conversation_id": "2107469953431646676",
+    "created_at": "2026-10-06T15:28:57.000Z",
+    "display_text_range": [
+      9,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T16:28:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107493318141587699"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1167211366761009152",
+          "start": 0,
+          "username": "M2ziyao"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107493318141587699",
+    "in_reply_to_user_id": "1167211366761009152",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107469953431646676",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@M2ziyao ？？？"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2107469953431646676].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2107469953431646676",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2107469953431646676"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "conversation_id": "2107469953431646676",
+        "created_at": "2026-10-06T15:28:57.000Z",
+        "display_text_range": [
+          9,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T16:28:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107493318141587699"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1167211366761009152",
+              "start": 0,
+              "username": "M2ziyao"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107493318141587699",
+        "in_reply_to_user_id": "1167211366761009152",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107469953431646676",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@M2ziyao ？？？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "❦ @noaayoyaoaya ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 31,
+                "start": 18,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 ᴛʀᴛ",
+        "most_recent_tweet_id": "2107493318141587699",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2097782883188424922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096301120717000706/WTDahM4M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11719,
+          "following_count": 1418,
+          "like_count": 11891,
+          "listed_count": 21,
+          "media_count": 533,
+          "tweet_count": 7250
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-08-29T23:04:28.000Z",
+        "description": "生活推，此亦拙者之为政也\nshe/they/他她伊\n@ziyaoM2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 26,
+                "username": "ziyaoM2"
+              }
+            ]
+          }
+        },
+        "id": "1167211366761009152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2101906434049147097",
+        "name": "水抱屈原是我",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1167211366761009152/1777125272",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093596507199221760/LV2rQj5U_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 505,
+          "following_count": 290,
+          "like_count": 17004,
+          "listed_count": 1,
+          "media_count": 688,
+          "tweet_count": 6412
+        },
+        "url": "",
+        "username": "M2ziyao",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

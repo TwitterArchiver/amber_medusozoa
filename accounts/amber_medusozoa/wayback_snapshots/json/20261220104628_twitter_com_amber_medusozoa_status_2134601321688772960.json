@@ -1,0 +1,490 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      }
+    ],
+    "conversation_id": "2134601321688772960",
+    "created_at": "2026-12-20T10:46:28.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-20T11:46:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2134601321688772960"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/battleprogynov…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/battleprogynova/status/2134474358244647055",
+          "start": 5,
+          "url": "https://t.co/gi7vPcddBW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134601321688772960",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134474358244647055",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "非常荣幸 https://t.co/gi7vPcddBW"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2134473984335024129",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ8sx6KaEAEcPZT.jpg",
+        "width": 1055
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2134474324707037185",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ8tFuJa0AEHdg3.jpg",
+        "width": 1049
+      },
+      {
+        "height": 1130,
+        "media_key": "3_2134474324694462464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ8tFuGa8AAt9lF.jpg",
+        "width": 1080
+      },
+      {
+        "height": 779,
+        "media_key": "3_2134474324736458752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ8tFuQbwAA4Ceq.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2134601321688772960",
+        "created_at": "2026-12-20T10:46:28.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T11:46:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134601321688772960"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/battleprogynov…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/battleprogynova/status/2134474358244647055",
+              "start": 5,
+              "url": "https://t.co/gi7vPcddBW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134601321688772960",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134474358244647055",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "非常荣幸 https://t.co/gi7vPcddBW"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134473984335024129",
+            "3_2134474324707037185",
+            "3_2134474324694462464",
+            "3_2134474324736458752"
+          ]
+        },
+        "author_id": "1552151718548254720",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2134474358244647055",
+        "created_at": "2026-12-20T02:21:58.000Z",
+        "display_text_range": [
+          0,
+          151
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T03:21:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134474358244647055"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Z7RaAoAz0g",
+              "end": 175,
+              "expanded_url": "https://x.com/Battleprogynova/status/2134474358244647055/photo/1",
+              "media_key": "3_2134473984335024129",
+              "start": 152,
+              "url": "https://t.co/Z7RaAoAz0g"
+            },
+            {
+              "display_url": "pic.x.com/Z7RaAoAz0g",
+              "end": 175,
+              "expanded_url": "https://x.com/Battleprogynova/status/2134474358244647055/photo/2",
+              "media_key": "3_2134474324707037185",
+              "start": 152,
+              "url": "https://t.co/Z7RaAoAz0g"
+            },
+            {
+              "display_url": "pic.x.com/Z7RaAoAz0g",
+              "end": 175,
+              "expanded_url": "https://x.com/Battleprogynova/status/2134474358244647055/photo/3",
+              "media_key": "3_2134474324694462464",
+              "start": 152,
+              "url": "https://t.co/Z7RaAoAz0g"
+            },
+            {
+              "display_url": "pic.x.com/Z7RaAoAz0g",
+              "end": 175,
+              "expanded_url": "https://x.com/Battleprogynova/status/2134474358244647055/photo/4",
+              "media_key": "3_2134474324736458752",
+              "start": 152,
+              "url": "https://t.co/Z7RaAoAz0g"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134474358244647055",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2134473984335024129"
+          },
+          {
+            "media_key": "3_2134474324707037185"
+          },
+          {
+            "media_key": "3_2134474324694462464"
+          },
+          {
+            "media_key": "3_2134474324736458752"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14,
+          "impression_count": 6280,
+          "like_count": 91,
+          "quote_count": 6,
+          "reply_count": 3,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "要不然怎么说鉴跨受害最大的反而是顺女呢？让grok鉴跨，前几次错得一塌糊涂，居然让amber位居顺女仙班(说什么脸部软组织充足，颧骨到下颌过渡自然，偏女性)，非常生气😡，特意爱了一下grok以让grok“你再好好想想”，没想到最后把王虹排除出顺女而鉴成跨女了……\n\n(也看出来grok的反跨程度了……) https://t.co/Z7RaAoAz0g"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf @amber_toffee / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "amber_toffee"
+              },
+              {
+                "end": 42,
+                "start": 29,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 ᴛʀᴛ /🚪$50",
+        "most_recent_tweet_id": "2134601321688772960",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130003710143078400/ORh1OCdE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15293,
+          "following_count": 1671,
+          "like_count": 18222,
+          "listed_count": 31,
+          "media_count": 677,
+          "tweet_count": 11011
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T04:40:18.000Z",
+        "description": "因为只发送简单幸福生活的大号被顺直入侵后想起的某时创立的小号。\n会随时复活以对顺直进行纯粹人身热爱的顺直爱好者。\n\n备用的小小号：@Sleepprogynova",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 65,
+                "username": "Sleepprogynova"
+              }
+            ]
+          }
+        },
+        "id": "1552151718548254720",
+        "is_identity_verified": false,
+        "location": "月球",
+        "most_recent_tweet_id": "2134541312615756025",
+        "name": "不温和季鱼板🏳️‍⚧️",
+        "pinned_tweet_id": "2098578152146833637",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552151718548254720/1658918569",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074427288100511744/vQIc3Dh4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 555,
+          "following_count": 58,
+          "like_count": 3210,
+          "listed_count": 0,
+          "media_count": 96,
+          "tweet_count": 642
+        },
+        "url": "",
+        "username": "Battleprogynova",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "News",
+          "id": "1046545033657081857",
+          "name": "News"
+        }
+      }
+    ],
+    "conversation_id": "2117889598655234243",
+    "created_at": "2026-11-04T08:00:03.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T09:00:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117889598655234243"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1351546543724253184",
+          "start": 3,
+          "username": "Aliceinwunderl3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117889598655234243",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 20
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117865920727007250",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Aliceinwunderl3: This is an area where the non-binary selfish politics of the 2010's categorically screwed things up. Pushing too much…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "News",
+              "id": "1046545033657081857",
+              "name": "News"
+            }
+          }
+        ],
+        "conversation_id": "2117889598655234243",
+        "created_at": "2026-11-04T08:00:03.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T09:00:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117889598655234243"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1351546543724253184",
+              "start": 3,
+              "username": "Aliceinwunderl3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117889598655234243",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117865920727007250",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Aliceinwunderl3: This is an area where the non-binary selfish politics of the 2010's categorically screwed things up. Pushing too much…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1351546543724253184",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "News",
+              "id": "1046545033657081857",
+              "name": "News"
+            }
+          }
+        ],
+        "conversation_id": "2117865920727007250",
+        "created_at": "2026-11-04T06:25:58.000Z",
+        "display_text_range": [
+          0,
+          277
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T07:25:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117865920727007250"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Money__Doug/st…",
+              "end": 301,
+              "expanded_url": "https://twitter.com/Money__Doug/status/2117845718081978783",
+              "start": 278,
+              "url": "https://t.co/kE2VhOR38U"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117865920727007250",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 24,
+          "impression_count": 3283,
+          "like_count": 300,
+          "quote_count": 2,
+          "reply_count": 3,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117845718081978783",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "This is an area where the non-binary selfish politics of the 2010's categorically screwed things up. Pushing too much on \"gender isn't real\" to the point that even allies don't know what HRT is, let alone what it does. That missed educational window is a problem going forward. https://t.co/kE2VhOR38U"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf / 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 39,
+                "start": 26,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 57,
+                "start": 44,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪¥240",
+        "most_recent_tweet_id": "2117889598655234243",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2064041843520651681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12676,
+          "following_count": 1511,
+          "like_count": 14245,
+          "listed_count": 24,
+          "media_count": 586,
+          "tweet_count": 8370
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-01-19T15:06:27.000Z",
+        "description": "Build a world for the people that live in it. Uncontrollably sexy obnoxious and annoying aura. 'Consent technohitlerite'. She/her.",
+        "id": "1351546543724253184",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117889610579656963",
+        "name": "Aliceinwunderland",
+        "pinned_tweet_id": "1354128682651181059",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1351546543724253184/1773161136",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1756317328910737408/GWVFYhpA_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3042,
+          "following_count": 402,
+          "like_count": 44151,
+          "listed_count": 8,
+          "media_count": 1484,
+          "tweet_count": 37328
+        },
+        "url": "",
+        "username": "Aliceinwunderl3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

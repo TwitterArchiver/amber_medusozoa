@@ -1,0 +1,491 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2134790834042068992"
+      ],
+      "media_source_tweet_id": [
+        "2134790840505843945"
+      ]
+    },
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Cities around the world",
+          "id": "156",
+          "name": "Cities"
+        },
+        "entity": {
+          "description": "Chicago",
+          "id": "1012378946615181312",
+          "name": "Chicago"
+        }
+      }
+    ],
+    "conversation_id": "2135254839538098231",
+    "created_at": "2026-12-22T06:03:19.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T07:03:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135254839538098231"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "151996555",
+          "start": 3,
+          "username": "russtoday"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/4aPmIo7hi0",
+          "end": 63,
+          "expanded_url": "https://x.com/russtoday/status/2134790840505843945/photo/1",
+          "media_key": "3_2134790834042068992",
+          "start": 40,
+          "url": "https://t.co/4aPmIo7hi0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135254839538098231",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2134790834042068992"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 128
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134790840505843945",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @russtoday: Fogs / smokes of Chicago https://t.co/4aPmIo7hi0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2134790834042068992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaBM8_TWYAA1q_H.jpg",
+        "width": 1366
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2134790834029518848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaBM8_QW4AAh5P3.jpg",
+        "width": 1366
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2134790834042118144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaBM8_TXIAALspM.jpg",
+        "width": 1366
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2134790834012762112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaBM8_MXMAA8QmP.jpg",
+        "width": 1366
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2134790834046353408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaBM8_UXwAAr8Z3.jpg",
+        "width": 1366
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2134790834012692480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaBM8_MWIAAzrvh.jpg",
+        "width": 1366
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2134790834025361408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaBM8_PXcAA4iPQ.jpg",
+        "width": 1366
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134790834042068992"
+          ],
+          "media_source_tweet_id": [
+            "2134790840505843945"
+          ]
+        },
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Chicago",
+              "id": "1012378946615181312",
+              "name": "Chicago"
+            }
+          }
+        ],
+        "conversation_id": "2135254839538098231",
+        "created_at": "2026-12-22T06:03:19.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T07:03:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135254839538098231"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "151996555",
+              "start": 3,
+              "username": "russtoday"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/4aPmIo7hi0",
+              "end": 63,
+              "expanded_url": "https://x.com/russtoday/status/2134790840505843945/photo/1",
+              "media_key": "3_2134790834042068992",
+              "start": 40,
+              "url": "https://t.co/4aPmIo7hi0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135254839538098231",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2134790834042068992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 128
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134790840505843945",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @russtoday: Fogs / smokes of Chicago https://t.co/4aPmIo7hi0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134790834042068992",
+            "3_2134790834029518848",
+            "3_2134790834042118144",
+            "3_2134790834012762112",
+            "3_2134790834046353408",
+            "3_2134790834012692480",
+            "3_2134790834025361408"
+          ]
+        },
+        "author_id": "151996555",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Chicago",
+              "id": "1012378946615181312",
+              "name": "Chicago"
+            }
+          }
+        ],
+        "conversation_id": "2134790840505843945",
+        "created_at": "2026-12-20T23:19:33.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T00:19:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134790840505843945"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4aPmIo7hi0",
+              "end": 48,
+              "expanded_url": "https://x.com/russtoday/status/2134790840505843945/photo/1",
+              "media_key": "3_2134790834042068992",
+              "start": 25,
+              "url": "https://t.co/4aPmIo7hi0"
+            },
+            {
+              "display_url": "pic.x.com/4aPmIo7hi0",
+              "end": 48,
+              "expanded_url": "https://x.com/russtoday/status/2134790840505843945/photo/2",
+              "media_key": "3_2134790834029518848",
+              "start": 25,
+              "url": "https://t.co/4aPmIo7hi0"
+            },
+            {
+              "display_url": "pic.x.com/4aPmIo7hi0",
+              "end": 48,
+              "expanded_url": "https://x.com/russtoday/status/2134790840505843945/photo/3",
+              "media_key": "3_2134790834042118144",
+              "start": 25,
+              "url": "https://t.co/4aPmIo7hi0"
+            },
+            {
+              "display_url": "pic.x.com/4aPmIo7hi0",
+              "end": 48,
+              "expanded_url": "https://x.com/russtoday/status/2134790840505843945/photo/4",
+              "media_key": "3_2134790834012762112",
+              "start": 25,
+              "url": "https://t.co/4aPmIo7hi0"
+            },
+            {
+              "display_url": "pic.x.com/4aPmIo7hi0",
+              "end": 48,
+              "expanded_url": "https://x.com/russtoday/status/2134790840505843945/photo/5",
+              "media_key": "3_2134790834046353408",
+              "start": 25,
+              "url": "https://t.co/4aPmIo7hi0"
+            },
+            {
+              "display_url": "pic.x.com/4aPmIo7hi0",
+              "end": 48,
+              "expanded_url": "https://x.com/russtoday/status/2134790840505843945/photo/6",
+              "media_key": "3_2134790834012692480",
+              "start": 25,
+              "url": "https://t.co/4aPmIo7hi0"
+            },
+            {
+              "display_url": "pic.x.com/4aPmIo7hi0",
+              "end": 48,
+              "expanded_url": "https://x.com/russtoday/status/2134790840505843945/photo/7",
+              "media_key": "3_2134790834025361408",
+              "start": 25,
+              "url": "https://t.co/4aPmIo7hi0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134790840505843945",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2134790834042068992"
+          },
+          {
+            "media_key": "3_2134790834029518848"
+          },
+          {
+            "media_key": "3_2134790834042118144"
+          },
+          {
+            "media_key": "3_2134790834012762112"
+          },
+          {
+            "media_key": "3_2134790834046353408"
+          },
+          {
+            "media_key": "3_2134790834012692480"
+          },
+          {
+            "media_key": "3_2134790834025361408"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 108,
+          "impression_count": 18034,
+          "like_count": 1736,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 128
+        },
+        "reply_settings": "everyone",
+        "text": "Fogs / smokes of Chicago https://t.co/4aPmIo7hi0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf @amber_toffee / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "amber_toffee"
+              },
+              {
+                "end": 42,
+                "start": 29,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 ᴛʀᴛ /🚪$50",
+        "most_recent_tweet_id": "2135254839538098231",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130003710143078400/ORh1OCdE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15944,
+          "following_count": 1682,
+          "like_count": 18392,
+          "listed_count": 32,
+          "media_count": 684,
+          "tweet_count": 11112
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-06-04T20:10:49.000Z",
+        "description": "freelance creative / street photography",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/russtoday",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/russtoday",
+                "start": 0,
+                "url": "https://t.co/8paPH3vwIz"
+              }
+            ]
+          }
+        },
+        "id": "151996555",
+        "is_identity_verified": false,
+        "location": "Chicago, IL",
+        "most_recent_tweet_id": "2134790840505843945",
+        "name": "Russ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/151996555/1731863891",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2030682412171087872/KBNQSbF5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 649,
+          "following_count": 111,
+          "like_count": 13422,
+          "listed_count": 8,
+          "media_count": 626,
+          "tweet_count": 6797
+        },
+        "url": "https://t.co/8paPH3vwIz",
+        "username": "russtoday",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

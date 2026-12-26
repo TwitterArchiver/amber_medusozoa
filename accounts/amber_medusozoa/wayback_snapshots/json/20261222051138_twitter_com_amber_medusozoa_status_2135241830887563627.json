@@ -1,0 +1,583 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2031885652787412993"
+      ],
+      "media_source_tweet_id": [
+        "2031885659192123735"
+      ]
+    },
+    "author_id": "2035882965671215104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Conversation about the Supreme Court and justices",
+          "id": "867872043672326144",
+          "name": "Supreme Court of the United States"
+        }
+      },
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Samuel Alito",
+          "id": "867884272450904064",
+          "name": "Samuel Alito"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Samuel Alito",
+          "id": "867884272450904064",
+          "name": "Samuel Alito"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      }
+    ],
+    "conversation_id": "2135241830887563627",
+    "created_at": "2026-12-22T05:11:38.000Z",
+    "display_text_range": [
+      0,
+      118
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T06:11:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135241830887563627"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1337976822483439617",
+          "start": 3,
+          "username": "spacegirlsoju"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/o7DuPN8EiQ",
+          "end": 118,
+          "expanded_url": "https://x.com/girltwink_cafe/status/2031885659192123735/photo/1",
+          "media_key": "3_2031885652787412993",
+          "start": 95,
+          "url": "https://t.co/o7DuPN8EiQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135241830887563627",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2031885652787412993"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 22
+    },
+    "referenced_tweets": [
+      {
+        "id": "2031885659192123735",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @spacegirlsoju: Everyone say “thank you Chase Strangio for getting baited by Justice Alito” https://t.co/o7DuPN8EiQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1277,
+        "media_key": "3_2031885652787412993",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HDK1PF6bQAEiz0y.jpg",
+        "width": 886
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2031885652728692736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HDK1PFsbQAAtBVj.jpg",
+        "width": 1107
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2031885652787412993"
+          ],
+          "media_source_tweet_id": [
+            "2031885659192123735"
+          ]
+        },
+        "author_id": "2035882965671215104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Conversation about the Supreme Court and justices",
+              "id": "867872043672326144",
+              "name": "Supreme Court of the United States"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Samuel Alito",
+              "id": "867884272450904064",
+              "name": "Samuel Alito"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Samuel Alito",
+              "id": "867884272450904064",
+              "name": "Samuel Alito"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2135241830887563627",
+        "created_at": "2026-12-22T05:11:38.000Z",
+        "display_text_range": [
+          0,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T06:11:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135241830887563627"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1337976822483439617",
+              "start": 3,
+              "username": "spacegirlsoju"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/o7DuPN8EiQ",
+              "end": 118,
+              "expanded_url": "https://x.com/girltwink_cafe/status/2031885659192123735/photo/1",
+              "media_key": "3_2031885652787412993",
+              "start": 95,
+              "url": "https://t.co/o7DuPN8EiQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135241830887563627",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2031885652787412993"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 22
+        },
+        "referenced_tweets": [
+          {
+            "id": "2031885659192123735",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @spacegirlsoju: Everyone say “thank you Chase Strangio for getting baited by Justice Alito” https://t.co/o7DuPN8EiQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2031885652787412993",
+            "3_2031885652728692736"
+          ]
+        },
+        "author_id": "1337976822483439617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Conversation about the Supreme Court and justices",
+              "id": "867872043672326144",
+              "name": "Supreme Court of the United States"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Samuel Alito",
+              "id": "867884272450904064",
+              "name": "Samuel Alito"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Samuel Alito",
+              "id": "867884272450904064",
+              "name": "Samuel Alito"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2031885659192123735",
+        "created_at": "2026-03-12T00:11:06.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-03-12T01:11:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2031885659192123735"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/o7DuPN8EiQ",
+              "end": 99,
+              "expanded_url": "https://x.com/girltwink_cafe/status/2031885659192123735/photo/1",
+              "media_key": "3_2031885652787412993",
+              "start": 76,
+              "url": "https://t.co/o7DuPN8EiQ"
+            },
+            {
+              "display_url": "pic.x.com/o7DuPN8EiQ",
+              "end": 99,
+              "expanded_url": "https://x.com/girltwink_cafe/status/2031885659192123735/photo/2",
+              "media_key": "3_2031885652728692736",
+              "start": 76,
+              "url": "https://t.co/o7DuPN8EiQ"
+            },
+            {
+              "display_url": "x.com/strongerpotion…",
+              "end": 123,
+              "expanded_url": "https://twitter.com/strongerpotions/status/2031811328038384017",
+              "start": 100,
+              "url": "https://t.co/TX9oEqvF60"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2031885659192123735",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2031885652787412993"
+          },
+          {
+            "media_key": "3_2031885652728692736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 40,
+          "impression_count": 52144,
+          "like_count": 159,
+          "quote_count": 14,
+          "reply_count": 14,
+          "retweet_count": 22
+        },
+        "referenced_tweets": [
+          {
+            "id": "2031811328038384017",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Everyone say “thank you Chase Strangio for getting baited by Justice Alito” https://t.co/o7DuPN8EiQ https://t.co/TX9oEqvF60"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf @amber_toffee / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "amber_toffee"
+              },
+              {
+                "end": 42,
+                "start": 29,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 ᴛʀᴛ /🚪$50",
+        "most_recent_tweet_id": "2135241830887563627",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130003710143078400/ORh1OCdE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15917,
+          "following_count": 1682,
+          "like_count": 18381,
+          "listed_count": 31,
+          "media_count": 684,
+          "tweet_count": 11106
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-13T04:25:26.000Z",
+        "description": "embarking upon a renaissance of emotions | @hiddenspacegirl for mutuals",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 59,
+                "start": 43,
+                "username": "hiddenspacegirl"
+              }
+            ]
+          }
+        },
+        "id": "1337976822483439617",
+        "is_identity_verified": false,
+        "location": "Port Hueneme, CA",
+        "most_recent_tweet_id": "2135229268796035339",
+        "name": "spacegirl kat",
+        "pinned_tweet_id": "2073263743581167712",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1337976822483439617/1770727408",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053303379213086720/7dSq6VFA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1190,
+          "following_count": 965,
+          "like_count": 101206,
+          "listed_count": 17,
+          "media_count": 1653,
+          "tweet_count": 12233
+        },
+        "url": "",
+        "username": "spacegirlsoju",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
